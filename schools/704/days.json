@@ -7080,7 +7080,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "CHLÉB, MÁSLO, MARMELÁDA",
+        "n": "CHLÉB SLEZSKÝ, MÁSLO, MARMELÁDA",
         "d": "OVOCE · BÍLÁ KÁVA, ČAJ S CITRÓNEM",
         "a": [
           1,
@@ -7089,7 +7089,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "CHLÉB, MÁSLO, MARMELÁDA",
+            "n": "CHLÉB SLEZSKÝ, MÁSLO, MARMELÁDA",
             "a": [
               1,
               7
@@ -7420,7 +7420,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "ROHLÍK, POMAZÁNKA Z ČERVENÉ ŘEPY",
+        "n": "PLETÝNKA, POMAZÁNKA Z ČERVENÉ ŘEPY",
         "d": "OVOCE · KAKAO, ČAJ LESNÍ SMĚS",
         "a": [
           1,
@@ -7429,7 +7429,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "ROHLÍK, POMAZÁNKA Z ČERVENÉ ŘEPY",
+            "n": "PLETÝNKA, POMAZÁNKA Z ČERVENÉ ŘEPY",
             "a": [
               1,
               7
@@ -7726,20 +7726,18 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "PERNÍK",
-        "d": "OVOCE · MLÉKO, LIPOVÝ ČAJ",
+        "n": "CHLÉB, MÁSLO, PLÁTKOVÝ SÝR",
+        "d": "OVOCE · LIPOVÝ ČAJ",
         "a": [
           1,
-          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "PERNÍK",
+            "n": "CHLÉB, MÁSLO, PLÁTKOVÝ SÝR",
             "a": [
               1,
-              3,
               7
             ]
           },
@@ -7750,10 +7748,8 @@
           },
           {
             "l": "Nápoj",
-            "n": "MLÉKO, LIPOVÝ ČAJ",
-            "a": [
-              7
-            ]
+            "n": "LIPOVÝ ČAJ",
+            "a": []
           }
         ]
       }
@@ -7808,7 +7804,7 @@
         "c": "obed",
         "m": 1,
         "n": "TĚSTOVINY PENNE S BAZALKOVÝM PESTEM",
-        "d": "JOGURT S MYSLI · OVOCNÝ ČAJ",
+        "d": "JOGURT · OVOCNÝ ČAJ",
         "a": [
           1,
           3,
@@ -7827,9 +7823,8 @@
           },
           {
             "l": "Příloha",
-            "n": "JOGURT S MYSLI",
+            "n": "JOGURT",
             "a": [
-              1,
               7
             ]
           },
@@ -7843,30 +7838,34 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "CHLÉB, POMAZÁNKOVÉ MÁSLO S PAŽITKOU",
-        "d": "ZELENINA · OVOCNÝ ČAJ",
+        "n": "DOMÁCÍ PERNÍK",
+        "d": "OVOCE · OVOCNÝ ČAJ, MLÉKO",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "CHLÉB, POMAZÁNKOVÉ MÁSLO S PAŽITKOU",
+            "n": "DOMÁCÍ PERNÍK",
             "a": [
               1,
+              3,
               7
             ]
           },
           {
             "l": "Doplněk",
-            "n": "ZELENINA",
+            "n": "OVOCE",
             "a": []
           },
           {
             "l": "Nápoj",
-            "n": "OVOCNÝ ČAJ",
-            "a": []
+            "n": "OVOCNÝ ČAJ, MLÉKO",
+            "a": [
+              7
+            ]
           }
         ]
       }
@@ -7878,7 +7877,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "SLEZSKÝ CHLÉB, POMAZÁNKA TVAROHOVÁ S VEJCI",
+        "n": "CHLÉB, POMAZÁNKA TVAROHOVÁ S VEJCI",
         "d": "ZELENINA · MLÉKO, MEDUŇKOVÝ ČAJ",
         "a": [
           1,
@@ -7888,7 +7887,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "SLEZSKÝ CHLÉB, POMAZÁNKA TVAROHOVÁ S VEJCI",
+            "n": "CHLÉB, POMAZÁNKA TVAROHOVÁ S VEJCI",
             "a": [
               1,
               3,
@@ -8171,7 +8170,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "CHLÉB, SÝR",
+        "n": "ROHLÍK, SÝR",
         "d": "ZELENINA · BROSKVOVÝ ČAJ",
         "a": [
           1,
@@ -8180,7 +8179,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "CHLÉB, SÝR",
+            "n": "ROHLÍK, SÝR",
             "a": [
               1,
               7
@@ -8276,7 +8275,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "CIZRNOVÝ KNUSPÍK",
+        "n": "ROHLÍK, ŽERVE",
         "d": "OVOCE · MALINOVÝ ČAJ",
         "a": [
           1,
@@ -8285,7 +8284,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "CIZRNOVÝ KNUSPÍK",
+            "n": "ROHLÍK, ŽERVE",
             "a": [
               1,
               7

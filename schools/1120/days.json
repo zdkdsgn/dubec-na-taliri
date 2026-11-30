@@ -4882,27 +4882,35 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Rohlík, sardinková pomazánka, zelenina, čerstvé mléko",
         "d": "",
         "a": [
           1,
+          4,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Rohlík, sardinková pomazánka, zelenina, čerstvé mléko",
             "a": [
               1,
+              4,
               7
             ]
           }
         ]
       },
       {
+        "c": "polevka",
+        "n": "Zeleninová s pohankou",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Koprová omáčka, vejce, šťouchané brambory",
         "d": "",
         "a": [
           1,
@@ -4911,7 +4919,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Koprová omáčka, vejce, šťouchané brambory",
             "a": [
               1,
               7
@@ -4922,7 +4930,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Chléb, sýrová pomazánka, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -4931,7 +4939,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Chléb, sýrová pomazánka, zelenina, mléko",
             "a": [
               1,
               7
@@ -4947,39 +4955,41 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Kukuřičné lupínky s mlékem, ovoce",
         "d": "",
-        "a": [
-          1,
-          7
-        ],
+        "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
-            "a": [
-              1,
-              7
-            ]
+            "n": "Kukuřičné lupínky s mlékem, ovoce",
+            "a": []
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Gulášová",
+        "d": "",
+        "a": [
+          1
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Hrachová kaše, čevabčiči, okurek, chléb",
         "d": "",
         "a": [
           1,
-          7
+          3
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Hrachová kaše, čevabčiči, okurek, chléb",
             "a": [
               1,
-              7
+              3
             ]
           }
         ]
@@ -4987,7 +4997,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Graham, pomazánkové máslo, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -4996,7 +5006,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Graham, pomazánkové máslo, zelenina, mléko",
             "a": [
               1,
               7
@@ -5012,7 +5022,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Vícezrnný chléb, pórková pomazánka, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -5021,7 +5031,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Vícezrnný chléb, pórková pomazánka, zelenina, mléko",
             "a": [
               1,
               7
@@ -5030,9 +5040,19 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Z vaječné jišky",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Hovězí tokáň, těstoviny",
         "d": "",
         "a": [
           1,
@@ -5041,7 +5061,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Hovězí tokáň, těstoviny",
             "a": [
               1,
               7
@@ -5052,7 +5072,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Bílý jogurt s marmeládou, rohlík, ovocný koncentrát",
         "d": "",
         "a": [
           1,
@@ -5061,7 +5081,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Bílý jogurt s marmeládou, rohlík, ovocný koncentrát",
             "a": [
               1,
               7
@@ -5077,47 +5097,49 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Krupičná kaše se skořicí, ovoce, čaj",
         "d": "",
         "a": [
-          1,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Krupičná kaše se skořicí, ovoce, čaj",
             "a": [
-              1,
               7
             ]
           }
         ]
       },
       {
-        "c": "obed",
-        "m": 1,
-        "n": "Bude doplněno",
+        "c": "polevka",
+        "n": "Kapustová s bramborem",
         "d": "",
         "a": [
           1,
+          3,
           7
-        ],
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové výpečky, brambory, salát z kys. zelí",
+        "d": "",
+        "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
-            "a": [
-              1,
-              7
-            ]
+            "n": "Vepřové výpečky, brambory, salát z kys. zelí",
+            "a": []
           }
         ]
       },
       {
         "c": "svacina",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Chléb, masová pomazánka, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -5126,7 +5148,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Chléb, masová pomazánka, zelenina, mléko",
             "a": [
               1,
               7
@@ -5142,27 +5164,39 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Chléb, pomazánka z červené čočky, zelenina, mléko",
         "d": "",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Chléb, pomazánka z červené čočky, zelenina, mléko",
             "a": [
               1,
+              3,
               7
             ]
           }
         ]
       },
       {
+        "c": "polevka",
+        "n": "Selská",
+        "d": "",
+        "a": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Králičí hřbet po čínsku, zelenina, rýže",
         "d": "",
         "a": [
           1,
@@ -5171,7 +5205,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Králičí hřbet po čínsku, zelenina, rýže",
             "a": [
               1,
               7
@@ -5182,7 +5216,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Rohlík, máslo, džem, ovoce, caro",
         "d": "",
         "a": [
           1,
@@ -5191,7 +5225,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
+            "n": "Rohlík, máslo, džem, ovoce, caro",
             "a": [
               1,
               7
@@ -5771,6 +5805,25 @@
     ]
   },
   "2026-12-31": {
+    "vydej": "11:30–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vánoční prázdniny",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vánoční prázdniny",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-01": {
     "vydej": "11:30–12:10",
     "chody": [
       {

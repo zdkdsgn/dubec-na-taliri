@@ -5700,7 +5700,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Křupavé čoko müsli",
+        "n": "Křupavé čoko müsli, mléko",
         "d": "Ovoce · Čaj",
         "a": [
           1,
@@ -5712,7 +5712,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Křupavé čoko müsli",
+            "n": "Křupavé čoko müsli, mléko",
             "a": [
               1,
               6,
@@ -5745,17 +5745,17 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí stripsy",
+        "n": "Rizoto z červené řepy se sýrem",
         "d": "Voda",
         "a": [
-          3
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí stripsy",
+            "n": "Rizoto z červené řepy se sýrem",
             "a": [
-              3
+              7
             ]
           },
           {
@@ -5840,18 +5840,27 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Rizoto z červené řepy se sýrem",
-        "d": "Voda",
-        "a": [],
+        "n": "Kuřecí stripsy",
+        "d": "Voda · Brambory",
+        "a": [
+          3
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Rizoto z červené řepy se sýrem",
-            "a": []
+            "n": "Kuřecí stripsy",
+            "a": [
+              3
+            ]
           },
           {
             "l": "Nápoj",
             "n": "Voda",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
             "a": []
           }
         ]
@@ -6000,6 +6009,34 @@
     "vydej": "11:30–12:00",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, tavený sýr",
+        "d": "Ovoce · Mléko, čaj",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, tavený sýr",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Hrachová s houstičkou",
         "d": "",
@@ -6012,7 +6049,7 @@
         "c": "obed",
         "m": 1,
         "n": "Kuřecí játra na cibulce",
-        "d": "Voda · Rýže",
+        "d": "Voda · Těstoviny",
         "a": [
           1
         ],
@@ -6031,7 +6068,35 @@
           },
           {
             "l": "Příloha",
-            "n": "Rýže",
+            "n": "Těstoviny",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rýžový chlebíček s čokolád.polevou",
+        "d": "Zelenina · Bylinkový čaj",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rýžový chlebíček s čokolád.polevou",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj",
             "a": []
           }
         ]
@@ -6041,6 +6106,38 @@
   "2026-12-11": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík, liptovská pomazánka",
+        "d": "Ovoce · Malcao, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík, liptovská pomazánka",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Malcao, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Krupicová polévka se zeleninou",
@@ -6082,19 +6179,19 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Chléb, škvarková pomazánka",
+        "n": "Chléb, cottage pomazánka",
         "d": "Zelenina · Čaj",
         "a": [
           1,
-          3
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Chléb, škvarková pomazánka",
+            "n": "Chléb, cottage pomazánka",
             "a": [
               1,
-              3
+              7
             ]
           },
           {
@@ -6311,6 +6408,26 @@
             "l": "Příloha",
             "n": "Rýže",
             "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, škvarková pomazánka",
+        "d": "",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, škvarková pomazánka",
+            "a": [
+              1,
+              3
+            ]
           }
         ]
       }

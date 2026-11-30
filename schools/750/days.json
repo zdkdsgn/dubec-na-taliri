@@ -4620,35 +4620,31 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninový vývar s bulgurem",
+        "n": "Gulášová",
         "d": "",
         "a": [
-          1,
-          9
+          1
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Přírodní kuřecí plátek, bramborovo-mrkvová kaše",
-        "d": "Kompot · Voda s pomerančem",
+        "n": "Jablečná žemlovka s tvarohem, mléko krabička",
+        "d": "Voda s pomerančem",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přírodní kuřecí plátek, bramborovo-mrkvová kaše",
+            "n": "Jablečná žemlovka s tvarohem, mléko krabička",
             "a": [
               1,
+              3,
               7
             ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Kompot",
-            "a": []
           },
           {
             "l": "Nápoj",
@@ -4871,31 +4867,35 @@
       },
       {
         "c": "polevka",
-        "n": "Gulášová",
+        "n": "Jarní zeleninová s bulgurem",
         "d": "",
         "a": [
-          1
+          1,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Jablečná žemlovka s tvarohem, mléko krabička",
-        "d": "Voda s citronem",
+        "n": "Přírodní kuřecí plátek, bramborovo-mrkvová kaše",
+        "d": "Kompot · Voda s citronem",
         "a": [
           1,
-          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Jablečná žemlovka s tvarohem, mléko krabička",
+            "n": "Přírodní kuřecí plátek, bramborovo-mrkvová kaše",
             "a": [
               1,
-              3,
               7
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Kompot",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -6003,6 +6003,25 @@
           {
             "l": "Jídlo",
             "n": "VÁNOČNÍ PRÁZDNINY- Silvestr",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-01": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Šťastný Nový rok :-)",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Šťastný Nový rok :-)",
             "a": []
           }
         ]

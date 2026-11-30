@@ -9,7 +9,7 @@
 window.MENU_DATA = {
   meta: {
     school: "MŠ & ZŠ Dubeč",
-    updated: "2026-11-27T15:45:09+02:00",
+    updated: "2026-11-30T17:14:18+02:00",
     week: "2026-09-01 – 2026-12-04",
     sources: {
       zs: "https://www.jidelna.cz/jidelni-listek/?jidelna=47",
