@@ -5942,7 +5942,7 @@
         "c": "obed",
         "m": 1,
         "n": "Rybí filé na rajčatech zapečené sýrem",
-        "d": "Voda · Bulgur",
+        "d": "Mošt · Bulgur",
         "a": [
           1,
           4,
@@ -5959,7 +5959,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Voda",
+            "n": "Mošt",
             "a": []
           },
           {
@@ -6378,12 +6378,72 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Křehký kukuřičný plátek, máslo, strouhaný sýr",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Křehký kukuřičný plátek, máslo, strouhaný sýr",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
       }
     ]
   },
   "2026-12-18": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Houska, cizrnová pomazánka",
+        "d": "Ovoce · Ovocný čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houska, cizrnová pomazánka",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "obed",
         "m": 1,

@@ -644,8 +644,8 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí řízek v trojobalu",
-        "d": "Brambory · Zeleninový salát · Ovocný čaj, mléko",
+        "n": "1.kuřecí řízek v trojobalu s bramborem",
+        "d": "2. vepřový řízek v trojobalu s bramborem · Zeleninový salát · Ovocný čaj, mléko",
         "a": [
           1,
           3,
@@ -654,7 +654,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí řízek v trojobalu",
+            "n": "1.kuřecí řízek v trojobalu s bramborem",
             "a": [
               1,
               3,
@@ -663,8 +663,12 @@
           },
           {
             "l": "Příloha",
-            "n": "Brambory",
-            "a": []
+            "n": "2. vepřový řízek v trojobalu s bramborem",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Doplněk",

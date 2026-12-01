@@ -10154,224 +10154,794 @@
     }
   },
   "2026-12-07": {
-    "vydej": "11:30–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Bramborová se sýrem",
-        "d": "",
-        "a": [
-          7,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Kuřecí milánské špagety",
-        "d": "Ovocný čaj, voda",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "zs": {
+        "vydej": "11:30–14:00",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Kuřecí milánské špagety",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Cereálie s mlékem",
+            "d": "Jablko · Ovocný čaj",
             "a": [
               1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Cereálie s mlékem",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Jablko",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
             ]
           },
           {
-            "l": "Nápoj",
-            "n": "Ovocný čaj, voda",
-            "a": []
+            "c": "polevka",
+            "n": "Bramborová se sýrem",
+            "d": "",
+            "a": [
+              7,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Kuřecí milánské špagety",
+            "d": "Ovocný čaj, voda",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Kuřecí milánské špagety",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Královský chléb, žervé s rajčaty a pažitkou",
+            "d": "Paprika · Mléko",
+            "a": [
+              1,
+              6,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Královský chléb, žervé s rajčaty a pažitkou",
+                "a": [
+                  1,
+                  6,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Paprika",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "11:30–12:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Zeleninová polévka s tofu",
+            "d": "",
+            "a": [
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Krůtí nudličky po provensálsku",
+            "d": "Bulgur s rajčaty · Ovocná šťáva, voda",
+            "a": [
+              1
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Krůtí nudličky po provensálsku",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bulgur s rajčaty",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocná šťáva, voda",
+                "a": []
+              }
+            ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-08": {
-    "vydej": "11:30–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Ragů s bramborem",
-        "d": "",
-        "a": [
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Losos na bylinkách",
-        "d": "Brambory · Zeleninový bar · Džus bez sladidel, voda ochucená",
-        "a": [
-          4
-        ],
-        "p": [
+    "skupiny": {
+      "zs": {
+        "vydej": "11:30–14:00",
+        "chody": [
           {
-            "l": "Jídlo",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Šumický chléb, pomazánka z nivy a celeru",
+            "d": "Kiwi · Ovocná šťáva, voda",
+            "a": [
+              1,
+              6,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Šumický chléb, pomazánka z nivy a celeru",
+                "a": [
+                  1,
+                  6,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Kiwi",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocná šťáva, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "polevka",
+            "n": "Ragů s bramborem",
+            "d": "",
+            "a": [
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
             "n": "Losos na bylinkách",
+            "d": "Brambory · Zeleninový bar · Džus bez sladidel, voda ochucená",
             "a": [
               4
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Losos na bylinkách",
+                "a": [
+                  4
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Brambory",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Zeleninový bar",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Džus bez sladidel, voda ochucená",
+                "a": []
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Brambory",
-            "a": []
+            "c": "svacina",
+            "m": 1,
+            "n": "Cereálni rohlík, pomazánkové máslo",
+            "d": "Banán · Mléko",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Cereálni rohlík, pomazánkové máslo",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Banán",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "11:30–12:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Krémová polévka z pečené zeleniny se smaženým hráškem",
+            "d": "",
+            "a": [
+              1,
+              7,
+              9
+            ]
           },
           {
-            "l": "Doplněk",
-            "n": "Zeleninový bar",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Džus bez sladidel, voda ochucená",
-            "a": []
+            "c": "obed",
+            "m": 1,
+            "n": "Losos na bylinkách",
+            "d": "Vař. brambory · Jogurtová tatarka · Ovocný čaj",
+            "a": [
+              4,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Losos na bylinkách",
+                "a": [
+                  4
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Vař. brambory",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Jogurtová tatarka",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
+            ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-09": {
-    "vydej": "11:30–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Polévka vločková",
-        "d": "",
-        "a": [
-          1,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Hovězí nudličky po myslivecku",
-        "d": "Duš. rýže · Ovocno-zeleninový bar · Džus, voda s citrónem",
-        "a": [],
-        "p": [
+    "skupiny": {
+      "zs": {
+        "vydej": "11:30–14:00",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Hovězí nudličky po myslivecku",
-            "a": []
-          },
-          {
-            "l": "Příloha",
-            "n": "Duš. rýže",
-            "a": []
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovocno-zeleninový bar",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Džus, voda s citrónem",
-            "a": []
-          }
-        ]
-      }
-    ]
-  },
-  "2026-12-10": {
-    "vydej": "11:30–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Risi – bisi",
-        "d": "",
-        "a": [
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Přírodní vepř. plátek",
-        "d": "Štouchané brambory · Zeleninový bar · Džus bez sladidel, voda ochucená",
-        "a": [
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Přírodní vepř. plátek",
-            "a": []
-          },
-          {
-            "l": "Příloha",
-            "n": "Štouchané brambory",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Pudink s piškoty",
+            "d": "Borůvky · Ovocný čaj",
             "a": [
+              1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pudink s piškoty",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Borůvky",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
             ]
           },
           {
-            "l": "Doplněk",
-            "n": "Zeleninový bar",
-            "a": []
+            "c": "polevka",
+            "n": "Polévka vločková",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
           },
           {
-            "l": "Nápoj",
-            "n": "Džus bez sladidel, voda ochucená",
-            "a": []
-          }
-        ]
-      }
-    ]
-  },
-  "2026-12-11": {
-    "vydej": "11:30–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Z míchaných luštěnin",
-        "d": "",
-        "a": [
-          1
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Kynutý táč s třešněmi",
-        "d": "Ovocný bar · Mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+            "c": "obed",
+            "m": 1,
+            "n": "Hovězí nudličky po myslivecku",
+            "d": "Duš. rýže · Ovocno-zeleninový bar · Džus, voda s citrónem",
+            "a": [],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Hovězí nudličky po myslivecku",
+                "a": []
+              },
+              {
+                "l": "Příloha",
+                "n": "Duš. rýže",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovocno-zeleninový bar",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Džus, voda s citrónem",
+                "a": []
+              }
+            ]
+          },
           {
-            "l": "Jídlo",
-            "n": "Kynutý táč s třešněmi",
+            "c": "svacina",
+            "m": 1,
+            "n": "Zrníčkový chléb, máslo, vejce",
+            "d": "Okurek · Mléko",
             "a": [
               1,
               3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Zrníčkový chléb, máslo, vejce",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Okurek",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "11:30–12:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Krupicová s vejci",
+            "d": "",
+            "a": [
+              1,
+              3,
+              9
             ]
           },
           {
-            "l": "Doplněk",
-            "n": "Ovocný bar",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Mléko, voda",
+            "c": "obed",
+            "m": 1,
+            "n": "Mexický guláš se sýrem",
+            "d": "Hrášková rýže · Ovocná šťáva, voda",
             "a": [
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Mexický guláš se sýrem",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Hrášková rýže",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocná šťáva, voda",
+                "a": []
+              }
             ]
           }
         ]
       }
-    ]
+    }
+  },
+  "2026-12-10": {
+    "skupiny": {
+      "zs": {
+        "vydej": "11:30–14:00",
+        "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Farmářský chléb, pomazánka holandská",
+            "d": "Rajče · Mléko",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Farmářský chléb, pomazánka holandská",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Rajče",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "c": "polevka",
+            "n": "Risi – bisi",
+            "d": "",
+            "a": [
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Přírodní vepř. plátek",
+            "d": "Štouchané brambory · Zeleninový bar · Džus bez sladidel, voda ochucená",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Přírodní vepř. plátek",
+                "a": []
+              },
+              {
+                "l": "Příloha",
+                "n": "Štouchané brambory",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Zeleninový bar",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Džus bez sladidel, voda ochucená",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Rohlík se sýrem",
+            "d": "Mrkev · Mléko",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Rohlík se sýrem",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Mrkev",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "11:30–12:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Drůbeží vývar s nudlemi",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Kuřecí řízek smažený",
+            "d": "Bramborová kaše · Okurkový salát · Ovocný čaj",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Kuřecí řízek smažený",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborová kaše",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Okurkový salát",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-12-11": {
+    "skupiny": {
+      "zs": {
+        "vydej": "11:30–14:00",
+        "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Slunečnicový chléb, rybí pomazánka",
+            "d": "Mandarinka · Ovocný čaj",
+            "a": [
+              1,
+              4,
+              6,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Slunečnicový chléb, rybí pomazánka",
+                "a": [
+                  1,
+                  4,
+                  6,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Mandarinka",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "polevka",
+            "n": "Z míchaných luštěnin",
+            "d": "",
+            "a": [
+              1
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Kynutý táč s třešněmi",
+            "d": "Ovocný bar · Mléko, voda",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Kynutý táč s třešněmi",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovocný bar",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko, voda",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Knuspi, máslo",
+            "d": "Jablko · Ovocný čaj",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Knuspi, máslo",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Jablko",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "11:30–12:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Hrachová s krutony",
+            "d": "",
+            "a": [
+              1
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Nudle s perníkem",
+            "d": "Mléko",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Nudle s perníkem",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }

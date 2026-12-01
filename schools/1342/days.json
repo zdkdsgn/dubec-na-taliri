@@ -7673,7 +7673,7 @@
       },
       {
         "c": "polevka",
-        "n": "Vločková se zeleninou",
+        "n": "Hovězí vývar s celestýnskými nudlemi",
         "d": "",
         "a": [
           1,
@@ -7684,30 +7684,36 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Krůtí kostky na kari, brusinky",
-        "d": "Rýže · Mandarinka · Voda s mátou",
+        "n": "Hovězí svíčková na smetaně",
+        "d": "Špaldový knedlík · Voda s mátou",
         "a": [
-          1
+          1,
+          3,
+          7,
+          8,
+          9,
+          10
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Krůtí kostky na kari, brusinky",
+            "n": "Hovězí svíčková na smetaně",
             "a": [
-              1
+              1,
+              7,
+              8,
+              9,
+              10
             ]
           },
           {
             "l": "Příloha",
-            "n": "Rýže",
+            "n": "Špaldový knedlík",
             "a": [
-              1
+              1,
+              3,
+              7
             ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Mandarinka",
-            "a": []
           },
           {
             "l": "Nápoj",
@@ -7907,7 +7913,7 @@
       },
       {
         "c": "polevka",
-        "n": "Hovězí vývar s celestýnskými nudlemi",
+        "n": "Vločková se zeleninou",
         "d": "",
         "a": [
           1,
@@ -7918,36 +7924,34 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Hovězí svíčková na smetaně",
-        "d": "Špaldový knedlík · Voda se skořicí",
+        "n": "Krůtí kostky na kari, brusinky",
+        "d": "Rýže · Mandarinka · Voda se skořicí",
         "a": [
           1,
           3,
-          7,
-          8,
-          9,
-          10
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Hovězí svíčková na smetaně",
+            "n": "Krůtí kostky na kari, brusinky",
             "a": [
-              1,
-              7,
-              8,
-              9,
-              10
+              1
             ]
           },
           {
             "l": "Příloha",
-            "n": "Špaldový knedlík",
+            "n": "Rýže",
             "a": [
               1,
               3,
               7
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mandarinka",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -8818,6 +8822,117 @@
           {
             "l": "Jídlo",
             "n": "Státní svátek",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:40–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Celozrnný chléb",
+        "d": "Tvarohová pomazánka s pažitkou · Paprika · Voda s citrónem",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnný chléb",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Tvarohová pomazánka s pažitkou",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Paprika",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Zeleninová s jáhly",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Krůtí perkelt",
+        "d": "Rýže · Voda s citrónem",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krůtí perkelt",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Rýže",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rýžová kaše s ovocem",
+        "d": "Voda s citrónem",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rýžová kaše s ovocem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s citrónem",
             "a": []
           }
         ]

@@ -5079,7 +5079,7 @@
         "c": "obed",
         "m": 1,
         "n": "Okouník nilský pečený na zelenině s máslem",
-        "d": "Šťouchané brambory s pažitkou",
+        "d": "Šťouchané brambory s pažitkou · Salát z čínského zelí · Ovocný čaj, voda",
         "a": [
           4
         ],
@@ -5094,6 +5094,16 @@
           {
             "l": "Příloha",
             "n": "Šťouchané brambory s pažitkou",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Salát z čínského zelí",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, voda",
             "a": []
           }
         ]
@@ -5117,7 +5127,7 @@
         "c": "obed",
         "m": 1,
         "n": "Srbské rizoto sypané sýrem",
-        "d": "Okurka",
+        "d": "Okurka · Černý čaj s citronem, voda",
         "a": [
           7,
           9
@@ -5134,6 +5144,11 @@
           {
             "l": "Příloha",
             "n": "Okurka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Černý čaj s citronem, voda",
             "a": []
           }
         ]
@@ -5153,7 +5168,7 @@
         "c": "obed",
         "m": 1,
         "n": "Koprová omáčka, vejce",
-        "d": "Vařené brambory",
+        "d": "Vařené brambory · Malinový nápoj, voda",
         "a": [
           1,
           7
@@ -5170,6 +5185,11 @@
           {
             "l": "Příloha",
             "n": "Vařené brambory",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Malinový nápoj, voda",
             "a": []
           }
         ]
@@ -5192,7 +5212,7 @@
         "c": "obed",
         "m": 1,
         "n": "Zepékané těstoviny s brokolicí",
-        "d": "Školní salát",
+        "d": "Školní salát · Čaj jablko se skořicí, voda",
         "a": [
           1,
           3,
@@ -5215,6 +5235,11 @@
             "a": [
               9
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj jablko se skořicí, voda",
+            "a": []
           }
         ]
       }
@@ -5237,7 +5262,7 @@
         "c": "obed",
         "m": 1,
         "n": "Bratislavská vepřová plec",
-        "d": "Houskový knedlík",
+        "d": "Houskový knedlík · Čaj s bylinkami, voda",
         "a": [
           1,
           7,
@@ -5256,6 +5281,196 @@
           {
             "l": "Příloha",
             "n": "Houskový knedlík",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s bylinkami, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-07": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Bramboračka se sýrem",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Krupicová kaše s grankem a máslem",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krupicová kaše s grankem a máslem",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-08": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Z vaječné jíšky",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hrachová kaše, uzené maso, cibulka",
+        "d": "Chléb, okurka",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hrachová kaše, uzené maso, cibulka",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, okurka",
+            "a": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-09": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Pórková s lámanou pohankou",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové nudličky na gyrosu",
+        "d": "Dušená rýže",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové nudličky na gyrosu",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-10": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s drobením",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí plátek, rajská omáčka",
+        "d": "Těstoviny",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí plátek, rajská omáčka",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-11": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s rýžovými vločkami",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Pečené kuřecí stehno",
+        "d": "Vařené brambory s petrželkou",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečené kuřecí stehno",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory s petrželkou",
             "a": []
           }
         ]

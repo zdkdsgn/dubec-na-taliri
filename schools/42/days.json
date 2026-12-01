@@ -3611,12 +3611,17 @@
         "c": "obed2",
         "m": 2,
         "n": "Pohanka s restovanou zeleninou a slaninou",
-        "d": "",
+        "d": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
             "n": "Pohanka s restovanou zeleninou a slaninou",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
             "a": []
           }
         ]
@@ -3670,7 +3675,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Těstovinový rybí nákyp s rajčatovou salsou",
-        "d": "",
+        "d": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
         "a": [
           1,
           3,
@@ -3685,6 +3690,11 @@
               3,
               4
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
+            "a": []
           }
         ]
       }
