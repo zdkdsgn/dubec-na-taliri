@@ -5578,7 +5578,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Pomazánka fazolová, rohlík, zelenina, mléko",
+        "n": "Pomazánka fazolová, chléb, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -5587,7 +5587,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pomazánka fazolová, rohlík, zelenina, mléko",
+            "n": "Pomazánka fazolová, chléb, zelenina, mléko",
             "a": [
               1,
               7
@@ -5597,7 +5597,7 @@
       },
       {
         "c": "polevka",
-        "n": "Masový vývar s pohankou",
+        "n": "Kuřecí vývar s těstovinovou rýží",
         "d": "",
         "a": [
           1,
@@ -5607,22 +5607,20 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Pečený rybí karbanátek, bramborovo-celerové pyré",
+        "n": "Kuřecí medailonky, sýrová omáčka, špecle",
         "d": "Džus, voda",
         "a": [
           1,
           3,
-          4,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pečený rybí karbanátek, bramborovo-celerové pyré",
+            "n": "Kuřecí medailonky, sýrová omáčka, špecle",
             "a": [
               1,
               3,
-              4,
               7
             ]
           },
@@ -5695,7 +5693,7 @@
         "c": "obed",
         "m": 1,
         "n": "Zapečené šunkofleky",
-        "d": "Džus, voda",
+        "d": "Okurka steril. · Džus, voda",
         "a": [
           1,
           3,
@@ -5710,6 +5708,11 @@
               3,
               7
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Okurka steril.",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -5775,19 +5778,17 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Japonské rýžové kuličky s krůtím masem, šťouchané brambory s jarní cibulkou",
+        "n": "Vepřové maso dušené v mrkvi, vařený brambor",
         "d": "Džus, voda",
         "a": [
-          3,
-          7
+          1
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Japonské rýžové kuličky s krůtím masem, šťouchané brambory s jarní cibulkou",
+            "n": "Vepřové maso dušené v mrkvi, vařený brambor",
             "a": [
-              3,
-              7
+              1
             ]
           },
           {
@@ -5800,7 +5801,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Loupáček, ovoce, kakao",
+        "n": "Loupáček, ovoce, bikáva",
         "d": "",
         "a": [
           1,
@@ -5809,7 +5810,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Loupáček, ovoce, kakao",
+            "n": "Loupáček, ovoce, bikáva",
             "a": [
               1,
               3
@@ -5859,7 +5860,7 @@
         "c": "obed",
         "m": 1,
         "n": "Kynuté koláče s tvarohem a ovoce",
-        "d": "Džus, voda",
+        "d": "Kakao, voda",
         "a": [
           1,
           3,
@@ -5877,28 +5878,28 @@
           },
           {
             "l": "Nápoj",
-            "n": "Džus, voda",
-            "a": []
+            "n": "Kakao, voda",
+            "a": [
+              7
+            ]
           }
         ]
       },
       {
         "c": "svacina",
         "m": 1,
-        "n": "Vajíčková pomazánka, rohlík, zelenina, čaj",
+        "n": "Rohlík s Lučinou, jablko, čaj",
         "d": "",
         "a": [
           1,
-          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vajíčková pomazánka, rohlík, zelenina, čaj",
+            "n": "Rohlík s Lučinou, jablko, čaj",
             "a": [
               1,
-              3,
               7
             ]
           }
@@ -5912,18 +5913,20 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Pomazánka z tofu, slovácký chléb, zelenina, mléko",
+        "n": "Vajíčková pomazánka, bageta, zelenina, čaj",
         "d": "",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pomazánka z tofu, slovácký chléb, zelenina, mléko",
+            "n": "Vajíčková pomazánka, bageta, zelenina, čaj",
             "a": [
               1,
+              3,
               7
             ]
           }
@@ -5931,7 +5934,7 @@
       },
       {
         "c": "polevka",
-        "n": "Masový vývar s těstovinovou rýží",
+        "n": "Masový vývar s tarhoňou",
         "d": "",
         "a": [
           1,
@@ -5942,16 +5945,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Zeleninové rizoto sypané sýrem",
+        "n": "Pečený rybí karbanátek, bramborová kaše s kurkumou",
         "d": "Džus, voda",
         "a": [
+          1,
+          3,
+          4,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Zeleninové rizoto sypané sýrem",
+            "n": "Pečený rybí karbanátek, bramborová kaše s kurkumou",
             "a": [
+              1,
+              3,
+              4,
               7
             ]
           },
@@ -6661,6 +6670,181 @@
             "a": [
               1,
               7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Vanilkový puding s piškotem, ovoce, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vanilkový puding s piškotem, ovoce, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Zeleninová s kroupami",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Mořská treska na kmíně, brambor, dušená baby mrkvička",
+        "d": "Džus, voda",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Mořská treska na kmíně, brambor, dušená baby mrkvička",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Mozzarellová pomazánka s bazalkou, bageta, zelenina, mléko",
+        "d": "",
+        "a": [
+          1,
+          6,
+          7,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Mozzarellová pomazánka s bazalkou, bageta, zelenina, mléko",
+            "a": [
+              1,
+              6,
+              7,
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Vajíčková pomazánka s bramborem, chléb, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vajíčková pomazánka s bramborem, chléb, zelenina, čaj",
+            "a": [
+              1,
+              3,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Fazolová",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Dukátové buchtičky s krémem",
+        "d": "Mléko, voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dukátové buchtičky s krémem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Avokádová pomazánka, žitný rohlík, zelenina, bikáva",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Avokádová pomazánka, žitný rohlík, zelenina, bikáva",
+            "a": [
+              1,
+              3,
+              7,
+              10
             ]
           }
         ]

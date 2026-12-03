@@ -2989,9 +2989,10 @@
         "c": "obed",
         "m": 1,
         "n": "Vepřová kýta na smetaně",
-        "d": "Houskový knedlík · Jablko · Mléčný koktejl",
+        "d": "Houskové knedlíky · Jablko · Mléčný koktejl",
         "a": [
           1,
+          3,
           7,
           9
         ],
@@ -3007,9 +3008,10 @@
           },
           {
             "l": "Příloha",
-            "n": "Houskový knedlík",
+            "n": "Houskové knedlíky",
             "a": [
-              1
+              1,
+              3
             ]
           },
           {
@@ -3043,17 +3045,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuře na kari",
+        "n": "Kuřecí mls 1",
         "d": "Čínské nudle · Zeleninový salát · Ovocný čaj s citronem, mléko",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuře na kari",
-            "a": []
+            "n": "Kuřecí mls 1",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Příloha",
@@ -3148,7 +3155,7 @@
         "c": "obed",
         "m": 1,
         "n": "Rybí filé smažené",
-        "d": "Brambor · Kompot · Ovocný čaj, mléko",
+        "d": "Brambory · Kompot · Ovocný čaj, mléko",
         "a": [
           1,
           3,
@@ -3167,8 +3174,10 @@
           },
           {
             "l": "Příloha",
-            "n": "Brambor",
-            "a": []
+            "n": "Brambory",
+            "a": [
+              7
+            ]
           },
           {
             "l": "Doplněk",

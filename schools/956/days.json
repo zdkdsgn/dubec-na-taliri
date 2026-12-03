@@ -4184,6 +4184,7 @@
         "d": "Ovoce/kompot · Mléko, voda, čaj",
         "a": [
           1,
+          3,
           7,
           12
         ],
@@ -4193,6 +4194,7 @@
             "n": "Taštičky plněné povidly s posypkou, přelité máslem",
             "a": [
               1,
+              3,
               7,
               12
             ]
@@ -4238,17 +4240,17 @@
       },
       {
         "c": "polevka",
-        "n": "Luštěninová se zeleninou",
+        "n": "Zeleninová jemná s ovesnými vločkami",
         "d": "",
         "a": [
-          1
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané strouhaným sýrem",
-        "d": "Zeleninový salát · Voda, čaj, ochucená voda",
+        "n": "Flamendr s kuřecím a hovězím masem, dušená rýže",
+        "d": "Sterilovaný okurek · Voda, čaj, ochucená voda",
         "a": [
           1,
           3,
@@ -4257,7 +4259,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané strouhaným sýrem",
+            "n": "Flamendr s kuřecím a hovězím masem, dušená rýže",
             "a": [
               1,
               3
@@ -4265,7 +4267,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Zeleninový salát",
+            "n": "Sterilovaný okurek",
             "a": [
               10
             ]
@@ -4304,36 +4306,38 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninová jemná s ovesnými vločkami",
+        "n": "Luštěninová polévka",
         "d": "",
         "a": [
+          1,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí flamendr, dušená rýže",
-        "d": "Čerstvá zelenina · Voda, čaj, voda s citronem",
+        "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané strouhaným sýrem",
+        "d": "Zeleninový salát · Voda, čaj, voda s citronem",
         "a": [
           1,
-          9,
+          3,
           10
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí flamendr, dušená rýže",
+            "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané strouhaným sýrem",
             "a": [
               1,
-              9,
-              10
+              3
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Čerstvá zelenina",
-            "a": []
+            "n": "Zeleninový salát",
+            "a": [
+              10
+            ]
           },
           {
             "l": "Nápoj",

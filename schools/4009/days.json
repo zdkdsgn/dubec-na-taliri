@@ -7013,47 +7013,38 @@
       },
       {
         "c": "polevka",
-        "n": "Kyselica",
+        "n": "Pórková s jáhlemi",
         "d": "",
         "a": [
-          1,
-          7,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Rybí filé zapečené se sýrem",
-        "d": "Bramborová kaše · Červená řepa · Džus / voda",
+        "n": "Bramborový guláš",
+        "d": "Pečivo · Ochucená voda",
         "a": [
-          4,
-          7
+          1
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Rybí filé zapečené se sýrem",
+            "n": "Bramborový guláš",
             "a": [
-              4,
-              7
-            ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Bramborová kaše",
-            "a": [
-              7
+              1
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Červená řepa",
-            "a": []
+            "n": "Pečivo",
+            "a": [
+              1
+            ]
           },
           {
             "l": "Nápoj",
-            "n": "Džus / voda",
+            "n": "Ochucená voda",
             "a": []
           }
         ]
@@ -7352,7 +7343,7 @@
         "c": "obed",
         "m": 1,
         "n": "Hamburská dančí kýta",
-        "d": "Kynutý knedlík s ovesnými vločkami · Džus / voda",
+        "d": "Kynutý knedlík se špaldou · Džus / voda",
         "a": [
           1,
           3,
@@ -7371,7 +7362,7 @@
           },
           {
             "l": "Příloha",
-            "n": "Kynutý knedlík s ovesnými vločkami",
+            "n": "Kynutý knedlík se špaldou",
             "a": [
               1,
               3,
@@ -7452,38 +7443,47 @@
       },
       {
         "c": "polevka",
-        "n": "Pórková s jáhlemi",
+        "n": "Kyselica",
         "d": "",
         "a": [
+          1,
+          7,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Bramborový guláš s hlívou ústřičnou",
-        "d": "Pečivo · Ochucená voda",
+        "n": "Rybí filé zapečené se sýrem",
+        "d": "Bramborová kaše · Červená řepa · Džus / voda",
         "a": [
-          1
+          4,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bramborový guláš s hlívou ústřičnou",
+            "n": "Rybí filé zapečené se sýrem",
             "a": [
-              1
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": [
+              7
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Pečivo",
-            "a": [
-              1
-            ]
+            "n": "Červená řepa",
+            "a": []
           },
           {
             "l": "Nápoj",
-            "n": "Ochucená voda",
+            "n": "Džus / voda",
             "a": []
           }
         ]

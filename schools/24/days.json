@@ -4105,7 +4105,9 @@
         "d": "Ovocný džus voda",
         "a": [
           1,
-          4
+          4,
+          9,
+          10
         ],
         "p": [
           {
@@ -4113,7 +4115,9 @@
             "n": "Ryba s bulgurem, zel.obloha",
             "a": [
               1,
-              4
+              4,
+              9,
+              10
             ]
           },
           {
@@ -4625,6 +4629,345 @@
             "a": [
               1,
               7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-14": {
+    "vydej": "11:40–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Z červené čočky s batáty",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Zeleninové rizoto, se sýrem",
+        "d": "Ovocný džus voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninové rizoto, se sýrem",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Ryba s bramborem",
+        "d": "Ovocný džus voda",
+        "a": [
+          4
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ryba s bramborem",
+            "a": [
+              4
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-15": {
+    "vydej": "11:40–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s játrovými knedlíčky",
+        "d": "",
+        "a": [
+          1,
+          3
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuře na paprice, těstoviny",
+        "d": "Ovoce · Ovocný džus voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuře na paprice, těstoviny",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Francouzské brambory",
+        "d": "Ovoce · Ovocný džus voda",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Francouzské brambory",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-16": {
+    "vydej": "11:40–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Gulášová",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Milánské špagety sypané sýrem",
+        "d": "Ovocný džus voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Milánské špagety sypané sýrem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Řecký salát s olivami, pečivo",
+        "d": "Ovocný džus voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Řecký salát s olivami, pečivo",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-17": {
+    "vydej": "11:40–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s nudlemi",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čočka na kyselo, párek, okurka",
+        "d": "Ovoce · Ovocný džus voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočka na kyselo, párek, okurka",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Nudle s tvarohem",
+        "d": "Ovoce · Ovocný džus voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Nudle s tvarohem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-18": {
+    "vydej": "11:40–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Česnečka s krupkami a bramborem",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Drůbeží sekaná, brambory",
+        "d": "Ovocný džus voda",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Drůbeží sekaná, brambory",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný džus voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Hovězí líčka, bramborová kaše",
+        "d": "Ovocný džus voda",
+        "a": [
+          1,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí líčka, bramborová kaše",
+            "a": [
+              1,
+              7,
+              9
             ]
           },
           {

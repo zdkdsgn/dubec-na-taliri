@@ -5609,7 +5609,7 @@
         "c": "obed",
         "m": 1,
         "n": "Bezmasé italské špagety, sýr",
-        "d": "Kompot · 100% mošt, voda, mléko",
+        "d": "Mandarinkový kompot · 100% mošt, voda, mléko",
         "a": [
           1,
           3,
@@ -5627,7 +5627,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Kompot",
+            "n": "Mandarinkový kompot",
             "a": []
           },
           {
@@ -5643,7 +5643,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Pečené kuřecí stehno po španělsku",
-        "d": "Rýže · Kompot · 100% mošt, voda, mléko",
+        "d": "Rýže · Mandarinkový kompot · 100% mošt, voda, mléko",
         "a": [
           1,
           7
@@ -5664,7 +5664,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Kompot",
+            "n": "Mandarinkový kompot",
             "a": []
           },
           {
@@ -6682,6 +6682,264 @@
             "l": "Jídlo",
             "n": "Nový rok",
             "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Se selskými trhánky",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Nudle s tvarohem a cukrem",
+        "d": "Ledový čaj, voda, kapučínek",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Nudle s tvarohem a cukrem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ledový čaj, voda, kapučínek",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Sekaná pečeně, medová hořčice",
+        "d": "Brambory · Ledový čaj, voda, kapučínek",
+        "a": [
+          1,
+          3,
+          7,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sekaná pečeně, medová hořčice",
+            "a": [
+              1,
+              3,
+              7,
+              10
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ledový čaj, voda, kapučínek",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Se sýrovým svítkem",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí indonéské kari",
+        "d": "Jasmínová rýže · Ovoce · Neslazený ovocný čaj, voda, mléko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí indonéské kari",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Jasmínová rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Neslazený ovocný čaj, voda, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Vejce vařené, koprová omáčka",
+        "d": "Brambory · Ovoce · Neslazený ovocný čaj, voda, mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vejce vařené, koprová omáčka",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Neslazený ovocný čaj, voda, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Fasolada (řecká fazolová polévka) ŘECKO",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová pečené, kysané zelí",
+        "d": "Bramborové knedlíky · Sirup, voda, horká čokoláda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová pečené, kysané zelí",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborové knedlíky",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Sirup, voda, horká čokoláda",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Bezmasé lasagne se sýrovou omáčkou",
+        "d": "Sirup, voda, horká čokoláda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bezmasé lasagne se sýrovou omáčkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Sirup, voda, horká čokoláda",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }

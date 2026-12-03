@@ -5278,7 +5278,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Jogurt bílý slazený ovocem, cereálie, voda, mléko",
+        "n": "Bageta, pomazánka rybičková, okurek, paprika, mléko, čaj",
         "d": "",
         "a": [
           1,
@@ -5288,7 +5288,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Jogurt bílý slazený ovocem, cereálie, voda, mléko",
+            "n": "Bageta, pomazánka rybičková, okurek, paprika, mléko, čaj",
             "a": [
               1,
               4,
@@ -5299,11 +5299,9 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninová",
+        "n": "Květáková",
         "d": "",
-        "a": [
-          1
-        ]
+        "a": []
       },
       {
         "c": "obed",
@@ -5373,7 +5371,7 @@
         "c": "obed",
         "m": 1,
         "n": "Hrachová kaše s okurkou a smaženou cibulkou",
-        "d": "Chléb · Jablko · Čaj, voda citronová",
+        "d": "Chléb · Čaj, voda citronová",
         "a": [
           1
         ],
@@ -5389,11 +5387,6 @@
             "a": [
               1
             ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Jablko",
-            "a": []
           },
           {
             "l": "Nápoj",
@@ -5430,14 +5423,20 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Bageta se smetanovým sýrem, okurek, mléčný nápoj",
+        "n": "Chléb, cizrnová pomazánka s lučinou, okurek, mléko",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bageta se smetanovým sýrem, okurek, mléčný nápoj",
-            "a": []
+            "n": "Chléb, cizrnová pomazánka s lučinou, okurek, mléko",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       },
@@ -5611,7 +5610,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Míchaná vejce se zeleninovou oblohou, pečivo, mléko",
+        "n": "Rohlík, mix žervé s cottage, zelenina, teplý čaj, mléko",
         "d": "",
         "a": [
           1,
@@ -5621,7 +5620,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Míchaná vejce se zeleninovou oblohou, pečivo, mléko",
+            "n": "Rohlík, mix žervé s cottage, zelenina, teplý čaj, mléko",
             "a": [
               1,
               3,
