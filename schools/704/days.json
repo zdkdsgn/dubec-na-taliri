@@ -7122,7 +7122,7 @@
         "c": "obed",
         "m": 1,
         "n": "KATŮV ŠLEH",
-        "d": "BRAMBORÁČKY · KIWI NÁPOJ, MLÉKO",
+        "d": "BRAMBORÁČKY · KIWI NÁPOJ, VODA S POMERANČEM",
         "a": [
           1,
           3,
@@ -7147,10 +7147,8 @@
           },
           {
             "l": "Nápoj",
-            "n": "KIWI NÁPOJ, MLÉKO",
-            "a": [
-              7
-            ]
+            "n": "KIWI NÁPOJ, VODA S POMERANČEM",
+            "a": []
           }
         ]
       },
@@ -7235,7 +7233,7 @@
         "c": "obed",
         "m": 1,
         "n": "PLNĚNÉ KNEDLÍKY S POVIDLY A TVAROHEM",
-        "d": "HRUŠKA · JAHODOVÝ ČAJ, MLÉKO",
+        "d": "MANDARINKA · JAHODOVÝ ČAJ, MLÉKO",
         "a": [
           1,
           3,
@@ -7253,7 +7251,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "HRUŠKA",
+            "n": "MANDARINKA",
             "a": []
           },
           {
@@ -7344,7 +7342,7 @@
         "c": "obed",
         "m": 1,
         "n": "ČOČKA NA KYSELO",
-        "d": "VEJCE, ROHLÍK · KYSELÁ OKURKA · JAHODOVÝ SIRUP S LIMETKOU, VODA S CITRÓNEM",
+        "d": "VEJCE, ROHLÍK · KYSELÁ OKURKA · JAHODOVÝ SIRUP S LIMETKOU, VODA S MÁTOU",
         "a": [
           1,
           3,
@@ -7375,7 +7373,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "JAHODOVÝ SIRUP S LIMETKOU, VODA S CITRÓNEM",
+            "n": "JAHODOVÝ SIRUP S LIMETKOU, VODA S MÁTOU",
             "a": []
           }
         ]
@@ -7455,7 +7453,6 @@
         "d": "",
         "a": [
           1,
-          3,
           7
         ]
       },
@@ -8127,11 +8124,10 @@
       },
       {
         "c": "polevka",
-        "n": "VLOČKOVÁ",
+        "n": "VEPŘOVÝ VÝVAR S RÝŽÍ",
         "d": "",
         "a": [
-          1,
-          3
+          9
         ]
       },
       {
@@ -8205,7 +8201,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "ROHLÍK, POMAZÁNKOVÉ MÁSLO",
+        "n": "CHLÉB, POMAZÁNKOVÉ MÁSLO",
         "d": "ZELENINA · HORKÁ ČOKOLÁDA, MALINOVÝ ČAJ",
         "a": [
           1,
@@ -8214,7 +8210,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "ROHLÍK, POMAZÁNKOVÉ MÁSLO",
+            "n": "CHLÉB, POMAZÁNKOVÉ MÁSLO",
             "a": [
               1,
               7
@@ -8236,9 +8232,11 @@
       },
       {
         "c": "polevka",
-        "n": "KUŘECÍ VÝVAR S RÝŽÍ A HRÁŠKEM",
+        "n": "KRUPICOVÁ",
         "d": "",
         "a": [
+          1,
+          3,
           9
         ]
       },
@@ -8249,6 +8247,7 @@
         "d": "TĚSTOVINY · MALINOVÝ ČAJ, VODA S POMERANČEM",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
@@ -8263,7 +8262,10 @@
           {
             "l": "Příloha",
             "n": "TĚSTOVINY",
-            "a": []
+            "a": [
+              1,
+              3
+            ]
           },
           {
             "l": "Nápoj",
@@ -8275,18 +8277,20 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "ROHLÍK, ŽERVE",
+        "n": "OVOCNÁ PŘESNÍDÁVKA, PIŠKOTY",
         "d": "OVOCE · MALINOVÝ ČAJ",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "ROHLÍK, ŽERVE",
+            "n": "OVOCNÁ PŘESNÍDÁVKA, PIŠKOTY",
             "a": [
               1,
+              3,
               7
             ]
           },

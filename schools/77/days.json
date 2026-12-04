@@ -5881,7 +5881,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Guláš z vepřového masa",
+        "n": "Guláš z hovězího masa",
         "d": "Těstoviny · Ovocná přesnídávka · Sirup, voda, mléko",
         "a": [
           1,
@@ -5891,9 +5891,10 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Guláš z vepřového masa",
+            "n": "Guláš z hovězího masa",
             "a": [
-              1
+              1,
+              7
             ]
           },
           {
@@ -6936,6 +6937,102 @@
           {
             "l": "Nápoj",
             "n": "Sirup, voda, horká čokoláda",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Moravská cibulačka s houstičkou",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Zeleninový bulgur po srbsku, sýr",
+        "d": "Kyselá okurka · Mrkvový salát s ananasem · 100% mošt, voda, bílá káva",
+        "a": [
+          1,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový bulgur po srbsku, sýr",
+            "a": [
+              1,
+              7,
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Kyselá okurka",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát s ananasem",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "100% mošt, voda, bílá káva",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Vepřové medailonky",
+        "d": "Pečené brambory, dresink · Mrkvový salát s ananasem · 100% mošt, voda, bílá káva",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové medailonky",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Pečené brambory, dresink",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát s ananasem",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "100% mošt, voda, bílá káva",
             "a": [
               1,
               7

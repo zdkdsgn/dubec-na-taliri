@@ -3241,9 +3241,10 @@
         "c": "obed",
         "m": 1,
         "n": "Bulgureto se žampiony",
-        "d": "Zelný salát s ovocem · Vitamax nápoj, voda, mléko",
+        "d": "Zelný salát s ovocem · Kukuřičné trubičky · Vitamax nápoj, voda, mléko, bílá káva",
         "a": [
           1,
+          6,
           7
         ],
         "p": [
@@ -3260,8 +3261,16 @@
             "a": []
           },
           {
+            "l": "Doplněk",
+            "n": "Kukuřičné trubičky",
+            "a": [
+              6,
+              7
+            ]
+          },
+          {
             "l": "Nápoj",
-            "n": "Vitamax nápoj, voda, mléko",
+            "n": "Vitamax nápoj, voda, mléko, bílá káva",
             "a": [
               7
             ]
@@ -3444,7 +3453,7 @@
         "c": "obed",
         "m": 1,
         "n": "Sedlácké těstoviny",
-        "d": "Ovocná šťáva, voda, mléko",
+        "d": "Zeleninový salát s cizrnou · Ovocná šťáva, voda, mléko",
         "a": [
           1,
           3,
@@ -3458,6 +3467,11 @@
               1,
               3
             ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Zeleninový salát s cizrnou",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -3529,7 +3543,7 @@
         "c": "obed",
         "m": 1,
         "n": "Vepřové maso na paprice",
-        "d": "Těstoviny · Vitaminový nápoj, voda, mléko",
+        "d": "Těstoviny · Termix · Vitaminový nápoj, voda, mléko",
         "a": [
           1,
           3,
@@ -3550,6 +3564,13 @@
             "a": [
               1,
               3
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Termix",
+            "a": [
+              7
             ]
           },
           {

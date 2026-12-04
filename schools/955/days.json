@@ -5441,16 +5441,18 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Bramborové šulánky s posypkou přelité máslem",
+        "n": "Těstoviny s posypkou polité máslem",
         "d": "Ovoce/kompot · Voda, bylinkový čaj",
         "a": [
+          1,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bramborové šulánky s posypkou přelité máslem",
+            "n": "Těstoviny s posypkou polité máslem",
             "a": [
+              1,
               7
             ]
           },
@@ -5513,7 +5515,7 @@
       },
       {
         "c": "polevka",
-        "n": "Luštěninová se zeleninou",
+        "n": "Jemná zeleninová s vločkami",
         "d": "",
         "a": [
           1,
@@ -5523,27 +5525,27 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané sýrem",
-        "d": "Zeleninový salát · Ovocná voda, čaj",
+        "n": "Flamendr s kuřecím a krůtím masem, dušená rýže",
+        "d": "Sterilovaný okurek · Ovocná voda, čaj",
         "a": [
           1,
-          3,
-          7
+          10
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané sýrem",
+            "n": "Flamendr s kuřecím a krůtím masem, dušená rýže",
             "a": [
               1,
-              3,
-              7
+              10
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Zeleninový salát",
-            "a": []
+            "n": "Sterilovaný okurek",
+            "a": [
+              10
+            ]
           },
           {
             "l": "Nápoj",
@@ -5601,33 +5603,37 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninová jemná s ovesnými vločkami",
+        "n": "Luštěninová polévka",
         "d": "",
         "a": [
+          1,
+          3,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Flamendr s kuřecím masem, dušená barevná rýže",
-        "d": "Zeleninová obloha (paprika, okurek, rajče) · Ovocná voda, čaj",
+        "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané sýrem",
+        "d": "Čerstvá zelenina dle výběru · Ovocná voda, čaj",
         "a": [
           1,
-          10
+          3,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Flamendr s kuřecím masem, dušená barevná rýže",
+            "n": "Tarhoňové rizoto s mletým masem a zeleninou, sypané sýrem",
             "a": [
               1,
-              10
+              3,
+              7
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Zeleninová obloha (paprika, okurek, rajče)",
+            "n": "Čerstvá zelenina dle výběru",
             "a": []
           },
           {

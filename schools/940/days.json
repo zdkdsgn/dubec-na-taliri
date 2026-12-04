@@ -5300,7 +5300,10 @@
         "c": "polevka",
         "n": "Pol. krupicová s vejcem",
         "d": "",
-        "a": []
+        "a": [
+          1,
+          3
+        ]
       },
       {
         "c": "obed",
@@ -5308,6 +5311,7 @@
         "n": "Zapečené brambory s brokolicí, smetanou a sýrem",
         "d": "Ovocný čaj",
         "a": [
+          3,
           7
         ],
         "p": [
@@ -5315,6 +5319,7 @@
             "l": "Jídlo",
             "n": "Zapečené brambory s brokolicí, smetanou a sýrem",
             "a": [
+              3,
               7
             ]
           },
@@ -5359,7 +5364,7 @@
         "c": "presnidavka",
         "m": 1,
         "n": "Lososová pěna, královský chléb",
-        "d": "Mléko, okurek",
+        "d": "Mléko, jablko",
         "a": [
           1,
           3,
@@ -5377,7 +5382,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, okurek",
+            "n": "Mléko, jablko",
             "a": []
           }
         ]

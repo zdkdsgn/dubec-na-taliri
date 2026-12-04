@@ -5896,7 +5896,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Máslo, rohlík, mix zeleniny",
+        "n": "Máslo, veka, mix zeleniny",
         "d": "Voda, čaj, mléko",
         "a": [
           1,
@@ -5906,7 +5906,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Máslo, rohlík, mix zeleniny",
+            "n": "Máslo, veka, mix zeleniny",
             "a": [
               1,
               3,
@@ -5953,7 +5953,9 @@
           {
             "l": "Nápoj",
             "n": "Voda, mléko",
-            "a": []
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -6022,26 +6024,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Zapečené brambory s mletým masem",
-        "d": "Voda",
+        "n": "Srbské rizoto, okurek",
+        "d": "Voda s okurkou",
         "a": [
-          1,
-          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Zapečené brambory s mletým masem",
+            "n": "Srbské rizoto, okurek",
             "a": [
-              1,
-              3,
               7
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Voda",
+            "n": "Voda s okurkou",
             "a": []
           }
         ]
@@ -6204,8 +6202,9 @@
         "c": "obed",
         "m": 1,
         "n": "Po burgundsku",
-        "d": "Rýže s hráškem · Voda",
+        "d": "Bulgur s hráškem · Voda",
         "a": [
+          1,
           9
         ],
         "p": [
@@ -6218,8 +6217,10 @@
           },
           {
             "l": "Příloha",
-            "n": "Rýže s hráškem",
-            "a": []
+            "n": "Bulgur s hráškem",
+            "a": [
+              1
+            ]
           },
           {
             "l": "Nápoj",
@@ -6292,7 +6293,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí kari, celestýnky, jablko",
+        "n": "Kuřecí kari, těstoviny, jablko",
         "d": "Voda",
         "a": [
           1,
@@ -6302,7 +6303,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí kari, celestýnky, jablko",
+            "n": "Kuřecí kari, těstoviny, jablko",
             "a": [
               1,
               3,

@@ -6092,7 +6092,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Rohlík, apetito, zelenina, sirup",
+        "n": "Rohlík, mozzarella, rajče, čaj",
         "d": "",
         "a": [
           1,
@@ -6101,7 +6101,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Rohlík, apetito, zelenina, sirup",
+            "n": "Rohlík, mozzarella, rajče, čaj",
             "a": [
               1,
               7
@@ -6270,7 +6270,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Špaldový chléb s máslem a zeleninou, čaj",
+        "n": "Chléb slunečnicový s máslem, ovoce, čaj",
         "d": "",
         "a": [
           1,
@@ -6279,7 +6279,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Špaldový chléb s máslem a zeleninou, čaj",
+            "n": "Chléb slunečnicový s máslem, ovoce, čaj",
             "a": [
               1,
               7
@@ -6583,21 +6583,23 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Vánočka, ovoce, mléko",
+        "n": "Skořicový šnek, ovoce, mléko",
         "d": "",
         "a": [
           1,
           3,
+          5,
           7,
           8
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vánočka, ovoce, mléko",
+            "n": "Skořicový šnek, ovoce, mléko",
             "a": [
               1,
               3,
+              5,
               7,
               8
             ]
@@ -6747,7 +6749,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Grahamový rohlík, eidam, ovoce, čaj",
+        "n": "Chléb, philadelphie, zelenina, čaj",
         "d": "",
         "a": [
           1,
@@ -6756,7 +6758,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Grahamový rohlík, eidam, ovoce, čaj",
+            "n": "Chléb, philadelphie, zelenina, čaj",
             "a": [
               1,
               7
@@ -6865,6 +6867,28 @@
     "vydej": "11:30–13:00",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Sedlácký chléb, tunáková pěna, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sedlácký chléb, tunáková pěna, zelenina, čaj",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Zeleninová s cizrnou",
         "d": "",
@@ -6906,12 +6930,56 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rohlík s máslem a ovocem, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík s máslem a ovocem, mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-22": {
     "vydej": "11:30–13:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Vánočka, ovoce, mléko",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vánočka, ovoce, mléko",
+            "a": [
+              1,
+              3,
+              7,
+              8
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Kuřecí vývar",
@@ -6951,6 +7019,28 @@
             "l": "Nápoj",
             "n": "Nápoj",
             "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Sýr a křup, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sýr a křup, zelenina, čaj",
+            "a": [
+              1,
+              3,
+              7
+            ]
           }
         ]
       }
