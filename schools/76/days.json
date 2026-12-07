@@ -9622,432 +9622,766 @@
     }
   },
   "2026-12-07": {
-    "vydej": "11:00–13:59",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "S játrovou zavářkou",
-        "d": "",
-        "a": [
-          1,
-          3,
-          6,
-          7,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Ovocné knedlíky s tvarohem a cukrem",
-        "d": "Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Ovocné knedlíky s tvarohem a cukrem",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Rohlík, rama. zelenina",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
               1,
               3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Rohlík, rama. zelenina",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "svacina",
+            "m": 1,
+            "n": "Chléb, drožďová pomazánka, ovoce",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
+              1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Chléb, drožďová pomazánka, ovoce",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       },
-      {
-        "c": "obed2",
-        "m": 2,
-        "n": "Krůtí nudličky na kari",
-        "d": "Kuskus · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          6,
-          7
-        ],
-        "p": [
+      "zs": {
+        "vydej": "11:00–13:59",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Krůtí nudličky na kari",
+            "c": "polevka",
+            "n": "S játrovou zavářkou",
+            "d": "",
             "a": [
-              6
+              1,
+              3,
+              6,
+              7,
+              9
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Kuskus",
+            "c": "obed",
+            "m": 1,
+            "n": "Ovocné knedlíky s tvarohem a cukrem",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
-              1
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
-            "a": [
+              1,
+              3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Ovocné knedlíky s tvarohem a cukrem",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "c": "obed2",
+            "m": 2,
+            "n": "Krůtí nudličky na kari",
+            "d": "Kuskus · Čaj s citronem, mléko, voda",
+            "a": [
+              1,
+              6,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Krůtí nudličky na kari",
+                "a": [
+                  6
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Kuskus",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-08": {
-    "vydej": "11:00–13:59",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Rybí s krutony",
-        "d": "",
-        "a": [
-          1,
-          3,
-          4,
-          6,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Hovězí plátek na houbách",
-        "d": "Brambor · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Hovězí plátek na houbách",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Celozrnná kaiserka, hermelínová pomazánka, zelenina",
+            "d": "Čaj s citronem, bílá káva, voda",
             "a": [
-              1
+              1,
+              3,
+              6,
+              7,
+              11
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Celozrnná kaiserka, hermelínová pomazánka, zelenina",
+                "a": [
+                  1,
+                  3,
+                  7,
+                  11
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, bílá káva, voda",
+                "a": [
+                  1,
+                  6,
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Brambor",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "svacina",
+            "m": 1,
+            "n": "Muffin, ovoce",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
+              1,
+              3,
+              6,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Muffin, ovoce",
+                "a": [
+                  1,
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       },
-      {
-        "c": "obed2",
-        "m": 2,
-        "n": "Zeleninový salát s kuřecím masem, dip",
-        "d": "Bílé pečivo · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+      "zs": {
+        "vydej": "11:00–13:59",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Zeleninový salát s kuřecím masem, dip",
+            "c": "polevka",
+            "n": "Rybí s krutony",
+            "d": "",
             "a": [
-              7
+              1,
+              3,
+              4,
+              6,
+              9
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Bílé pečivo",
+            "c": "obed",
+            "m": 1,
+            "n": "Hovězí plátek na houbách",
+            "d": "Brambor · Čaj s citronem, mléko, voda",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Hovězí plátek na houbách",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Brambor",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "c": "obed2",
+            "m": 2,
+            "n": "Zeleninový salát s kuřecím masem, dip",
+            "d": "Bílé pečivo · Čaj s citronem, mléko, voda",
             "a": [
               1,
               3,
               7
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
-            "a": [
-              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Zeleninový salát s kuřecím masem, dip",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bílé pečivo",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-09": {
-    "vydej": "11:00–13:59",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Hovězí s noky",
-        "d": "",
-        "a": [
-          1,
-          3,
-          6,
-          7,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Plněný paprikový lusk, tomatová omáčka",
-        "d": "Těstoviny · Ovoce · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Plněný paprikový lusk, tomatová omáčka",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Bílý jogurt, ovoce",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
-              1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Bílý jogurt, ovoce",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Těstoviny",
+            "c": "svacina",
+            "m": 1,
+            "n": "Houska, tavený sýr, zelenina",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
               1,
-              3
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
-            "a": [
+              3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Houska, tavený sýr, zelenina",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       },
-      {
-        "c": "obed2",
-        "m": 2,
-        "n": "Vařené vejce, čočka beluga, obloha",
-        "d": "Ovoce · Čaj s citronem, mléko, voda",
-        "a": [
-          3,
-          7,
-          9
-        ],
-        "p": [
+      "zs": {
+        "vydej": "11:00–13:59",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Vařené vejce, čočka beluga, obloha",
+            "c": "polevka",
+            "n": "Hovězí s noky",
+            "d": "",
             "a": [
+              1,
               3,
+              6,
               7,
               9
             ]
           },
           {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
+            "c": "obed",
+            "m": 1,
+            "n": "Plněný paprikový lusk, tomatová omáčka",
+            "d": "Těstoviny · Ovoce · Čaj s citronem, mléko, voda",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Plněný paprikový lusk, tomatová omáčka",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Těstoviny",
+                "a": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovoce",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
+            ]
           },
           {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "obed2",
+            "m": 2,
+            "n": "Vařené vejce, čočka beluga, obloha",
+            "d": "Ovoce · Čaj s citronem, mléko, voda",
             "a": [
-              7
+              3,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Vařené vejce, čočka beluga, obloha",
+                "a": [
+                  3,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovoce",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-10": {
-    "vydej": "11:00–13:59",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Ovarová s kroupami",
-        "d": "",
-        "a": [
-          1,
-          6,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Krůtí ragú s asijskou zeleninou",
-        "d": "Rýže · Ovoce · Čaj s citronem, mléko, voda",
-        "a": [
-          6,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Krůtí ragú s asijskou zeleninou",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Chléb, tvarohová pomazánka s řapíkatým celerem, ovoce",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
-              6
+              1,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Chléb, tvarohová pomazánka s řapíkatým celerem, ovoce",
+                "a": [
+                  1,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Rýže",
-            "a": []
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
-            "a": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "c": "obed2",
-        "m": 2,
-        "n": "Sekaná pečeně",
-        "d": "Bramborový salát · Ovoce · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7,
-          9
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Sekaná pečeně",
+            "c": "svacina",
+            "m": 1,
+            "n": "Sýrový rohlík, zelenina",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
               1,
               3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Sýrový rohlík, zelenina",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
-          },
+          }
+        ]
+      },
+      "zs": {
+        "vydej": "11:00–13:59",
+        "chody": [
           {
-            "l": "Příloha",
-            "n": "Bramborový salát",
+            "c": "polevka",
+            "n": "Ovarová s kroupami",
+            "d": "",
             "a": [
-              3,
-              7,
+              1,
+              6,
               9
             ]
           },
           {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
+            "c": "obed",
+            "m": 1,
+            "n": "Krůtí ragú s asijskou zeleninou",
+            "d": "Rýže · Ovoce · Čaj s citronem, mléko, voda",
+            "a": [
+              6,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Krůtí ragú s asijskou zeleninou",
+                "a": [
+                  6
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Rýže",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovoce",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
+            ]
           },
           {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "obed2",
+            "m": 2,
+            "n": "Sekaná pečeně",
+            "d": "Bramborový salát · Ovoce · Čaj s citronem, mléko, voda",
             "a": [
-              7
+              1,
+              3,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Sekaná pečeně",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborový salát",
+                "a": [
+                  3,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Ovoce",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-11": {
-    "vydej": "11:00–13:59",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Zeleninová s ovesnými vločkami",
-        "d": "",
-        "a": [
-          1,
-          6,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Moravský vrabec",
-        "d": "Bramborový knedlík, špenát · Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Moravský vrabec",
-            "a": []
-          },
-          {
-            "l": "Příloha",
-            "n": "Bramborový knedlík, špenát",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Veka, vařené vejce, rama, zelenina",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
               1,
               3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Veka, vařené vejce, rama, zelenina",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "svacina",
+            "m": 1,
+            "n": "Kmínový chléb, květáková pomazánka, ovoce",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
+              1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Kmínový chléb, květáková pomazánka, ovoce",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       },
-      {
-        "c": "obed2",
-        "m": 2,
-        "n": "Špagety carbonara s parmazánem",
-        "d": "Čaj s citronem, mléko, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+      "zs": {
+        "vydej": "11:00–13:59",
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Špagety carbonara s parmazánem",
+            "c": "polevka",
+            "n": "Zeleninová s ovesnými vločkami",
+            "d": "",
+            "a": [
+              1,
+              6,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Moravský vrabec",
+            "d": "Bramborový knedlík, špenát · Čaj s citronem, mléko, voda",
             "a": [
               1,
               3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Moravský vrabec",
+                "a": []
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborový knedlík, špenát",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Nápoj",
-            "n": "Čaj s citronem, mléko, voda",
+            "c": "obed2",
+            "m": 2,
+            "n": "Špagety carbonara s parmazánem",
+            "d": "Čaj s citronem, mléko, voda",
             "a": [
+              1,
+              3,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Špagety carbonara s parmazánem",
+                "a": [
+                  1,
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj s citronem, mléko, voda",
+                "a": [
+                  7
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    }
   }
 }

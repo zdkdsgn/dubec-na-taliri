@@ -9990,7 +9990,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Obložené chlebíčky z francouzké bagety",
+        "n": "Obložené chlebíčky z francouzské",
         "d": "Džus, voda, čaj",
         "a": [
           1,
@@ -10000,7 +10000,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Obložené chlebíčky z francouzké bagety",
+            "n": "Obložené chlebíčky z francouzské",
             "a": [
               1,
               3,
@@ -10026,7 +10026,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Franfurtská vepřová pečeně",
+        "n": "Frankfurtská vepřová pečeně",
         "d": "Houskový knedlík · Džus, voda, čaj",
         "a": [
           1,
@@ -10036,7 +10036,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Franfurtská vepřová pečeně",
+            "n": "Frankfurtská vepřová pečeně",
             "a": [
               1,
               3,
@@ -10108,7 +10108,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Obložené chlebíčky z francouzké bagety",
+        "n": "Obložené chlebíčky z francouzské",
         "d": "Džus, voda, čaj",
         "a": [
           1,
@@ -10118,7 +10118,796 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Obložené chlebíčky z francouzké bagety",
+            "n": "Obložené chlebíčky z francouzské",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-14": {
+    "vydej": "10:30–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Žemlový nákyp s jablky",
+        "d": "Kakao",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Žemlový nákyp s jablky",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Hrstková se zeleninou",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuře Mexiko",
+        "d": "Divoká rýže · Kompot · Džus, voda, čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuře Mexiko",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Divoká rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Kompot",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Kuskus salát s kuřecím masem",
+        "d": "Bagetka · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuskus salát s kuřecím masem",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Bagetka",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Pomazánka z tresčích jater, vícezrnný chléb",
+        "d": "Zelenina · Džus, voda, čaj",
+        "a": [
+          3,
+          11
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pomazánka z tresčích jater, vícezrnný chléb",
+            "a": [
+              3,
+              11
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Žemlový nákyp s jablky",
+        "d": "Kakao",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Žemlový nákyp s jablky",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-15": {
+    "vydej": "10:30–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Hrášková pomazánka na celozrném pečivu",
+        "d": "Mandarinka · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hrášková pomazánka na celozrném pečivu",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mandarinka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Beskydská fazolová polévka",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí kapsa se sýrema špenátem",
+        "d": "Šťouchané brambory · Zeleninový salát · Džus, voda, čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí kapsa se sýrema špenátem",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Šťouchané brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninový salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Salát \"WALDORF\" s kuřecím masem",
+        "d": "Bagetka · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Salát \"WALDORF\" s kuřecím masem",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Bagetka",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s vajíčkovou pomazánkou",
+        "d": "Zelenina · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s vajíčkovou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Hrášková pomazánka na celozrném pečivu",
+        "d": "Mandarinka · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hrášková pomazánka na celozrném pečivu",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mandarinka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-16": {
+    "vydej": "10:30–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rýžová kaše s máslem",
+        "d": "Mléko",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rýžová kaše s máslem",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Kulajda",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí \"HAMBURGER\"",
+        "d": "Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí \"HAMBURGER\"",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Barevné knedlíky s uzeným, kysané zelí",
+        "d": "Džus, voda, čaj",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Barevné knedlíky s uzeným, kysané zelí",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Obložený sendvič",
+        "d": "Džus, voda, čaj",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Obložený sendvič",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rýžová kaše s máslem",
+        "d": "Mléko",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rýžová kaše s máslem",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-17": {
+    "vydej": "10:30–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Jablečná kapsička",
+        "d": "Dětské piškoty · Džus, voda, čaj",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jablečná kapsička",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Dětské piškoty",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Moravská zelňačka",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Srbské rizoto sypané sýrem",
+        "d": "Čalamáda · Džus, voda, čaj",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Srbské rizoto sypané sýrem",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Čalamáda",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Grilovaní šneci z kuřecího masa na čerstvém salátu",
+        "d": "Džus, voda, čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Grilovaní šneci z kuřecího masa na čerstvém salátu",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Paštiková pomazánka, žitný chléb, zelenina",
+        "d": "Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Paštiková pomazánka, žitný chléb, zelenina",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Jablečná kapsička",
+        "d": "Dětské piškoty · Džus, voda, čaj",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jablečná kapsička",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Dětské piškoty",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-18": {
+    "vydej": "10:30–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Koblih s marmeládou",
+        "d": "Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Koblih s marmeládou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Masový vývar s celestýnskými nudlemi",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Sekaná svíčková",
+        "d": "Domácí houkový knedlík · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sekaná svíčková",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Domácí houkový knedlík",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Falafel z luštěnin",
+        "d": "Různobarevný salát · Pita chleba · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          11
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Falafel z luštěnin",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Různobarevný salát",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pita chleba",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              8,
+              11
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rohlík s pomazánkovým máslem",
+        "d": "Zelenina · Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík s pomazánkovým máslem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Koblih s marmeládou",
+        "d": "Džus, voda, čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Koblih s marmeládou",
             "a": [
               1,
               3,

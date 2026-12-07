@@ -5626,27 +5626,58 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Přesnídávka",
+        "n": "Chléb, mrkvová pomazánka, kedlubna, ovocný čaj",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přesnídávka",
-            "a": []
+            "n": "Chléb, mrkvová pomazánka, kedlubna, ovocný čaj",
+            "a": [
+              1,
+              7
+            ]
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Jarní zeleninová",
+        "d": "",
+        "a": [
+          1,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Oběd",
-        "d": "",
-        "a": [],
+        "n": "Masové koule v rajské omáčce",
+        "d": "Těstoviny · Ovocná voda, voda",
+        "a": [
+          1
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd",
+            "n": "Masové koule v rajské omáčce",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocná voda, voda",
             "a": []
           }
         ]
@@ -5654,14 +5685,20 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Svačina",
+        "n": "Kaiserka, rama, ovocný talíř, caro",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svačina",
-            "a": []
+            "n": "Kaiserka, rama, ovocný talíř, caro",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }
@@ -5673,27 +5710,61 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Přesnídávka",
+        "n": "Sezamová raženka, rybičková pomazánka, zelenina, ovocný čaj",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          4,
+          7,
+          11
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přesnídávka",
-            "a": []
+            "n": "Sezamová raženka, rybičková pomazánka, zelenina, ovocný čaj",
+            "a": [
+              1,
+              4,
+              7,
+              11
+            ]
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Čočková s cizrnovým kapáním",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Oběd",
-        "d": "",
-        "a": [],
+        "n": "Kuřecí čínská směs",
+        "d": "Vařené brambory · Voda",
+        "a": [
+          6
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd",
+            "n": "Kuřecí čínská směs",
+            "a": [
+              6
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda",
             "a": []
           }
         ]
@@ -5701,14 +5772,18 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Svačina",
+        "n": "Mléčný koktejl s jahodovou příchutí, ovocný talíř",
         "d": "",
-        "a": [],
+        "a": [
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svačina",
-            "a": []
+            "n": "Mléčný koktejl s jahodovou příchutí, ovocný talíř",
+            "a": [
+              7
+            ]
           }
         ]
       }
@@ -5720,27 +5795,62 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Přesnídávka",
+        "n": "Vánočka, granko, ovocný talíř",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přesnídávka",
-            "a": []
+            "n": "Vánočka, granko, ovocný talíř",
+            "a": [
+              1,
+              7
+            ]
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Minestrone",
+        "d": "",
+        "a": [
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Oběd",
-        "d": "",
-        "a": [],
+        "n": "Rozlítaný ptáček",
+        "d": "Dušená rýže · Zelenina · Ochucená voda, voda",
+        "a": [
+          1,
+          3
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd",
+            "n": "Rozlítaný ptáček",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ochucená voda, voda",
             "a": []
           }
         ]
@@ -5748,14 +5858,20 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Svačina",
+        "n": "Grahamový rohlík, pomazánka maratonec, zelenina, ovocný čaj",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svačina",
-            "a": []
+            "n": "Grahamový rohlík, pomazánka maratonec, zelenina, ovocný čaj",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }
@@ -5767,27 +5883,62 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Přesnídávka",
+        "n": "Špaldový chléb, tvarohová rozhuda, ovocný čaj, zelenina",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přesnídávka",
-            "a": []
+            "n": "Špaldový chléb, tvarohová rozhuda, ovocný čaj, zelenina",
+            "a": [
+              1,
+              7
+            ]
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Drůbeží vývar s nudlemi",
+        "d": "",
+        "a": [
+          1,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Oběd",
-        "d": "",
-        "a": [],
+        "n": "Dančí gulášek",
+        "d": "Celozrnný knedlík · Voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd",
+            "n": "Dančí gulášek",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Celozrnný knedlík",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda",
             "a": []
           }
         ]
@@ -5795,14 +5946,20 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Svačina",
+        "n": "Cereálie s mlékem, ovoce",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svačina",
-            "a": []
+            "n": "Cereálie s mlékem, ovoce",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }
@@ -5814,42 +5971,77 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Přesnídávka",
+        "n": "Zapečené tousty s goudou, zeleninový talíř, šípkový čaj",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Přesnídávka",
-            "a": []
+            "n": "Zapečené tousty s goudou, zeleninový talíř, šípkový čaj",
+            "a": [
+              1,
+              7
+            ]
           }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Švédská rybí",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Oběd",
-        "d": "",
-        "a": [],
+        "n": "Nudle s mákem",
+        "d": "Mléko, voda",
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd",
-            "a": []
+            "n": "Nudle s mákem",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": [
+              7
+            ]
           }
         ]
       },
       {
         "c": "svacina",
         "m": 1,
-        "n": "Svačina",
+        "n": "Celozrnná bageta, česneková pomazánka, ovocný talíř, dětský čaj",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svačina",
-            "a": []
+            "n": "Celozrnná bageta, česneková pomazánka, ovocný talíř, dětský čaj",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }

@@ -4028,13 +4028,16 @@
         "n": "Zeleninový talíř se sýrovo-česnekovou pomazánkou",
         "d": "Chléb · Ovoce · Čaj, voda s citrónem",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Zeleninový talíř se sýrovo-česnekovou pomazánkou",
-            "a": []
+            "a": [
+              7
+            ]
           },
           {
             "l": "Příloha",
@@ -4569,17 +4572,19 @@
       {
         "c": "obed2",
         "m": 2,
-        "n": "Krupeto se zeleninou",
+        "n": "Krupeto se zeleninou sypané sýrem",
         "d": "Džus, voda s citrónem",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Krupeto se zeleninou",
+            "n": "Krupeto se zeleninou sypané sýrem",
             "a": [
-              1
+              1,
+              7
             ]
           },
           {
@@ -4629,6 +4634,376 @@
           {
             "l": "Nápoj",
             "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "------------",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "------------",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-14": {
+    "vydej": "12:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Drožďová",
+        "d": "",
+        "a": [
+          1,
+          3
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí maso na zázvoru",
+        "d": "Dušená rýže · Ovoce · Čaj, voda s citrónem",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí maso na zázvoru",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Těstovinový salát s čerstvou zeleninou a jogurtem",
+        "d": "Ovoce · Čaj, voda s citrónem",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Těstovinový salát s čerstvou zeleninou a jogurtem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-15": {
+    "vydej": "12:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s kroupami",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí na slanině",
+        "d": "Dušená rýže · Džus, voda s citrónem",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí na slanině",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Těstoviny s kuřecím masem a sýrovým přelivem",
+        "d": "Džus, voda s citrónem",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Těstoviny s kuřecím masem a sýrovým přelivem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda s citrónem",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-16": {
+    "vydej": "12:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Gulášová",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Krupicová kaše s kakaem",
+        "d": "Mrkvový salát s ananasem · Čaj, voda s citrónem",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krupicová kaše s kakaem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát s ananasem",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Zapečené filé s lečem",
+        "d": "Vařené brambory · Mrkvový salát s ananasem · Čaj, voda s citrónem",
+        "a": [
+          3,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečené filé s lečem",
+            "a": [
+              3,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát s ananasem",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-17": {
+    "vydej": "12:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s písmenky",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové na paprice",
+        "d": "Houskový knedlík · Čaj, voda s citrónem",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové na paprice",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Houskový knedlík",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Houbový kuba",
+        "d": "Kyselá okurka · Čaj, voda s citrónem",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houbový kuba",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Kyselá okurka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda s citrónem",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-18": {
+    "vydej": "12:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Falešná rybí",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Smažená treska",
+        "d": "Bramborová kaše · Salát z bílého zelí s řepou · Zimní punč, voda s citrónem",
+        "a": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Smažená treska",
+            "a": [
+              1,
+              3,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Salát z bílého zelí s řepou",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Zimní punč, voda s citrónem",
             "a": []
           }
         ]

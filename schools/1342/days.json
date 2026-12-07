@@ -7571,8 +7571,12 @@
         "c": "obed",
         "m": 1,
         "n": "Králík pečený na slanině",
-        "d": "Brambory · Čaj",
-        "a": [],
+        "d": "Rýže · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
@@ -7581,8 +7585,12 @@
           },
           {
             "l": "Příloha",
-            "n": "Brambory",
-            "a": []
+            "n": "Rýže",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",
@@ -8163,7 +8171,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Vepřové výpečky, dušený špenát",
+        "n": "Vepřové žebírko, dušený špenát",
         "d": "Bramborový knedlík · Voda s mátou a pomerančem",
         "a": [
           1,
@@ -8173,7 +8181,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vepřové výpečky, dušený špenát",
+            "n": "Vepřové žebírko, dušený špenát",
             "a": []
           },
           {
@@ -9293,6 +9301,125 @@
           {
             "l": "Nápoj",
             "n": "Voda s pomerančem a skořicí",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:40–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Ovesná kaše s hruškami",
+        "d": "Ovoce · Džus tropico",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ovesná kaše s hruškami",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus tropico",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Brokolicovo- celerová polévka s krutony",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Zapečené rybí filé pod bylinkovo – sýrovou krustou",
+        "d": "Brambory s petrželkou · Mrkvový salát s kukuřicí · Džus",
+        "a": [
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečené rybí filé pod bylinkovo – sýrovou krustou",
+            "a": [
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory s petrželkou",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát s kukuřicí",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb",
+        "d": "Mrkvová pomazánka · Zelenina · Džus",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Mrkvová pomazánka",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus",
             "a": []
           }
         ]

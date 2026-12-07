@@ -4258,22 +4258,16 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Krůtí prsa na paprice",
+        "n": "Kuřecí prsa na paprice",
         "d": "Těstoviny · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, ovocný čaj, voda",
         "a": [
-          1,
-          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Krůtí prsa na paprice",
-            "a": [
-              1,
-              3,
-              7
-            ]
+            "n": "Kuřecí prsa na paprice",
+            "a": []
           },
           {
             "l": "Příloha",
@@ -4983,6 +4977,26 @@
         ]
       },
       {
+        "c": "obed2",
+        "m": 1,
+        "n": "Čočka na kyselo, vařené vejce, srerilovaná okurka",
+        "d": "",
+        "a": [
+          3,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočka na kyselo, vařené vejce, srerilovaná okurka",
+            "a": [
+              3,
+              10
+            ]
+          }
+        ]
+      },
+      {
         "c": "svacina",
         "m": 1,
         "n": "Houska s taveným sýrem, rajče, mléko",
@@ -5036,7 +5050,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Podmáslový chléb s bylinkovou pomazánkou, ovoce, mléko",
+        "n": "Podmáslový chléb s lučinou, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -5046,7 +5060,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Podmáslový chléb s bylinkovou pomazánkou, ovoce, mléko",
+            "n": "Podmáslový chléb s lučinou, zelenina, mléko",
             "a": [
               1,
               3,
@@ -5067,7 +5081,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Zapečené těstoviny se šunkou a vejci, sterilovaná okurka",
+        "n": "Zapečené těstoviny se šunkou a vejci, sterilovaná řepa",
         "d": "FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, ovocný čaj, voda",
         "a": [
           7
@@ -5075,7 +5089,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Zapečené těstoviny se šunkou a vejci, sterilovaná okurka",
+            "n": "Zapečené těstoviny se šunkou a vejci, sterilovaná řepa",
             "a": []
           },
           {
@@ -5117,7 +5131,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Podmáslový chléb s bylinkovou pomazánkou, ovoce, mléko",
+        "n": "Podmáslový chléb s lučinou, zelenina, mléko",
         "d": "",
         "a": [
           1,
@@ -5127,7 +5141,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Podmáslový chléb s bylinkovou pomazánkou, ovoce, mléko",
+            "n": "Podmáslový chléb s lučinou, zelenina, mléko",
             "a": [
               1,
               3,
@@ -5207,6 +5221,36 @@
             "l": "Nápoj",
             "n": "Mléko, ovocný čaj, voda",
             "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 1,
+        "n": "Hovězí kýta na smetaně",
+        "d": "Houskové knedlíky",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí kýta na smetaně",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Houskové knedlíky",
+            "a": [
+              1,
+              3,
               7
             ]
           }
@@ -5540,6 +5584,32 @@
               3,
               4,
               7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 1,
+        "n": "Obalovaný losos s medem a hořčicí, ovocný kompot",
+        "d": "Vařené brambory",
+        "a": [
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Obalovaný losos s medem a hořčicí, ovocný kompot",
+            "a": [
+              4
             ]
           },
           {
@@ -5955,6 +6025,28 @@
         ]
       },
       {
+        "c": "obed2",
+        "m": 1,
+        "n": "Dukátové buchtičky s vanilkovým krémem, ovocný kompot",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dukátové buchtičky s vanilkovým krémem, ovocný kompot",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "svacina",
         "m": 1,
         "n": "Babiččin chléb s rybičkovou pomazánkou, zelenina, ovocný čaj",
@@ -6296,6 +6388,31 @@
         ]
       },
       {
+        "c": "obed2",
+        "m": 1,
+        "n": "Kuře alá bažant, zeleninový salát",
+        "d": "Divoká rýže, zeleninový salát",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuře alá bažant, zeleninový salát",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Divoká rýže, zeleninový salát",
+            "a": []
+          }
+        ]
+      },
+      {
         "c": "svacina",
         "m": 1,
         "n": "Veka s pomazánkovým máslem, zelenina, čaj",
@@ -6336,6 +6453,110 @@
               3,
               7
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Korunní chléb s bylinkovo – česnekovou pomazánkou, ovoce, mléko",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Korunní chléb s bylinkovo – česnekovou pomazánkou, ovoce, mléko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Gulášová",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Pečená tilápie na másle",
+        "d": "Vařené brambory · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, nápoj z ovocného koncentrátu, voda",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečená tilápie na másle",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty)",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, nápoj z ovocného koncentrátu, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Řemeslný chléb, žerve, zelenina, ovocný čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Řemeslný chléb, žerve, zelenina, ovocný čaj",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Korunní chléb s bylinkovo – česnekovou pomazánkou, zeleninová obloha, ovoce",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Korunní chléb s bylinkovo – česnekovou pomazánkou, zeleninová obloha, ovoce",
+            "a": []
           }
         ]
       }

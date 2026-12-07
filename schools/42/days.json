@@ -3867,12 +3867,11 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Kuřecí vývar s kapáním a zeleninou",
+        "n": "Kuřecí vývar se strouháním",
         "d": "",
         "a": [
           1,
-          3,
-          9
+          3
         ]
       },
       {
@@ -3917,7 +3916,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Těstovinový salát se šunkou a sýrem",
-        "d": "",
+        "d": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
         "a": [
           1,
           7
@@ -3930,6 +3929,11 @@
               1,
               7
             ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Pro nízký počet objednaných porcí se pokrm č. 2 NEVAŘÍ",
+            "a": []
           }
         ]
       }

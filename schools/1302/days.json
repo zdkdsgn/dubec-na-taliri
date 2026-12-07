@@ -3537,7 +3537,7 @@
         "c": "obed",
         "m": 1,
         "n": "Tvarohové šišky s vanilkovým pudinkem a jahodovým přelivem",
-        "d": "Ovoce · Čaj, voda",
+        "d": "ZŠ Ovoce · Čaj, voda",
         "a": [
           1,
           3,
@@ -3555,7 +3555,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Ovoce",
+            "n": "ZŠ Ovoce",
             "a": []
           },
           {
@@ -3742,7 +3742,7 @@
         "c": "obed",
         "m": 1,
         "n": "Mikulášská sýrová pizza",
-        "d": "Ovoce · ZŠ Kakao, voda, MŠ Čaj, voda",
+        "d": "Ovoce · ZŠ Kakao, voda, MŠ Šťáva, voda",
         "a": [
           1,
           7
@@ -3763,7 +3763,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "ZŠ Kakao, voda, MŠ Čaj, voda",
+            "n": "ZŠ Kakao, voda, MŠ Šťáva, voda",
             "a": [
               7
             ]
@@ -4369,6 +4369,99 @@
             "l": "Doplněk",
             "n": "Ovoce",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-21": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Hnědá s praženou krupicí",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Králík na kmíně",
+        "d": "Rýže · Mrkvový salát · Čaj, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Králík na kmíně",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mrkvový salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s jáhlami",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Bramborový guláš s fazolemi",
+        "d": "Kmínový chléb · Šťáva, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bramborový guláš s fazolemi",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Kmínový chléb",
+            "a": [
+              1,
+              7
+            ]
           },
           {
             "l": "Nápoj",

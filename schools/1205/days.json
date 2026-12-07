@@ -4879,8 +4879,10 @@
         "c": "obed",
         "m": 1,
         "n": "Pečené kuře na másle, brambory",
-        "d": "Okurkový salát · Čaj se sirupem",
+        "d": "Okurkový salát, moučník · Čaj se sirupem, čerstvé farmářské mléko",
         "a": [
+          1,
+          3,
           7
         ],
         "p": [
@@ -4893,13 +4895,19 @@
           },
           {
             "l": "Doplněk",
-            "n": "Okurkový salát",
-            "a": []
+            "n": "Okurkový salát, moučník",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",
-            "n": "Čaj se sirupem",
-            "a": []
+            "n": "Čaj se sirupem, čerstvé farmářské mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -4907,7 +4915,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Těstovinový salát s tuńákem a zeleninou",
-        "d": "Okurkový salát · Čaj se sirupem",
+        "d": "Okurkový salát, moučník · Čaj se sirupem, čerstvé farmářské mléko",
         "a": [
           1,
           3,
@@ -4927,13 +4935,19 @@
           },
           {
             "l": "Doplněk",
-            "n": "Okurkový salát",
-            "a": []
+            "n": "Okurkový salát, moučník",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",
-            "n": "Čaj se sirupem",
-            "a": []
+            "n": "Čaj se sirupem, čerstvé farmářské mléko",
+            "a": [
+              7
+            ]
           }
         ]
       }
@@ -5314,7 +5328,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Špekové knedlíky s uz. masem, zelí, cibulka",
-        "d": "Ovocný čaj, čerstvé farmářské mléko",
+        "d": "Zeleninový raut · Ovocný čaj, čerstvé farmářské mléko",
         "a": [
           1,
           3,
@@ -5335,6 +5349,11 @@
               10,
               12
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninový raut",
+            "a": []
           },
           {
             "l": "Nápoj",

@@ -13576,54 +13576,43 @@
   },
   "2026-12-14": {
     "skupiny": {
-      "ms": {
+      "zs": {
         "vydej": "10:30–14:30",
         "chody": [
           {
-            "c": "polevka",
-            "n": "Hrachová polévka s fridátovými nudlemi",
-            "d": "",
-            "a": [
-              1,
-              10
-            ]
-          },
-          {
-            "c": "obed",
+            "c": "presnidavka",
             "m": 1,
-            "n": "Hovězí na česneku",
-            "d": "Bramborová kaše · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "n": "Míchaná vajíčka",
+            "d": "Chléb · Ovocný čaj -jahoda a šípek, voda, mléko",
             "a": [
               1,
+              3,
               7
             ],
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Hovězí na česneku",
+                "n": "Míchaná vajíčka",
+                "a": [
+                  3
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Chléb",
                 "a": [
                   1
                 ]
               },
               {
-                "l": "Příloha",
-                "n": "Bramborová kaše",
+                "l": "Nápoj",
+                "n": "Ovocný čaj -jahoda a šípek, voda, mléko",
                 "a": [
                   7
                 ]
-              },
-              {
-                "l": "Nápoj",
-                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
-                "a": []
               }
             ]
-          }
-        ]
-      },
-      "zs": {
-        "vydej": "10:30–14:30",
-        "chody": [
+          },
           {
             "c": "polevka",
             "n": "Hrachová polévka s fridátovými nudlemi",
@@ -13688,6 +13677,86 @@
                 "a": []
               }
             ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Pomazánka tvarohovo-rybičková(tvaroh, sardinky, cibule, sůl, hořčice, flora)",
+            "d": "Rohlík · Paprika · Ovocný čaj -jahoda a šípek, voda",
+            "a": [
+              7,
+              10
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pomazánka tvarohovo-rybičková(tvaroh, sardinky, cibule, sůl, hořčice, flora)",
+                "a": [
+                  7,
+                  10
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Rohlík",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Paprika",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj -jahoda a šípek, voda",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Hrachová polévka s fridátovými nudlemi",
+            "d": "",
+            "a": [
+              1,
+              10
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Hovězí na česneku",
+            "d": "Bramborová kaše · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Hovězí na česneku",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborová kaše",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
           }
         ]
       }
@@ -13702,7 +13771,7 @@
             "c": "presnidavka",
             "m": 1,
             "n": "Puding s piškoty",
-            "d": "Ovocný čaj -jahoda a šípek, voda, mléko",
+            "d": "Jablko · Ovocný čaj -jahoda a šípek, voda, mléko",
             "a": [
               1,
               7
@@ -13715,6 +13784,11 @@
                   1,
                   7
                 ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Jablko",
+                "a": []
               },
               {
                 "l": "Nápoj",
@@ -13980,21 +14054,19 @@
           {
             "c": "svacina",
             "m": 1,
-            "n": "Pomazánka cizrnovo-tuňáková (cizrna.tuňák, cibule, česnek, hořčice, pom.máslo)",
-            "d": "Rohlík · Jablko · Ovocný čaj s vitamíny, voda",
+            "n": "Lehká pomazánka z kedluben a ředkviček(kedlubna, ředkvičky, vejce, tvaroh, sůl, petrželka, flora)",
+            "d": "Rohlík · Hruška · Ovocný čaj s vitamíny, voda",
             "a": [
-              4,
-              7,
-              10
+              3,
+              7
             ],
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Pomazánka cizrnovo-tuňáková (cizrna.tuňák, cibule, česnek, hořčice, pom.máslo)",
+                "n": "Lehká pomazánka z kedluben a ředkviček(kedlubna, ředkvičky, vejce, tvaroh, sůl, petrželka, flora)",
                 "a": [
-                  4,
-                  7,
-                  10
+                  3,
+                  7
                 ]
               },
               {
@@ -14004,7 +14076,7 @@
               },
               {
                 "l": "Doplněk",
-                "n": "Jablko",
+                "n": "Hruška",
                 "a": []
               },
               {
@@ -14968,9 +15040,37 @@
   },
   "2027-01-04": {
     "skupiny": {
-      "ms": {
+      "zs": {
         "vydej": "10:30–14:30",
         "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Máslo, plátky šunky",
+            "d": "Rohlík · Ovocný čaj – šípek s jahodou a mátou, voda, mléko",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Máslo, plátky šunky",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Rohlík",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – šípek s jahodou a mátou, voda, mléko",
+                "a": []
+              }
+            ]
+          },
           {
             "c": "polevka",
             "n": "Květáková s vločkami",
@@ -15012,10 +15112,46 @@
                 "a": []
               }
             ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Pomazánka s rajčaty, koprem nebo bazalkou (cibulka, rajčata, smetanový sýr, bylinky)",
+            "d": "Chléb · Cherry rajčata · Ovocný čaj -jahoda a šípek, voda",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pomazánka s rajčaty, koprem nebo bazalkou (cibulka, rajčata, smetanový sýr, bylinky)",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Chléb",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Cherry rajčata",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj -jahoda a šípek, voda",
+                "a": []
+              }
+            ]
           }
         ]
       },
-      "zs": {
+      "ms": {
         "vydej": "10:30–14:30",
         "chody": [
           {
@@ -15066,60 +15202,42 @@
   },
   "2027-01-05": {
     "skupiny": {
-      "ms": {
+      "zs": {
         "vydej": "10:30–14:30",
         "chody": [
           {
-            "c": "polevka",
-            "n": "Bramborová s majoránkou",
-            "d": "",
-            "a": [
-              1,
-              3,
-              9
-            ]
-          },
-          {
-            "c": "obed",
+            "c": "presnidavka",
             "m": 1,
-            "n": "Vepřové maso na kmíně",
-            "d": "Šťouchané brambory · Zelný salát s jablky · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "n": "Pribináček",
+            "d": "Rohlík · Jablko · Ovocný čaj – lesní směs a rakytník, voda",
             "a": [
-              1,
               7
             ],
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Vepřové maso na kmíně",
-                "a": [
-                  1
-                ]
-              },
-              {
-                "l": "Příloha",
-                "n": "Šťouchané brambory",
+                "n": "Pribináček",
                 "a": [
                   7
                 ]
               },
               {
+                "l": "pečivo",
+                "n": "Rohlík",
+                "a": []
+              },
+              {
                 "l": "Doplněk",
-                "n": "Zelný salát s jablky",
+                "n": "Jablko",
                 "a": []
               },
               {
                 "l": "Nápoj",
-                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "n": "Ovocný čaj – lesní směs a rakytník, voda",
                 "a": []
               }
             ]
-          }
-        ]
-      },
-      "zs": {
-        "vydej": "10:30–14:30",
-        "chody": [
+          },
           {
             "c": "polevka",
             "n": "Bramborová s majoránkou",
@@ -15194,46 +15312,47 @@
             ]
           }
         ]
-      }
-    }
-  },
-  "2027-01-06": {
-    "skupiny": {
+      },
       "ms": {
         "vydej": "10:30–14:30",
         "chody": [
           {
             "c": "polevka",
-            "n": "Kroupová s uzeným masem",
+            "n": "Bramborová s majoránkou",
             "d": "",
             "a": [
               1,
+              3,
               9
             ]
           },
           {
             "c": "obed",
             "m": 1,
-            "n": "Krůtí maso na kořenové zelenině",
-            "d": "Dušená rýže · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "n": "Vepřové maso na kmíně",
+            "d": "Šťouchané brambory · Zelný salát s jablky · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
             "a": [
               1,
-              7,
-              9
+              7
             ],
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Krůtí maso na kořenové zelenině",
+                "n": "Vepřové maso na kmíně",
                 "a": [
-                  1,
-                  7,
-                  9
+                  1
                 ]
               },
               {
                 "l": "Příloha",
-                "n": "Dušená rýže",
+                "n": "Šťouchané brambory",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Zelný salát s jablky",
                 "a": []
               },
               {
@@ -15244,10 +15363,54 @@
             ]
           }
         ]
-      },
+      }
+    }
+  },
+  "2027-01-06": {
+    "skupiny": {
       "zs": {
         "vydej": "10:30–14:30",
         "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Máslo, plátky vajíček",
+            "d": "Chléb · Baby mrkvička · Ovocný čaj – jablko se skořicí, mlého",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Máslo, plátky vajíček",
+                "a": [
+                  3,
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Chléb",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Baby mrkvička",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – jablko se skořicí, mlého",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
           {
             "c": "polevka",
             "n": "Kroupová s uzeným masem",
@@ -15316,19 +15479,48 @@
                 "a": []
               }
             ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Pomazánka fazolová(fazole, česnek, olej, sůl, pom.máslo)",
+            "d": "Rohlík · Hruška · Ovocný čaj – jablko se skořicí, voda",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pomazánka fazolová(fazole, česnek, olej, sůl, pom.máslo)",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Rohlík",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Hruška",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – jablko se skořicí, voda",
+                "a": []
+              }
+            ]
           }
         ]
-      }
-    }
-  },
-  "2027-01-07": {
-    "skupiny": {
+      },
       "ms": {
         "vydej": "10:30–14:30",
         "chody": [
           {
             "c": "polevka",
-            "n": "Hovězí vývar s těstovinou z červené čočky",
+            "n": "Kroupová s uzeným masem",
             "d": "",
             "a": [
               1,
@@ -15338,32 +15530,27 @@
           {
             "c": "obed",
             "m": 1,
-            "n": "Hovězí maso, koprová omáčka",
-            "d": "Houskový knedlík · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "n": "Krůtí maso na kořenové zelenině",
+            "d": "Dušená rýže · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
             "a": [
               1,
-              3,
-              5,
-              7
+              7,
+              9
             ],
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Hovězí maso, koprová omáčka",
+                "n": "Krůtí maso na kořenové zelenině",
                 "a": [
                   1,
-                  7
+                  7,
+                  9
                 ]
               },
               {
                 "l": "Příloha",
-                "n": "Houskový knedlík",
-                "a": [
-                  1,
-                  3,
-                  5,
-                  7
-                ]
+                "n": "Dušená rýže",
+                "a": []
               },
               {
                 "l": "Nápoj",
@@ -15373,10 +15560,54 @@
             ]
           }
         ]
-      },
+      }
+    }
+  },
+  "2027-01-07": {
+    "skupiny": {
       "zs": {
         "vydej": "10:30–14:30",
         "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Pomazánka tvarohovo-mrkvová s tuňákem(tvaroh, tuňák, mrkev, pažitka, sůl, flora)",
+            "d": "Celozrnný rohlík · Okurek · Ovocný čaj – šípek s jahodou a mátou, mléko",
+            "a": [
+              1,
+              4,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pomazánka tvarohovo-mrkvová s tuňákem(tvaroh, tuňák, mrkev, pažitka, sůl, flora)",
+                "a": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Celozrnný rohlík",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Okurek",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – šípek s jahodou a mátou, mléko",
+                "a": [
+                  7
+                ]
+              }
+            ]
+          },
           {
             "c": "polevka",
             "n": "Hovězí vývar s těstovinou z červené čočky",
@@ -15454,6 +15685,277 @@
                 "l": "Doplněk",
                 "n": "Mrkvový salát",
                 "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Lučina",
+            "d": "Rohlík · Banán · Ovocný čaj -jahoda a šípek, voda",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Lučina",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Rohlík",
+                "a": []
+              },
+              {
+                "l": "Doplněk",
+                "n": "Banán",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj -jahoda a šípek, voda",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Hovězí vývar s těstovinou z červené čočky",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Hovězí maso, koprová omáčka",
+            "d": "Houskový knedlík · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              1,
+              3,
+              5,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Hovězí maso, koprová omáčka",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Houskový knedlík",
+                "a": [
+                  1,
+                  3,
+                  5,
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2027-01-08": {
+    "skupiny": {
+      "zs": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Pomazánka tvarohová okurková(flora, tvaroh, mléko, okurka, sůl, pažitka)",
+            "d": "Slunečnicový chléb · Hrozny · Ovocný čaj – zahradní směs, voda",
+            "a": [
+              1,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pomazánka tvarohová okurková(flora, tvaroh, mléko, okurka, sůl, pažitka)",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "pečivo",
+                "n": "Slunečnicový chléb",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Hrozny",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – zahradní směs, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "polevka",
+            "n": "Pórková s vejcem",
+            "d": "",
+            "a": [
+              3,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Rybí filé z tresky pečené na másle a zelenině",
+            "d": "Bramborová kaše · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              4,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Rybí filé z tresky pečené na másle a zelenině",
+                "a": [
+                  4,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborová kaše",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "obed2",
+            "m": 2,
+            "n": "Zapečené těstoviny s brokolicí a sýrem (BEZMASÉ)",
+            "d": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Zapečené těstoviny s brokolicí a sýrem (BEZMASÉ)",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "svacina",
+            "m": 1,
+            "n": "Máslo",
+            "d": "Loupáček · Ovocný čaj – zahradní směs",
+            "a": [
+              1
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Máslo",
+                "a": []
+              },
+              {
+                "l": "pečivo",
+                "n": "Loupáček",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj – zahradní směs",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "ms": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Pórková s vejcem",
+            "d": "",
+            "a": [
+              3,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Rybí filé z tresky pečené na másle a zelenině",
+            "d": "Bramborová kaše · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              4,
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Rybí filé z tresky pečené na másle a zelenině",
+                "a": [
+                  4,
+                  7,
+                  9
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Bramborová kaše",
+                "a": [
+                  7
+                ]
               },
               {
                 "l": "Nápoj",
