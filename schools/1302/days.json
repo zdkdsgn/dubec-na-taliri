@@ -3878,10 +3878,11 @@
         "c": "obed2",
         "m": 2,
         "n": "Kari kuskus s vepřovým masem sypaný paprikovým sýrem",
-        "d": "Ovoce · Šťáva, voda",
+        "d": "Sterilovaný okurek · Ovoce · Šťáva, voda",
         "a": [
           1,
-          7
+          7,
+          10
         ],
         "p": [
           {
@@ -3890,6 +3891,13 @@
             "a": [
               1,
               7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Sterilovaný okurek",
+            "a": [
+              10
             ]
           },
           {
@@ -4154,7 +4162,7 @@
         "c": "obed",
         "m": 1,
         "n": "Žemlovka s jablky",
-        "d": "Mléko, voda",
+        "d": "Ovoce · Mléko, voda",
         "a": [
           1,
           3,
@@ -4171,6 +4179,11 @@
             ]
           },
           {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
             "l": "Nápoj",
             "n": "Mléko, voda",
             "a": [
@@ -4183,7 +4196,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Těstoviny s kuřecím masem a špenátovými listy",
-        "d": "Mléko, voda",
+        "d": "Ovoce · Mléko, voda",
         "a": [
           1,
           7
@@ -4196,6 +4209,11 @@
               1,
               7
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
           },
           {
             "l": "Nápoj",

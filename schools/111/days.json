@@ -4410,7 +4410,7 @@
         "c": "obed",
         "m": 1,
         "n": "Smažený květák",
-        "d": "Vařené brambory, tatarská omáčka · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, ovocný čaj, voda",
+        "d": "Vařené brambory, tatarská omáčka · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Borůvkové mléko, nápoj z ovocného koncentrátu, voda",
         "a": [
           1,
           3,
@@ -4441,7 +4441,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, ovocný čaj, voda",
+            "n": "Borůvkové mléko, nápoj z ovocného koncentrátu, voda",
             "a": [
               7
             ]
@@ -4452,9 +4452,10 @@
         "c": "obed2",
         "m": 2,
         "n": "Srbská vepřová kotleta, dušená rýže",
-        "d": "FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, nápoj z ovocného koncentrátu, voda",
+        "d": "FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Borůvkové mléko, nápoj z ovocného koncentrátu, voda",
         "a": [
           1,
+          7,
           9
         ],
         "p": [
@@ -4473,8 +4474,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, nápoj z ovocného koncentrátu, voda",
-            "a": []
+            "n": "Borůvkové mléko, nápoj z ovocného koncentrátu, voda",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -4753,7 +4756,7 @@
         "c": "obed",
         "m": 1,
         "n": "Holandský řízek, sterilovaná okurka",
-        "d": "Vařené brambory · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, ovocný čaj, voda",
+        "d": "Vařené brambory · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Kakao, nápoj z ovocného koncenrtátu, voda",
         "a": [
           1,
           3,
@@ -4781,7 +4784,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, ovocný čaj, voda",
+            "n": "Kakao, nápoj z ovocného koncenrtátu, voda",
             "a": [
               7
             ]
@@ -4792,7 +4795,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Bratislavská vepřová kýta",
-        "d": "Těstoviny · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, nápoj z ovocného koncentrátu, voda",
+        "d": "Těstoviny · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Kakao, nápoj z ovocného koncenrtátu, voda",
         "a": [
           1,
           7
@@ -4818,7 +4821,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, nápoj z ovocného koncentrátu, voda",
+            "n": "Kakao, nápoj z ovocného koncenrtátu, voda",
             "a": [
               7
             ]
@@ -6557,6 +6560,152 @@
             "l": "Jídlo",
             "n": "Korunní chléb s bylinkovo – česnekovou pomazánkou, zeleninová obloha, ovoce",
             "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-11": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pletýnka s pomazánkovým máslem a šunkou, ovoce, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pletýnka s pomazánkovým máslem a šunkou, ovoce, mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Frankfurtská",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Mexický fazolový guláš",
+        "d": "Dušená rýže · FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty) · Mléko, nápoj z ovocného koncentrátu, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Mexický fazolový guláš",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "FRESH BAR (čerstvé ovoce a zelenina, mléčné dezerty, moučníky, ovocné a zeleninové saláty)",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, nápoj z ovocného koncentrátu, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Smažený květák",
+        "d": "Vařené brambory",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Smažený květák",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Sezamová bulka s tuňákovou pomazánkou, zelenina, mléko",
+        "d": "",
+        "a": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sezamová bulka s tuňákovou pomazánkou, zelenina, mléko",
+            "a": [
+              1,
+              3,
+              4,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Sezamová bulka s tuňákovou pomazánkou, zeleninová obloha, ovoce",
+        "d": "",
+        "a": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sezamová bulka s tuňákovou pomazánkou, zeleninová obloha, ovoce",
+            "a": [
+              1,
+              3,
+              4,
+              7
+            ]
           }
         ]
       }

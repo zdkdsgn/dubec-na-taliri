@@ -5327,12 +5327,18 @@
         "m": 1,
         "n": "Grahamové pečivo, žervé, zelenina, nápoj ovocný",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Grahamové pečivo, žervé, zelenina, nápoj ovocný",
-            "a": []
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }
@@ -5672,12 +5678,18 @@
         "m": 1,
         "n": "Dalamánek, pomazánkové máslo, ovoce, čaj bylinkový",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Dalamánek, pomazánkové máslo, ovoce, čaj bylinkový",
-            "a": []
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }
@@ -5689,20 +5701,25 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Bulgureto s kuřecím masem a zeleninou",
-        "d": "",
+        "n": "Španělský ptáček rozstřelený",
+        "d": "Dušená rýže",
         "a": [
           1,
-          7
+          3
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bulgureto s kuřecím masem a zeleninou",
+            "n": "Španělský ptáček rozstřelený",
             "a": [
               1,
-              7
+              3
             ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
           }
         ]
       }
@@ -5737,55 +5754,24 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Svíčková na smetaně",
-        "d": "Knedlík",
-        "a": [],
+        "n": "Lasagne",
+        "d": "",
+        "a": [
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Svíčková na smetaně",
-            "a": []
-          },
-          {
-            "l": "Příloha",
-            "n": "Knedlík",
-            "a": []
+            "n": "Lasagne",
+            "a": [
+              7
+            ]
           }
         ]
       }
     ]
   },
   "2026-12-17": {
-    "vydej": "11:30–13:40",
-    "chody": [
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Španělský ptáček rozstřelený",
-        "d": "Dušená rýže",
-        "a": [
-          1,
-          3
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Španělský ptáček rozstřelený",
-            "a": [
-              1,
-              3
-            ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Dušená rýže",
-            "a": []
-          }
-        ]
-      }
-    ]
-  },
-  "2026-12-18": {
     "vydej": "11:30–13:40",
     "chody": [
       {
@@ -5811,6 +5797,31 @@
             "l": "Příloha",
             "n": "Brambor s pažitkou, maštěné máslem",
             "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-18": {
+    "vydej": "11:30–13:40",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Bulgureto s kuřecím masem a zeleninou",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bulgureto s kuřecím masem a zeleninou",
+            "a": [
+              1,
               7
             ]
           }

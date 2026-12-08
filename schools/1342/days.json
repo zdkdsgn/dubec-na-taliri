@@ -8301,23 +8301,21 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Vař. vejce koprová omáčka",
+        "n": "Vař.vejce koprová omáčka",
         "d": "Brambor · Voda s meduňkou a limetkou",
         "a": [
           1,
           3,
-          7,
-          10
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vař. vejce koprová omáčka",
+            "n": "Vař.vejce koprová omáčka",
             "a": [
               1,
               3,
-              7,
-              10
+              7
             ]
           },
           {
@@ -8420,23 +8418,18 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Rybí paella po česku",
-        "d": "Brambor · Mrkvový salát · Okurkovo – jablečná voda",
+        "n": "Těstoviny zapečené s květákem a špenátem",
+        "d": "Mrkvový salát · Okurkovo – jablečná voda",
         "a": [
           4
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Rybí paella po česku",
+            "n": "Těstoviny zapečené s květákem a špenátem",
             "a": [
               4
             ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Brambor",
-            "a": []
           },
           {
             "l": "Doplněk",
@@ -8529,27 +8522,24 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Smažený květák",
-        "d": "Brambor · Kompot / mléčný nápoj · Ovocná voda s rozmarýnem",
+        "n": "Kuřecí rizoto",
+        "d": "Kompot / mléčný nápoj · Ovocná voda s rozmarýnem",
         "a": [
           1,
           3,
-          7
+          7,
+          10
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Smažený květák",
+            "n": "Kuřecí rizoto",
             "a": [
               1,
               3,
-              7
+              7,
+              10
             ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Brambor",
-            "a": []
           },
           {
             "l": "Doplněk",
@@ -9354,7 +9344,7 @@
         "c": "obed",
         "m": 1,
         "n": "Zapečené rybí filé pod bylinkovo – sýrovou krustou",
-        "d": "Brambory s petrželkou · Mrkvový salát s kukuřicí · Džus",
+        "d": "Brambory s petrželkou · Džus",
         "a": [
           4,
           7
@@ -9371,11 +9361,6 @@
           {
             "l": "Příloha",
             "n": "Brambory s petrželkou",
-            "a": []
-          },
-          {
-            "l": "Doplněk",
-            "n": "Mrkvový salát s kukuřicí",
             "a": []
           },
           {
@@ -9420,6 +9405,121 @@
           {
             "l": "Nápoj",
             "n": "Džus",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-11": {
+    "vydej": "11:40–13:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Cerální chléb",
+        "d": "Cizrnová pomazánka · Kápie · Kakao / voda s malinami",
+        "a": [
+          1,
+          3,
+          7,
+          9,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Cerální chléb",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Cizrnová pomazánka",
+            "a": [
+              7,
+              9,
+              10
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Kápie",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao / voda s malinami",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Hovězí vývar s celestýnskými nudlemi",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí špalík pečený na zelenině",
+        "d": "Brambor · Okurkový salát · Voda s malinami",
+        "a": [
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí špalík pečený na zelenině",
+            "a": [
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambor",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Okurkový salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s malinami",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Ovocná přesnidávka",
+        "d": "Banán · Voda s malinami",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ovocná přesnidávka",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Banán",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s malinami",
             "a": []
           }
         ]

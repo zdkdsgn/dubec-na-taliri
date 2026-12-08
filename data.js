@@ -9,8 +9,8 @@
 window.MENU_DATA = {
   meta: {
     school: "MŠ & ZŠ Dubeč",
-    updated: "2026-12-07T17:05:05+02:00",
-    week: "2026-09-01 – 2026-12-11",
+    updated: "2026-12-08T17:24:55+02:00",
+    week: "2026-09-01 – 2026-12-18",
     sources: {
       zs: "https://www.jidelna.cz/jidelni-listek/?jidelna=47",
       ms: "https://www.msdubec.cz/stranka-jidelnicek-45"
@@ -832,6 +832,56 @@ window.MENU_DATA = {
           {"c": "polevka", "n": "Špenátová s krutony", "d": "", "a": [1, 7]},
           {"c": "obed", "m": 1, "n": "Sekaná pečeně s hrachovou bílkovinou", "d": "Brambory s pažitkou · Okurka · Ovocný čaj, mléčný koktej", "a": [1, 3, 7, 8], "p": [{"l": "Jídlo", "n": "Sekaná pečeně s hrachovou bílkovinou", "a": [1, 3]}, {"l": "Příloha", "n": "Brambory s pažitkou", "a": [7]}, {"l": "Doplněk", "n": "Okurka", "a": []}, {"l": "Nápoj", "n": "Ovocný čaj, mléčný koktej", "a": [7, 8]}]},
           {"c": "obed2", "m": 2, "n": "Škubánky s mákem", "d": "Ovoce · Ovocný čaj, mléčný koktejl", "a": [1, 7, 8], "p": [{"l": "Jídlo", "n": "Škubánky s mákem", "a": [1, 7]}, {"l": "Doplněk", "n": "Ovoce", "a": []}, {"l": "Nápoj", "n": "Ovocný čaj, mléčný koktejl", "a": [7, 8]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-14": {
+      zs: [
+          {"c": "polevka", "n": "Kapustová s bramborem", "d": "", "a": [7]},
+          {"c": "obed", "m": 1, "n": "Zapečené těstoviny", "d": "Okurka, červená řepa · Ovocný čaj, mléčný koktejl", "a": [1, 3, 7, 8, 10], "p": [{"l": "Jídlo", "n": "Zapečené těstoviny", "a": [1, 3, 7]}, {"l": "Doplněk", "n": "Okurka, červená řepa", "a": [10]}, {"l": "Nápoj", "n": "Ovocný čaj, mléčný koktejl", "a": [7, 8]}]},
+          {"c": "obed2", "m": 2, "n": "Květákový mozeček", "d": "Brambory máslem maštěné · Okurka, červená řepa · Ovocný čaj, mléčný koktejl", "a": [3, 7, 8, 10], "p": [{"l": "Jídlo", "n": "Květákový mozeček", "a": [3]}, {"l": "Příloha", "n": "Brambory máslem maštěné", "a": [7]}, {"l": "Doplněk", "n": "Okurka, červená řepa", "a": [10]}, {"l": "Nápoj", "n": "Ovocný čaj, mléčný koktejl", "a": [7, 8]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-15": {
+      zs: [
+          {"c": "polevka", "n": "Luštěninová", "d": "", "a": [9]},
+          {"c": "obed", "m": 1, "n": "Žemlovka s jabl. a tvaroh.", "d": "Ovoce · Čaj, mléko", "a": [1, 3, 7], "p": [{"l": "Jídlo", "n": "Žemlovka s jabl. a tvaroh.", "a": [1, 3, 7]}, {"l": "Doplněk", "n": "Ovoce", "a": []}, {"l": "Nápoj", "n": "Čaj, mléko", "a": [7]}]},
+          {"c": "obed2", "m": 2, "n": "Pečené kuře na rajčatech", "d": "Rýže · Ovoce · Čaj, mléko", "a": [7], "p": [{"l": "Jídlo", "n": "Pečené kuře na rajčatech", "a": []}, {"l": "Příloha", "n": "Rýže", "a": []}, {"l": "Doplněk", "n": "Ovoce", "a": []}, {"l": "Nápoj", "n": "Čaj, mléko", "a": [7]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-16": {
+      zs: [
+          {"c": "polevka", "n": "Kuřecí vývar s kapáním", "d": "", "a": [1, 3, 7]},
+          {"c": "obed", "m": 1, "n": "Vepřové po cikánsku", "d": "Barevné těstoviny · Jogurt s ovocnými kuličkami · Ovocný čaj, bílá káva", "a": [1, 7], "p": [{"l": "Jídlo", "n": "Vepřové po cikánsku", "a": []}, {"l": "Příloha", "n": "Barevné těstoviny", "a": [1]}, {"l": "Doplněk", "n": "Jogurt s ovocnými kuličkami", "a": [7]}, {"l": "Nápoj", "n": "Ovocný čaj, bílá káva", "a": [1, 7]}]},
+          {"c": "obed2", "m": 2, "n": "Kuskus se špenátem", "d": "Jogurt s ovocnými kuličkami · Ovocný čaj, bílá káva", "a": [1, 7], "p": [{"l": "Jídlo", "n": "Kuskus se špenátem", "a": [1, 7]}, {"l": "Doplněk", "n": "Jogurt s ovocnými kuličkami", "a": [7]}, {"l": "Nápoj", "n": "Ovocný čaj, bílá káva", "a": [1, 7]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-17": {
+      zs: [
+          {"c": "polevka", "n": "Z červené čočky a kari", "d": "", "a": []},
+          {"c": "obed", "m": 1, "n": "Rizoto se zeleninou sypané sýrem", "d": "Okurka · Čaj, mléko", "a": [7], "p": [{"l": "Jídlo", "n": "Rizoto se zeleninou sypané sýrem", "a": [7]}, {"l": "Doplněk", "n": "Okurka", "a": []}, {"l": "Nápoj", "n": "Čaj, mléko", "a": [7]}]},
+          {"c": "obed2", "m": 2, "n": "Obalovaná ryba (hejk)", "d": "Brambory máslem maštěné · Okurka · Čaj, mléko", "a": [1, 3, 4, 7], "p": [{"l": "Jídlo", "n": "Obalovaná ryba (hejk)", "a": [1, 3, 4, 7]}, {"l": "Příloha", "n": "Brambory máslem maštěné", "a": [7]}, {"l": "Doplněk", "n": "Okurka", "a": []}, {"l": "Nápoj", "n": "Čaj, mléko", "a": [7]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-18": {
+      zs: [
+          {"c": "polevka", "n": "Zeleninová s rýžovou zavářkou", "d": "", "a": [7, 9]},
+          {"c": "obed", "m": 1, "n": "Segedínský guláš", "d": "Houskové knedlíky · Čaj, mléčný koktejl, voda", "a": [1, 3, 7], "p": [{"l": "Jídlo", "n": "Segedínský guláš", "a": [1, 7]}, {"l": "Příloha", "n": "Houskové knedlíky", "a": [1, 3, 7]}, {"l": "Nápoj", "n": "Čaj, mléčný koktejl, voda", "a": [7]}]},
+          {"c": "obed2", "m": 2, "n": "Houbové rizoto", "d": "Čaj, mléčný koktejl, voda", "a": [7, 8], "p": [{"l": "Jídlo", "n": "Houbové rizoto", "a": [7]}, {"l": "Nápoj", "n": "Čaj, mléčný koktejl, voda", "a": [7, 8]}]}
         ],
       vydej: {
         zs: "11:30–13:45"

@@ -7572,12 +7572,16 @@
         "m": 1,
         "n": "Kuřecí maso po valticku",
         "d": "Dušená rýže · Džus / voda",
-        "a": [],
+        "a": [
+          1
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Kuřecí maso po valticku",
-            "a": []
+            "a": [
+              1
+            ]
           },
           {
             "l": "Příloha",
@@ -7658,6 +7662,7 @@
         "n": "Z rybího filé",
         "d": "",
         "a": [
+          1,
           4,
           9
         ]
@@ -7978,7 +7983,7 @@
       },
       {
         "c": "polevka",
-        "n": "Hovězí vývar s kapáním",
+        "n": "S krupicí a vejcem",
         "d": "",
         "a": [
           1,

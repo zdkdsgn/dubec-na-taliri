@@ -4919,26 +4919,72 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Vaříme s p. Dominikem Unčovským",
+        "n": "Vaříme s p. Dominikem Unčovským-lektor Makro Akademie: POl. Krém z pečeného květáku s červ",
         "d": "",
-        "a": []
+        "a": [
+          7
+        ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Lektor Makro Akademie",
-        "d": "Jídelníček bude upřesněn v nejbližších dnech",
-        "a": [],
+        "n": "Pečené kuřecí stehno",
+        "d": "Bramborová kaše, pečená mrkev, kuřecí šťáva · Ovoce · Mléko, čaj, džus, citr.voda, voda",
+        "a": [
+          1,
+          6,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Lektor Makro Akademie",
-            "a": []
+            "n": "Pečené kuřecí stehno",
+            "a": [
+              7
+            ]
           },
           {
             "l": "Příloha",
-            "n": "Jídelníček bude upřesněn v nejbližších dnech",
+            "n": "Bramborová kaše, pečená mrkev, kuřecí šťáva",
+            "a": [
+              1,
+              6,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, čaj, džus, citr.voda, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Zeleninové lasagne s červenou čočkou, rajčaty, koř.zeleninou a bešamelem",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninové lasagne s červenou čočkou, rajčaty, koř.zeleninou a bešamelem",
+            "a": [
+              1,
+              7,
+              9
+            ]
           }
         ]
       }
