@@ -5527,15 +5527,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Jarní zeleninová",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Kuřecí prsa na grilovacím koření, brambor, mích.salát s křenem",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Kuřecí prsa na grilovacím koření, brambor, mích.salát s křenem",
             "a": []
           }
         ]
@@ -5594,15 +5600,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Slepičí vývar s nudlemi",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Dušená šunka, bretoňské fazole, okurka",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Dušená šunka, bretoňské fazole, okurka",
             "a": []
           }
         ]
@@ -5661,15 +5673,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Farmářská",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Hovězí maso, koprová omáčka, domácí knedlík",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Hovězí maso, koprová omáčka, domácí knedlík",
             "a": []
           }
         ]
@@ -5682,13 +5700,13 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Česneková pomazánka, pečivo",
+        "n": "Škvarková pomazánka z Farmářky, pečivo",
         "d": "Mléko, voda · Zelenina",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Česneková pomazánka, pečivo",
+            "n": "Škvarková pomazánka z Farmářky, pečivo",
             "a": []
           },
           {
@@ -5728,15 +5746,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Česnečka",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Pečené kuřecí stehno á la bažant, rýže(divoké koření, slanina)",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Pečené kuřecí stehno á la bažant, rýže(divoké koření, slanina)",
             "a": []
           }
         ]
@@ -5795,15 +5819,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Fazolačka",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Smažený vepřový řízek, bramborový salát",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Smažený vepřový řízek, bramborový salát",
             "a": []
           }
         ]
@@ -5862,15 +5892,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Špenátová",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Segedinský guláš, domácí knedlík",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Segedinský guláš, domácí knedlík",
             "a": []
           }
         ]
@@ -5929,15 +5965,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Zeleninový vývar s těstovinovou rýží",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Kuřecí prsíčka po Mexicku, rýže(kukuřice, fazole, papriky, chilli)",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Kuřecí prsíčka po Mexicku, rýže(kukuřice, fazole, papriky, chilli)",
             "a": []
           }
         ]
@@ -6548,6 +6590,73 @@
     ]
   },
   "2027-01-12": {
+    "vydej": "12:00–13:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Dopolední svačina",
+        "d": "Mléko, voda · Zelenina",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dopolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Odpolední svačina",
+        "d": "Mléko, voda · Ovoce",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Odpolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd Rubena",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd Rubena",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
     "vydej": "12:00–13:00",
     "chody": [
       {

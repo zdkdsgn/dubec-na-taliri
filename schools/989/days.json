@@ -7969,17 +7969,19 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí směs čínskými nudlemi",
+        "n": "Kuřecí směs s rýží",
         "d": "Voda s pomerančem",
         "a": [
-          1
+          1,
+          9
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí směs čínskými nudlemi",
+            "n": "Kuřecí směs s rýží",
             "a": [
-              1
+              1,
+              9
             ]
           },
           {
@@ -8767,6 +8769,45 @@
             "a": [
               7
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vločková se zeleninou",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí přírodní",
+        "d": "Dušená rýže · Čaj",
+        "a": [
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí přírodní",
+            "a": [
+              8
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
           }
         ]
       }

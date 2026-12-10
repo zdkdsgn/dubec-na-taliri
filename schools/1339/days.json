@@ -5827,7 +5827,7 @@
         "c": "obed",
         "m": 1,
         "n": "Těstoviny zapečené se šunkou",
-        "d": "Rajčatový salát, nashi · Malinový čaj, mošt",
+        "d": "Rajčatový salát, nashi · Malinový čaj",
         "a": [
           1,
           3,
@@ -5850,7 +5850,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Malinový čaj, mošt",
+            "n": "Malinový čaj",
             "a": []
           }
         ]
@@ -5991,7 +5991,7 @@
         "c": "obed",
         "m": 1,
         "n": "Hovězí štěpánská pečěně",
-        "d": "Rýže · Musly tyčinka · Borůvkový čaj",
+        "d": "Rýže · Borůvkový čaj",
         "a": [
           1,
           3,
@@ -6013,13 +6013,6 @@
             "n": "Rýže",
             "a": [
               8
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Musly tyčinka",
-            "a": [
-              1
             ]
           },
           {
@@ -7399,6 +7392,95 @@
             "n": "Chléb s máslem a čedarem, mrkev, mléko",
             "a": [
               1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Avokádová pomazánka s vajíčkem chléb, paprika, rajče, čaj lesní směs",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Avokádová pomazánka s vajíčkem chléb, paprika, rajče, čaj lesní směs",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Rajská s rýží",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Povidlové taštičky sypané perníkem",
+        "d": "Banán · Mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Povidlové taštičky sypané perníkem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Banán",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Dalamánek se šunkou, rajče, čaj lesní směs",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dalamánek se šunkou, rajče, čaj lesní směs",
+            "a": [
+              1,
+              7
             ]
           }
         ]
