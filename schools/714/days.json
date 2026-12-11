@@ -13469,90 +13469,256 @@
     }
   },
   "2026-12-21": {
-    "vydej": "11:00–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Bramborová",
-        "d": "",
-        "a": [
-          1,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Krůtí plátek v žampionovém závoji",
-        "d": "Těstoviny",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Krůtí plátek v žampionovém závoji",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Toust italský s bazalkou a mozzarellou",
+            "d": "Okurka · Mléko",
             "a": [
               1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Toust italský s bazalkou a mozzarellou",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Okurka",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Mléko",
+                "a": [
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Těstoviny",
+            "c": "svacina",
+            "m": 1,
+            "n": "Perník",
+            "d": "Mandarinka · Čaj ovocný",
             "a": [
               1,
-              3
+              3,
+              5,
+              6,
+              8,
+              11,
+              13
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Perník",
+                "a": [
+                  1,
+                  3,
+                  5,
+                  6,
+                  8,
+                  11,
+                  13
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Mandarinka",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj ovocný",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "zs": {
+        "vydej": "11:00–14:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Bramborová",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Krůtí plátek v žampionovém závoji",
+            "d": "Těstoviny · Voda",
+            "a": [
+              1,
+              3,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Krůtí plátek v žampionovém závoji",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Těstoviny",
+                "a": [
+                  1,
+                  3
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Voda",
+                "a": []
+              }
             ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-22": {
-    "vydej": "11:00–14:00",
-    "chody": [
-      {
-        "c": "polevka",
-        "n": "Česnečka",
-        "d": "",
-        "a": [
-          1,
-          6
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Bramborový guláš se salámem",
-        "d": "Chléb",
-        "a": [
-          1,
-          6,
-          7
-        ],
-        "p": [
+    "skupiny": {
+      "ms": {
+        "vydej": null,
+        "chody": [
           {
-            "l": "Jídlo",
-            "n": "Bramborový guláš se salámem",
+            "c": "presnidavka",
+            "m": 1,
+            "n": "Houska",
+            "d": "Pomazánka pažitková · Rajče · Bílá káva",
             "a": [
               1,
               7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Houska",
+                "a": [
+                  1
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Pomazánka pažitková",
+                "a": [
+                  7
+                ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Rajče",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Bílá káva",
+                "a": [
+                  1,
+                  7
+                ]
+              }
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Chléb",
+            "c": "svacina",
+            "m": 1,
+            "n": "Rohlík sójový (1/2)",
+            "d": "Čaj ovocný",
+            "a": [
+              1,
+              6,
+              11
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Rohlík sójový (1/2)",
+                "a": [
+                  1,
+                  6,
+                  11
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Čaj ovocný",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "zs": {
+        "vydej": "11:00–14:00",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Česnečka",
+            "d": "",
             "a": [
               1,
               6
             ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Bramborový guláš se salámem",
+            "d": "Chléb · Voda",
+            "a": [
+              1,
+              6,
+              7
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Bramborový guláš se salámem",
+                "a": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "l": "Příloha",
+                "n": "Chléb",
+                "a": [
+                  1,
+                  6
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Voda",
+                "a": []
+              }
+            ]
           }
         ]
       }
-    ]
+    }
   },
   "2026-12-23": {
     "vydej": "11:00–14:00",

@@ -9,8 +9,8 @@
 window.MENU_DATA = {
   meta: {
     school: "MŠ & ZŠ Dubeč",
-    updated: "2026-12-10T21:31:49+02:00",
-    week: "2026-09-01 – 2026-12-18",
+    updated: "2026-12-11T22:44:53+02:00",
+    week: "2026-09-01 – 2026-12-23",
     sources: {
       zs: "https://www.jidelna.cz/jidelni-listek/?jidelna=47",
       ms: "https://www.msdubec.cz/stranka-jidelnicek-45"
@@ -882,6 +882,32 @@ window.MENU_DATA = {
           {"c": "polevka", "n": "Zeleninová s rýžovou zavářkou", "d": "", "a": [7, 9]},
           {"c": "obed", "m": 1, "n": "Segedínský guláš", "d": "Houskové knedlíky · Čaj, mléčný koktejl, voda", "a": [1, 3, 7], "p": [{"l": "Jídlo", "n": "Segedínský guláš", "a": [1, 7]}, {"l": "Příloha", "n": "Houskové knedlíky", "a": [1, 3, 7]}, {"l": "Nápoj", "n": "Čaj, mléčný koktejl, voda", "a": [7]}]},
           {"c": "obed2", "m": 2, "n": "Houbové rizoto", "d": "Čaj, mléčný koktejl, voda", "a": [7, 8], "p": [{"l": "Jídlo", "n": "Houbové rizoto", "a": [7]}, {"l": "Nápoj", "n": "Čaj, mléčný koktejl, voda", "a": [7, 8]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-21": {
+      zs: [
+          {"c": "polevka", "n": "Zeleninová s luštěninovými trhánky", "d": "", "a": [7, 9]},
+          {"c": "obed", "m": 1, "n": "Kuře na paprice", "d": "Celozrné těstoviny · Ovoce · Čaj, mléčný koktejl, voda", "a": [1, 7, 8], "p": [{"l": "Jídlo", "n": "Kuře na paprice", "a": [7]}, {"l": "Příloha", "n": "Celozrné těstoviny", "a": [1]}, {"l": "Doplněk", "n": "Ovoce", "a": []}, {"l": "Nápoj", "n": "Čaj, mléčný koktejl, voda", "a": [7, 8]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-22": {
+      zs: [
+          {"c": "polevka", "n": "Vývar s krupicovými noky", "d": "", "a": [1, 3, 7, 9]},
+          {"c": "obed", "m": 1, "n": "Vařené vejce, čočka tří barev, okurka", "d": "Ovocný čaj, mléko", "a": [3, 7], "p": [{"l": "Jídlo", "n": "Vařené vejce, čočka tří barev, okurka", "a": [3]}, {"l": "Nápoj", "n": "Ovocný čaj, mléko", "a": [7]}]}
+        ],
+      vydej: {
+        zs: "11:30–13:45"
+      }
+    },
+    "2026-12-23": {
+      zs: [
+          {"c": "polevka", "n": "Vánoční prázdniny", "d": "", "a": []}
         ],
       vydej: {
         zs: "11:30–13:45"

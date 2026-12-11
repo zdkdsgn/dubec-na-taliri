@@ -6469,6 +6469,28 @@
     "vydej": "11:00–14:00",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb pomazánka z tuňáka, zelenina, mléko",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb pomazánka z tuňáka, zelenina, mléko",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Krupicová s vejcem",
         "d": "",
@@ -6514,12 +6536,54 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Ovocná přesnídávka, piškoty, čaj",
+        "d": "",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ovocná přesnídávka, piškoty, čaj",
+            "a": [
+              1,
+              3
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-15": {
     "vydej": "11:00–14:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Jogurt, kukuřičné lupínky, ovoce, čaj",
+        "d": "",
+        "a": [
+          1,
+          7,
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jogurt, kukuřičné lupínky, ovoce, čaj",
+            "a": [
+              1,
+              7,
+              8
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Slepičí s těstovinou",
@@ -6572,6 +6636,26 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, máslo, sýr, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, máslo, sýr, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
@@ -6617,7 +6701,7 @@
         "c": "obed",
         "m": 1,
         "n": "Hovězí na celeru",
-        "d": "Těstoviny · Zelenina · Voda",
+        "d": "Těstoviny · Ovoce · Voda",
         "a": [
           1,
           3,
@@ -6642,7 +6726,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Zelenina",
+            "n": "Ovoce",
             "a": []
           },
           {
@@ -6651,12 +6735,54 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Graham, pomazánkové máslo, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Graham, pomazánkové máslo, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-17": {
     "vydej": "11:00–14:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, fazolová pomazánka, zelenina, kakao",
+        "d": "",
+        "a": [
+          1,
+          6,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, fazolová pomazánka, zelenina, kakao",
+            "a": [
+              1,
+              6,
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Zeleninová s kuskusem",
@@ -6706,12 +6832,54 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rohlík, žervé, čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík, žervé, čaj",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-18": {
     "vydej": "11:00–14:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chia chléb, tvarohová pomazánka, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chia chléb, tvarohová pomazánka, zelenina, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Koprová kulajda",
@@ -6761,6 +6929,24 @@
             "l": "Nápoj",
             "n": "Čaj",
             "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Banán, mléko",
+        "d": "",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Banán, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       }

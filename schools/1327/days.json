@@ -7718,5 +7718,225 @@
         ]
       }
     ]
+  },
+  "2026-12-17": {
+    "vydej": "10:30–12:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "ŠLEHANÝ TVAROH",
+        "d": "CEREÁLNÍ SUŠENKA, KAKI, JABLKO · MLÉKO, ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "ŠLEHANÝ TVAROH",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "CEREÁLNÍ SUŠENKA, KAKI, JABLKO",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "MLÉKO, ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "POLÉVKA FRANKFURTSKÁ",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "HRACHOVÁ KAŠE",
+        "d": "KYS. OKURKA, CHLÉB · ŠŤÁVA, VODA S CITRONEM",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "HRACHOVÁ KAŠE",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "KYS. OKURKA, CHLÉB",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "ŠŤÁVA, VODA S CITRONEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "ROHLÍK, RAMA, DŽEM",
+        "d": "JABLKO · ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "ROHLÍK, RAMA, DŽEM",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "JABLKO",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-18": {
+    "vydej": "10:30–12:30",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "KOBLIHA",
+        "d": "HRUŠKA · KAKAO, ČAJ",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "KOBLIHA",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "HRUŠKA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "KAKAO, ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "KRUPICOVÁ S VEJCI",
+        "d": "",
+        "a": [
+          1,
+          3
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "SMAŽENÝ KUŘECÍ ŘÍZEK",
+        "d": "BRAMBORY · KOMPOT · ŠŤÁVA, VODA S CITRONEM",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "SMAŽENÝ KUŘECÍ ŘÍZEK",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "BRAMBORY",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "KOMPOT",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ŠŤÁVA, VODA S CITRONEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB, RAMA",
+        "d": "ŘEDKVIČKA · ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, RAMA",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ŘEDKVIČKA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
   }
 }

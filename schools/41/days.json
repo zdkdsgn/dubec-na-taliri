@@ -7147,74 +7147,41 @@
     ]
   },
   "2026-12-07": {
-    "vydej": "11:00–14:00",
     "chody": [
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Pom. s tresčími játry a cibulkou, chléb",
-        "d": "Zelenina · Citronový čaj",
+        "n": "Pom. s tresčími játry a cibulkou, houska",
+        "d": "Houska, zelenina · Caj s citronem",
         "a": [
           1,
           4,
           7,
+          11,
           12
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pom. s tresčími játry a cibulkou, chléb",
+            "n": "Pom. s tresčími játry a cibulkou, houska",
             "a": [
               1,
               4,
               7,
+              11,
               12
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Zelenina",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Citronový čaj",
-            "a": []
-          }
-        ]
-      },
-      {
-        "c": "polevka",
-        "n": "Pol. frankfurtská s bramborem a kořenovou zeleninou",
-        "d": "",
-        "a": [
-          1,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Čočka na kyselo, vařené vejce, okurka",
-        "d": "Bylinkový zázvorový čaj, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Čočka na kyselo, vařené vejce, okurka",
+            "n": "Houska, zelenina",
             "a": [
-              1,
-              3,
-              7
+              1
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Bylinkový zázvorový čaj, voda",
+            "n": "Caj s citronem",
             "a": []
           }
         ]
@@ -7222,8 +7189,8 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Sýrový rohlík, ovoce",
-        "d": "Mléko",
+        "n": "Chléb s pomaz. máslem",
+        "d": "Ovoce · Mléko",
         "a": [
           1,
           7,
@@ -7232,12 +7199,17 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Sýrový rohlík, ovoce",
+            "n": "Chléb s pomaz. máslem",
             "a": [
               1,
               7,
               12
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -8261,6 +8233,111 @@
           {
             "l": "Nápoj",
             "n": "Citronový čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb se šunkovým pomaz. máslem",
+        "d": "Zelenina · Mleko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb se šunkovým pomaz. máslem",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mleko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polivka zeleninová s ovesými vločkami",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čočka na kyselo",
+        "d": "Vařené vejce, okurka. · Bylinkový čaj voda.",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočka na kyselo",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené vejce, okurka.",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj voda.",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Housks s džemovym máslem, ovoce, mleko.",
+        "d": "Banketka, ovoce · Mleko",
+        "a": [
+          1,
+          11,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Housks s džemovym máslem, ovoce, mleko.",
+            "a": [
+              1,
+              11,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Banketka, ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mleko",
             "a": []
           }
         ]

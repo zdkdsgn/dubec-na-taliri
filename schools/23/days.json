@@ -4982,7 +4982,7 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Květáková s kokos.mlékem",
+        "n": "Květáková s kokos.mlékem Nevařilo se – havárie vody",
         "d": "",
         "a": [
           1,
@@ -5223,7 +5223,7 @@
         "c": "obed",
         "m": 1,
         "n": "Bulgurové rizoto s krůtím masem, str. sýr",
-        "d": "Salátový bar · Chlaz.voda, čaj, mléko",
+        "d": "Ovoce · Chlaz.voda, čaj, mléko",
         "a": [
           1,
           7
@@ -5239,7 +5239,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Salátový bar",
+            "n": "Ovoce",
             "a": []
           },
           {
@@ -5255,7 +5255,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Tyrolské špecle ( smetana, slanina, pažitka)",
-        "d": "Salátový bar · Chlaz.voda, čaj, mléko",
+        "d": "Ovoce · Chlaz.voda, čaj, mléko",
         "a": [
           1,
           7
@@ -5271,7 +5271,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Salátový bar",
+            "n": "Ovoce",
             "a": []
           },
           {
@@ -5290,7 +5290,7 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Hovězí vývar s vaječným strouháním",
+        "n": "Frankfurtská",
         "d": "",
         "a": [
           1,
@@ -5302,8 +5302,8 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Marinovaná vepřová pečeně N.Ú, hrášek s kukuřicí, brambory",
-        "d": "Ovoce · Chlaz.voda, čaj, mléko",
+        "n": "Marinovaná vepřová pečeně N.Ú, šťouchané brambory s vídeňskou cibulkou",
+        "d": "Salátový bar · Chlaz.voda, čaj, mléko",
         "a": [
           1,
           7,
@@ -5312,15 +5312,16 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Marinovaná vepřová pečeně N.Ú, hrášek s kukuřicí, brambory",
+            "n": "Marinovaná vepřová pečeně N.Ú, šťouchané brambory s vídeňskou cibulkou",
             "a": [
               1,
+              7,
               10
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Ovoce",
+            "n": "Salátový bar",
             "a": []
           },
           {
@@ -5419,30 +5420,24 @@
       {
         "c": "obed2",
         "m": 2,
-        "n": "Jablečný závin s ořechy a rozinkami",
-        "d": "Ovocno – zeleninový salátový bar · Chlaz.voda, čaj, bílá káva",
+        "n": "Široké vaječné nudle, tvaroh, czkr, máslo",
+        "d": "Chlaz.voda, čaj, bílá káva",
         "a": [
           1,
           3,
           7,
-          8,
-          12
+          8
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Jablečný závin s ořechy a rozinkami",
+            "n": "Široké vaječné nudle, tvaroh, czkr, máslo",
             "a": [
               1,
               3,
-              8,
-              12
+              7,
+              8
             ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovocno – zeleninový salátový bar",
-            "a": []
           },
           {
             "l": "Nápoj",
@@ -5519,6 +5514,160 @@
           {
             "l": "Nápoj",
             "n": "Chlaz.voda, čaj – vánoční punč",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-21": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Z vaječné jíšky",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Boloňské špagety, sýr",
+        "d": "Salátový bar · Chlaz.voda, čaj, mléko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Boloňské špagety, sýr",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Salátový bar",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Chlaz.voda, čaj, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Celozrnné špagety, rajčatovo bazalková omáčka, parmazán",
+        "d": "Salátový bar · Chlaz.voda, čaj, mléko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnné špagety, rajčatovo bazalková omáčka, parmazán",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Salátový bar",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Chlaz.voda, čaj, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Hovězí vývar s těstovinou",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové na kmíně, rýže",
+        "d": "Ovoce · Chlaz. voda, mošt",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové na kmíně, rýže",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Chlaz. voda, mošt",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-23": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vánoční prázdniny až do 3.1.2027",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Školní jídelna přeje svým strávníkům krásné svátky !",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Školní jídelna přeje svým strávníkům krásné svátky !",
             "a": []
           }
         ]

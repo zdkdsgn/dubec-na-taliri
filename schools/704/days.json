@@ -8389,7 +8389,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "ŠPAGETY SE ZELENINOU ASÝREM",
+        "n": "ŠPAGETY SE ZELENINOU A SÝREM",
         "d": "JABLKO · MLÉKO, MALINOVÝ ČAJ",
         "a": [
           1,
@@ -8399,7 +8399,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "ŠPAGETY SE ZELENINOU ASÝREM",
+            "n": "ŠPAGETY SE ZELENINOU A SÝREM",
             "a": [
               1,
               3,
@@ -8446,6 +8446,452 @@
           {
             "l": "Nápoj",
             "n": "MALINOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "ROHLÍK, MÁSLO, PLÁTKOVÝ SÝR",
+        "d": "OVOCE · BÍLÁ KÁVA, MEDUŇKOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "ROHLÍK, MÁSLO, PLÁTKOVÝ SÝR",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "BÍLÁ KÁVA, MEDUŇKOVÝ ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "VLOČKOVÁ",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "OBALOVANÉ RYBÍ FILÉ",
+        "d": "BRAMBOROVÁ KAŠE · KOMPOT · JAHODOVÝ SIRUP, VODA S CITRÓNEM",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "OBALOVANÉ RYBÍ FILÉ",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "BRAMBOROVÁ KAŠE",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "KOMPOT",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "JAHODOVÝ SIRUP, VODA S CITRÓNEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB KAMENICKÝ, POMAZÁNKA LIPTOVSKÁ",
+        "d": "ZELENINA · MEDUŇKOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB KAMENICKÝ, POMAZÁNKA LIPTOVSKÁ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MEDUŇKOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "VÍCEZRNNÁ BAGETA, LUČINA",
+        "d": "ZELENINA · MLÉKO, BROSKVOVÝ ČAJ",
+        "a": [
+          1,
+          7,
+          11
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÍCEZRNNÁ BAGETA, LUČINA",
+            "a": [
+              1,
+              7,
+              11
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MLÉKO, BROSKVOVÝ ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "VEPŘOVÝ VÝVAR SE ZVÍŘÁTKY",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "SEGEDÍNSKÝ GULÁŠ",
+        "d": "HOUSKOVÝ KNEDLÍK · BROSKVOVÝ ČAJ, VODA S MÁTOU",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "SEGEDÍNSKÝ GULÁŠ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "HOUSKOVÝ KNEDLÍK",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "BROSKVOVÝ ČAJ, VODA S MÁTOU",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "VEKA, POMAZÁNKA MRKVOVÁ",
+        "d": "OVOCE · BROSKVOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VEKA, POMAZÁNKA MRKVOVÁ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "BROSKVOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "MLÉKO S KUKUŘIČNÝMI LUPÍNKY",
+        "d": "OVOCE · ČAJ LESNÍ SMĚS",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "MLÉKO S KUKUŘIČNÝMI LUPÍNKY",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ LESNÍ SMĚS",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "FAZOLOVÁ",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "HOVĚZÍ PLÁTEK NA ROZMARÝNU",
+        "d": "RÝŽE · CHERRY RAJČE · ČAJ LESNÍ SMĚS, MLÉKO",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "HOVĚZÍ PLÁTEK NA ROZMARÝNU",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "RÝŽE",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "CHERRY RAJČE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ LESNÍ SMĚS, MLÉKO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB, POMAZÁNKA Z ČERVENÉ ŘEPY",
+        "d": "ZELENINA · HORKÁ ČOKOLÁDA, ČAJ LESNÍ SMĚS",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, POMAZÁNKA Z ČERVENÉ ŘEPY",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "HORKÁ ČOKOLÁDA, ČAJ LESNÍ SMĚS",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "CHLÉB, POMAZÁNKA VAJEČNÁ",
+        "d": "ZELENINA · GRANKO, OVOCNÝ ČAJ",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, POMAZÁNKA VAJEČNÁ",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "GRANKO, OVOCNÝ ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "KUŘECÍ VÝVAR S KAPÁNÍM",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "KUŘECÍ STEHNO",
+        "d": "BRAMBOR · SALÁT COLESLAW · OVOCNÝ ČAJ, VODA S POMERANČEM",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "KUŘECÍ STEHNO",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "BRAMBOR",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "SALÁT COLESLAW",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "OVOCNÝ ČAJ, VODA S POMERANČEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "TOUSTOVÝ CHLÉB, PAŽITKOVÉ MÁSLO",
+        "d": "OVOCE · OVOCNÝ ČAJ",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "TOUSTOVÝ CHLÉB, PAŽITKOVÉ MÁSLO",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "OVOCNÝ ČAJ",
             "a": []
           }
         ]

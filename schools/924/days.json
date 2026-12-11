@@ -5820,6 +5820,38 @@
     "vydej": "11:00–12:10",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík se sýrovou pěnou",
+        "d": "Ovoce · Mléko, borůvkový čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík se sýrovou pěnou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, borůvkový čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Podzimní s celozrnným bulgurem",
         "d": "",
@@ -5832,9 +5864,10 @@
         "c": "obed",
         "m": 1,
         "n": "Bramborový guláš, chléb",
-        "d": "",
+        "d": "Bílá káva, čaj",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
@@ -5843,6 +5876,45 @@
             "a": [
               1
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bílá káva, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Dýňová kostka, sardinkovotomatová pomazánka",
+        "d": "Zelenina · Šípkový čaj, voda",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dýňová kostka, sardinkovotomatová pomazánka",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šípkový čaj, voda",
+            "a": []
           }
         ]
       }
@@ -5851,6 +5923,40 @@
   "2026-12-15": {
     "vydej": "11:00–12:10",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Vanilkový pudink s piškoty",
+        "d": "Ovoce · Caro, čaj s citronem",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vanilkový pudink s piškoty",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Caro, čaj s citronem",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Hrstková",
@@ -5864,7 +5970,7 @@
         "c": "obed",
         "m": 1,
         "n": "Vepřová plec na houbách",
-        "d": "Dušená rýže s quinoou",
+        "d": "Dušená rýže s quinoou · Meruňkový kompot · Ovocný čaj, voda",
         "a": [
           1
         ],
@@ -5880,6 +5986,46 @@
             "l": "Příloha",
             "n": "Dušená rýže s quinoou",
             "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Meruňkový kompot",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Raženka s pórkovou pomazánkou",
+        "d": "Zelenina · Pomerančový čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Raženka s pórkovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Pomerančový čaj, voda",
+            "a": []
           }
         ]
       }
@@ -5888,6 +6034,40 @@
   "2026-12-16": {
     "vydej": "11:00–12:10",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Podmáslový chléb, máslo, vařené vejce",
+        "d": "Ovoce · Mléko, bylinkový čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Podmáslový chléb, máslo, vařené vejce",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, bylinkový čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Rýžová",
@@ -5900,7 +6080,7 @@
         "c": "obed",
         "m": 1,
         "n": "Boloňské špagety se sýrem",
-        "d": "",
+        "d": "Ovocný jogurt, čaj s medem a citronem, voda",
         "a": [
           1,
           7
@@ -5913,6 +6093,37 @@
               1,
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný jogurt, čaj s medem a citronem, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Veka s žervé",
+        "d": "Zelenina · Čaj roibos, voda",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Veka s žervé",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj roibos, voda",
+            "a": []
           }
         ]
       }
@@ -5921,6 +6132,38 @@
   "2026-12-17": {
     "vydej": "11:00–12:10",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Dalamánek s plátkem sýra",
+        "d": "Ovoce · Kakao, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dalamánek s plátkem sýra",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Zelňačka",
@@ -5934,8 +6177,9 @@
         "c": "obed",
         "m": 1,
         "n": "Losos na bylinkách",
-        "d": "Bramborová kaše s celerem · Červená řepa",
+        "d": "Bramborová kaše s celerem · Červená řepa · Čaj s jablkem a se skořicí, voda",
         "a": [
+          4,
           7,
           9
         ],
@@ -5944,6 +6188,7 @@
             "l": "Jídlo",
             "n": "Losos na bylinkách",
             "a": [
+              4,
               7
             ]
           },
@@ -5959,6 +6204,34 @@
             "l": "Doplněk",
             "n": "Červená řepa",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s jablkem a se skořicí, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Slunečnicový chléb s paštikou",
+        "d": "Mátový čaj, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Slunečnicový chléb s paštikou",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mátový čaj, voda",
+            "a": []
           }
         ]
       }
@@ -5967,6 +6240,38 @@
   "2026-12-18": {
     "vydej": "11:00–12:10",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pletýnka s máslem",
+        "d": "Zelenina · Ovocný čaj, mléko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pletýnka s máslem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Vývar s kuskusem a hráškem",
@@ -5980,7 +6285,7 @@
         "c": "obed",
         "m": 1,
         "n": "Vepřový vrabec, dušené zelí",
-        "d": "Houskový knedlík",
+        "d": "Houskový knedlík · Bylinkový čaj, voda",
         "a": [
           1,
           3,
@@ -6002,6 +6307,231 @@
               3,
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Špaldový chléb s cizrnovou pomazánkou",
+        "d": "Ovoce · Jahodový čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Špaldový chléb s cizrnovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Jahodový čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-21": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-23": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-24": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-25": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-28": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-29": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-30": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-31": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-01": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VÁNOČNÍ PRÁZDNINY",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VÁNOČNÍ PRÁZDNINY",
+            "a": []
           }
         ]
       }

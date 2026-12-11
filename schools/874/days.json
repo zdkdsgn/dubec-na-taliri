@@ -7955,9 +7955,10 @@
         "c": "obed",
         "m": 1,
         "n": "Kuřecí závitek",
-        "d": "Brambor · Ovocný čaj/voda s citronem-ovocem",
+        "d": "Bramborový knedlík · Ovocný čaj/voda s citronem-ovocem",
         "a": [
-          1
+          1,
+          3
         ],
         "p": [
           {
@@ -7969,8 +7970,11 @@
           },
           {
             "l": "Příloha",
-            "n": "Brambor",
-            "a": []
+            "n": "Bramborový knedlík",
+            "a": [
+              1,
+              3
+            ]
           },
           {
             "l": "Nápoj",
@@ -8055,14 +8059,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Ještě se uvidí... :)",
+        "n": "Zapečené těstoviny s vepřovým masem",
         "d": "Ovocný čaj/voda s citronem-ovocem",
-        "a": [],
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Ještě se uvidí... :)",
-            "a": []
+            "n": "Zapečené těstoviny s vepřovým masem",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",

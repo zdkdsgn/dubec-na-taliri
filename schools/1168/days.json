@@ -5699,6 +5699,38 @@
     "vydej": "11:30–13:40",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík, pomazánka mrkvičková, okurek, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík, pomazánka mrkvičková, okurek, mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Bramborová",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          8,
+          13
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
         "n": "Španělský ptáček rozstřelený",
@@ -5722,6 +5754,26 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb pomazánka sýrová se zeleninou, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb pomazánka sýrová se zeleninou, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5729,19 +5781,51 @@
     "vydej": "11:30–13:40",
     "chody": [
       {
-        "c": "obed",
+        "c": "presnidavka",
         "m": 1,
-        "n": "Perníková buchta s polevou",
-        "d": "Pomelo",
+        "n": "Toust zapečený, zelenina, mléčný nápoj",
+        "d": "",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Perníková buchta s polevou",
+            "n": "Toust zapečený, zelenina, mléčný nápoj",
             "a": [
-              1
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Česneková krémová s krutony",
+        "d": "",
+        "a": [
+          1,
+          3,
+          13
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čočková buchta, ovoce, mléko",
+        "d": "Pomelo",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočková buchta, ovoce, mléko",
+            "a": [
+              1,
+              7
             ]
           },
           {
@@ -5750,12 +5834,60 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Pečivo, pomazankové máslo, ovoce mix, nápoj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečivo, pomazankové máslo, ovoce mix, nápoj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-16": {
     "vydej": "11:30–13:40",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Graham rohlík, pomazánka ředkvičková, zelenina, mléko, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Graham rohlík, pomazánka ředkvičková, zelenina, mléko, čaj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Kapustová",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
       {
         "c": "obed",
         "m": 1,
@@ -5773,6 +5905,26 @@
             ]
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Pečivo, lučina, okurek, paprika, čaj, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečivo, lučina, okurek, paprika, čaj, mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5780,10 +5932,41 @@
     "vydej": "11:30–13:40",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Medové máslo na rohlíku, ovoce, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Medové máslo na rohlíku, ovoce, mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Z míchaných luštěnin",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          8
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
         "n": "Kuřízek s dipem",
-        "d": "Brambor s pažitkou, maštěné máslem",
+        "d": "Bramborová kaše",
         "a": [
           1,
           3,
@@ -5800,8 +5983,30 @@
           },
           {
             "l": "Příloha",
-            "n": "Brambor s pažitkou, maštěné máslem",
+            "n": "Bramborová kaše",
             "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Knackenbrot, žervé s čerstvou pažitkou, zelenina, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Knackenbrot, žervé s čerstvou pažitkou, zelenina, mléko",
+            "a": [
+              1,
               7
             ]
           }
@@ -5813,9 +6018,9 @@
     "vydej": "11:30–13:40",
     "chody": [
       {
-        "c": "obed",
+        "c": "presnidavka",
         "m": 1,
-        "n": "Bulgureto s kuřecím masem a zeleninou",
+        "n": "Racio, zeleninový talíř, čaj, voda, mléko ochucené",
         "d": "",
         "a": [
           1,
@@ -5824,7 +6029,51 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bulgureto s kuřecím masem a zeleninou",
+            "n": "Racio, zeleninový talíř, čaj, voda, mléko ochucené",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Zeleninová s vločkami",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Brambor v sýrovém kabátku",
+        "d": "",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Brambor v sýrovém kabátku",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Celozrnné pečivo, pažitkové máslo, rajče, okurek, voda s citronem",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnné pečivo, pažitkové máslo, rajče, okurek, voda s citronem",
             "a": [
               1,
               7
