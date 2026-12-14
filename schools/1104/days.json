@@ -6797,8 +6797,8 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Dukátové buchtičky s krémem",
-        "d": "Mléko, voda",
+        "n": "Honzovy buchty s marmeládou",
+        "d": "Vanilkové mléko, voda",
         "a": [
           1,
           3,
@@ -6807,16 +6807,15 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Dukátové buchtičky s krémem",
+            "n": "Honzovy buchty s marmeládou",
             "a": [
               1,
-              3,
-              7
+              3
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Mléko, voda",
+            "n": "Vanilkové mléko, voda",
             "a": [
               7
             ]
@@ -7346,6 +7345,85 @@
             "a": [
               1,
               6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-15": {
+    "vydej": "11:30–12:15",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pomazánka z míchaných vajíček se sýrem, raženka, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pomazánka z míchaných vajíček se sýrem, raženka, zelenina, čaj",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Čočková",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Květákový mozeček, brambory, dip",
+        "d": "Džus, voda",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Květákový mozeček, brambory, dip",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Kefírové mléko meruňkové, bagetka, ovoce, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kefírové mléko meruňkové, bagetka, ovoce, čaj",
+            "a": [
+              1,
               7
             ]
           }

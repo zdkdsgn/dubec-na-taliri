@@ -8816,45 +8816,6 @@
         ]
       },
       {
-        "c": "obed2",
-        "m": 2,
-        "n": "Pštrosí vejce",
-        "d": "Šťouchané brambory s máslem · Zeleninová příloha · Šťáva",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Pštrosí vejce",
-            "a": [
-              1,
-              3,
-              7
-            ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Šťouchané brambory s máslem",
-            "a": [
-              7
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Zeleninová příloha",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Šťáva",
-            "a": []
-          }
-        ]
-      },
-      {
         "c": "svacina",
         "m": 1,
         "n": "Chléb s česnekovou pomazánkou",
@@ -9613,10 +9574,11 @@
         "c": "obed",
         "m": 1,
         "n": "Toskánské fazole, celozrnné pečivo",
-        "d": "Šťáva, voda s citronem",
+        "d": "Šťáva, mléko",
         "a": [
           1,
-          3
+          3,
+          7
         ],
         "p": [
           {
@@ -9629,8 +9591,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Šťáva, voda s citronem",
-            "a": []
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -9720,7 +9684,7 @@
         "c": "obed",
         "m": 1,
         "n": "Holandský řízek",
-        "d": "Vařené brambory · ZŠ jogurtová tatarská omáčka, MŠ okurek · Šťáva",
+        "d": "Vařené brambory · ZŠ jogurtová tatarská omáčka, MŠ okurek · Šťáva, mléko",
         "a": [
           6,
           7,
@@ -9748,8 +9712,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Šťáva",
-            "a": []
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -9757,9 +9723,10 @@
         "c": "obed2",
         "m": 2,
         "n": "Zeleninový kuskus salát ( bezmasý pokrm)",
-        "d": "Šťáva",
+        "d": "Šťáva, mléko",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
@@ -9771,8 +9738,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Šťáva",
-            "a": []
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -9862,7 +9831,7 @@
         "c": "obed",
         "m": 1,
         "n": "Sýrová omáčka s kuřecím masem a špagetami",
-        "d": "Šťáva",
+        "d": "Šťáva, mléko",
         "a": [
           1,
           6,
@@ -9880,8 +9849,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Šťáva",
-            "a": []
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -9889,9 +9860,10 @@
         "c": "obed2",
         "m": 2,
         "n": "Americké kotlety, brambory",
-        "d": "Okurek · Štáva",
+        "d": "Okurek · Šťáva, mléko",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
@@ -9908,8 +9880,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Štáva",
-            "a": []
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -9918,12 +9892,980 @@
         "m": 1,
         "n": "Kaiserka sloní papáníčko",
         "d": "Zelenina · Čaj",
-        "a": [],
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Kaiserka sloní papáníčko",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík s avokádovou pomazánkou",
+        "d": "Ovoce, zelenina · Cereální mléčný nápoj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík s avokádovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Cereální mléčný nápoj",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Kapustová",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová kotleta po venkovsku",
+        "d": "Bulgur · Zelenina · Šťáva, mléko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová kotleta po venkovsku",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bulgur",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Losos na másle",
+        "d": "Jarní bramborový salát · Šťáva, mléko",
+        "a": [
+          4,
+          7,
+          9,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Losos na másle",
+            "a": [
+              4
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Jarní bramborový salát",
+            "a": [
+              9,
+              10
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s pomazánkou z červené čočky",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s pomazánkou z červené čočky",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb s máslem a šunkou",
+        "d": "Ovoce, zelenina · Špaldové mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s máslem a šunkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Špaldové mléko",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Norská rybí",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Přírodní krůtí plátek",
+        "d": "Bramborová kaše · Dušená Baby karotka na bylinkovém másle · Šťáva, mléko",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Přírodní krůtí plátek",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Dušená Baby karotka na bylinkovém másle",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Celozrnná banketka s pórkovou pomazánkou",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnná banketka s pórkovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-11": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Celozrnná banketka s budapešstkou pomazánkou",
+        "d": "Ovoce, zelenina · Špaldový mléčný nápoj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnná banketka s budapešstkou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Špaldový mléčný nápoj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Kedlubnová s bramborem",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí maso na hříbkách",
+        "d": "Tarhoňa · Zeleninová přízdoba, ovoce · Šťáva, mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí maso na hříbkách",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Tarhoňa",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninová přízdoba, ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Fazolový salát",
+        "d": "Celozrnné pečivo · Ovoce · Šťáva",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Fazolový salát",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Celozrnné pečivo",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s máslem",
+        "d": "Zelenina · Čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s máslem",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-12": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Podmáslový chléb s mexickou pomazánkou",
+        "d": "Ovoce, zelenina · Bílá káva",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Podmáslový chléb s mexickou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bílá káva",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Vývar s játrovými knedlíčky",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Pečená vepřová kotleta",
+        "d": "Dušené hlávkové zelí, houskový knedlík · ( Jogurt ZŠ ) · Šťáva",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečená vepřová kotleta",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušené hlávkové zelí, houskový knedlík",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "( Jogurt ZŠ )",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Zeleninové bulgurové rizoto sypané sýrem",
+        "d": "Zeleninový přízdoba · Jogurt ( ZŠ ) · Šťáva, mléko",
+        "a": [
+          1,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninové bulgurové rizoto sypané sýrem",
+            "a": [
+              1,
+              7,
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Zeleninový přízdoba",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Jogurt ( ZŠ )",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Žitná kaiserka s Lučinou",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          11
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Žitná kaiserka s Lučinou",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              11
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Veka se šunkouvou pěnou",
+        "d": "Ovoce, zelenina · Cappuccinno",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Veka se šunkouvou pěnou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Cappuccinno",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Česneková s opečených chlebem",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Losos ve smetanové omáčce",
+        "d": "Špecle · Šťáva, mléko",
+        "a": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Losos ve smetanové omáčce",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Špecle",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Květákové placičky, šťouchané brambory",
+        "d": "Zeleninová přízdoba",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Květákové placičky, šťouchané brambory",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninová přízdoba",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s kápiovou pomazánkou",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s kápiovou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-14": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Celozrnný chléb s tuňákovou pomazánkou",
+        "d": "Ovoce, zelenina · Kakao",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnný chléb s tuňákovou pomazánkou",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce, zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Čočková s drcenými rajčaty",
+        "d": "",
+        "a": [
+          1,
+          5,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Bramborové šlížky s mákem",
+        "d": "Ovoce · Šťáva, mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bramborové šlížky s mákem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Králičí maso na zelenině",
+        "d": "Kuskus · Ovoce · Šťáva",
+        "a": [
+          1,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Králičí maso na zelenině",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Kuskus",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Bageta se sýrovou pomazánkou",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bageta se sýrovou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-15": {
+    "vydej": "11:30–13:45",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Jogurt s vánočkou",
+        "d": "Ovoce · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jogurt s vánočkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Dýňový krém",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čevapčiči",
+        "d": "Brambory · Tatarská omáčka · Šťáva, mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čevapčiči",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Tatarská omáčka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s plátkovým sýrem",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s plátkovým sýrem",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Doplněk",

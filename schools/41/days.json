@@ -8239,14 +8239,201 @@
       }
     ]
   },
-  "2027-01-04": {
+  "2026-12-21": {
     "vydej": "11:00–14:00",
     "chody": [
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Chléb se šunkovým pomaz. máslem",
-        "d": "Zelenina · Mleko",
+        "n": "Pom. tuňáková s lučinou a cibulkou, chléb",
+        "d": "Zelenina · Citronový čaj",
+        "a": [
+          1,
+          4,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. tuňáková s lučinou a cibulkou, chléb",
+            "a": [
+              1,
+              4,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Citronový čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. rybí se zeleninou a opečeným chlebem",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7,
+          12
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Zeleninové lečo s vejci",
+        "d": "Brambory · Ovocný čaj, voda",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninové lečo s vejci",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Vánočka, ovoce",
+        "d": "Kakao",
+        "a": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vánočka, ovoce",
+            "a": [
+              1,
+              3,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pom. tvarohová s vařenými vejci, tmavý chléb",
+        "d": "Zelenina · Mléko",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          11,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. tvarohová s vařenými vejci, tmavý chléb",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              11,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. zeleninová s krupičkou",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Rizoto s drůbežím masem, zeleninou a sýrem",
+        "d": "Okurka · Bylinkový zázvorový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rizoto s drůbežím masem, zeleninou a sýrem",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Okurka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový zázvorový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s pomazánkovým máslem a zeleninovou oblohou",
+        "d": "Ovoce · Multivitamínový čaj",
         "a": [
           1,
           7,
@@ -8255,7 +8442,44 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Chléb se šunkovým pomaz. máslem",
+            "n": "Chléb s pomazánkovým máslem a zeleninovou oblohou",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Multivitamínový čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pom. lučinová s pažitkou, chléb",
+        "d": "Zelenina · Mléko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. lučinová s pažitkou, chléb",
             "a": [
               1,
               7,
@@ -8269,43 +8493,46 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mleko",
-            "a": []
+            "n": "Mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
       {
         "c": "polevka",
-        "n": "Polivka zeleninová s ovesými vločkami",
+        "n": "Pol. zeleninová s vločkami",
         "d": "",
         "a": [
-          1
+          1,
+          7,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Čočka na kyselo",
-        "d": "Vařené vejce, okurka. · Bylinkový čaj voda.",
+        "n": "Čočka na kyselo, vařené vejce, okurka",
+        "d": "Ovocný čaj, voda",
         "a": [
-          3
+          1,
+          3,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Čočka na kyselo",
-            "a": []
-          },
-          {
-            "l": "Příloha",
-            "n": "Vařené vejce, okurka.",
+            "n": "Čočka na kyselo, vařené vejce, okurka",
             "a": [
-              3
+              1,
+              3,
+              7
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Bylinkový čaj voda.",
+            "n": "Ovocný čaj, voda",
             "a": []
           }
         ]
@@ -8313,31 +8540,477 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Housks s džemovym máslem, ovoce, mleko.",
-        "d": "Banketka, ovoce · Mleko",
+        "n": "Sýrový rohlík, ovoce",
+        "d": "Kakao",
         "a": [
           1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Sýrový rohlík, ovoce",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Kakao",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Veka se šunkovou pěnou",
+        "d": "Zelenina · Mléko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Veka se šunkovou pěnou",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. hovězí se zeleninou a těstovinami",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí prsíčka po čínsku",
+        "d": "Rýže · Multivitamínový čaj, voda",
+        "a": [
+          1,
+          6
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí prsíčka po čínsku",
+            "a": [
+              1,
+              6
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Multivitamínový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s ramou a eidamem",
+        "d": "Ovoce · Mléko",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s ramou a eidamem",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pom. čočková s tvarohem, chléb",
+        "d": "Zelenina · Čaj dobré ráno",
+        "a": [
+          1,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. čočková s tvarohem, chléb",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj dobré ráno",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. rajská s kuskusem",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí guláš",
+        "d": "Těstoviny · Čaj s citronem, voda",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí guláš",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s citronem, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Houska s džemovým máslem, ovoce",
+        "d": "Mléko",
+        "a": [
+          1,
+          7,
           11,
           12
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Housks s džemovym máslem, ovoce, mleko.",
+            "n": "Houska s džemovým máslem, ovoce",
             "a": [
               1,
+              7,
+              11,
+              12
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pom. budapešťská z lučiny, houska",
+        "d": "Zelenina · Mléko",
+        "a": [
+          1,
+          7,
+          11,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. budapešťská z lučiny, houska",
+            "a": [
+              1,
+              7,
               11,
               12
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Banketka, ovoce",
+            "n": "Zelenina",
             "a": []
           },
           {
             "l": "Nápoj",
-            "n": "Mleko",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. kmínová se zeleninou a vejci",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová plec s hráškem a mrkví",
+        "d": "Brambory · Bylinkový ovocný čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová plec s hráškem a mrkví",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový ovocný čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Pom. z olejovek s cibulkou, chléb",
+        "d": "Ovoce · Citronový čaj",
+        "a": [
+          1,
+          4,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pom. z olejovek s cibulkou, chléb",
+            "a": [
+              1,
+              4,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Citronový čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Ovocný jogurt, veka",
+        "d": "Čaj dobré ráno",
+        "a": [
+          1,
+          7,
+          11,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ovocný jogurt, veka",
+            "a": [
+              1,
+              7,
+              11,
+              12
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj dobré ráno",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Pol. slepičí se zeleninou a kapáním",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Zapečené flíčky s květákem, brokolicí, sýrem a šlehačkou",
+        "d": "Červená řepa · Ovocný čaj, voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečené flíčky s květákem, brokolicí, sýrem a šlehačkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Červená řepa",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s pomazánkovým máslem a ředkvičkou",
+        "d": "Ovoce · Bylinkový čaj",
+        "a": [
+          1,
+          7,
+          8,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s pomazánkovým máslem a ředkvičkou",
+            "a": [
+              1,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": [
+              8
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj",
             "a": []
           }
         ]

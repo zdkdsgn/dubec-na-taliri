@@ -7928,9 +7928,10 @@
         "c": "obed",
         "m": 1,
         "n": "Krupicová kaše s grankem, máslem a cukrem",
-        "d": "Mix ovoce · Ovocný čaj, kakaový nápoj, voda",
+        "d": "Ovoce · Zákusek · Ovocný čaj, kakaový nápoj, voda",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
@@ -7943,9 +7944,18 @@
             ]
           },
           {
-            "l": "Doplněk",
-            "n": "Mix ovoce",
+            "l": "Příloha",
+            "n": "Ovoce",
             "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zákusek",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",
@@ -7959,20 +7969,23 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Pečivo s luštěninovou pomazánkou",
+        "n": "Samožitný chléb, pomazánka z uzeného tofu(vejce, cibulka, hořčice)",
         "d": "Zelenina · Ovocný čaj, mléko, voda",
         "a": [
           1,
           3,
-          7
+          7,
+          10
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pečivo s luštěninovou pomazánkou",
+            "n": "Samožitný chléb, pomazánka z uzeného tofu(vejce, cibulka, hořčice)",
             "a": [
               1,
-              3
+              3,
+              7,
+              10
             ]
           },
           {

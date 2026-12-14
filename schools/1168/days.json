@@ -5734,7 +5734,7 @@
         "c": "obed",
         "m": 1,
         "n": "Španělský ptáček rozstřelený",
-        "d": "Dušená rýže",
+        "d": "Dušená rýže · Nápoj ochucený, voda",
         "a": [
           1,
           3
@@ -5751,6 +5751,11 @@
           {
             "l": "Příloha",
             "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Nápoj ochucený, voda",
             "a": []
           }
         ]
@@ -5814,7 +5819,7 @@
         "c": "obed",
         "m": 1,
         "n": "Čočková buchta, ovoce, mléko",
-        "d": "Pomelo",
+        "d": "Pomelo · Nápoj ochucený, voda",
         "a": [
           1,
           7
@@ -5831,6 +5836,11 @@
           {
             "l": "Doplněk",
             "n": "Pomelo",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Nápoj ochucený, voda",
             "a": []
           }
         ]
@@ -5892,7 +5902,7 @@
         "c": "obed",
         "m": 1,
         "n": "Lasagne",
-        "d": "",
+        "d": "Nápoj ochucený, voda",
         "a": [
           7
         ],
@@ -5903,6 +5913,11 @@
             "a": [
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Nápoj ochucený, voda",
+            "a": []
           }
         ]
       },
@@ -5966,7 +5981,7 @@
         "c": "obed",
         "m": 1,
         "n": "Kuřízek s dipem",
-        "d": "Bramborová kaše",
+        "d": "Bramborová kaše · Nápoj ochucený, voda",
         "a": [
           1,
           3,
@@ -5989,6 +6004,11 @@
               3,
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Nápoj ochucený, voda",
+            "a": []
           }
         ]
       },
@@ -6046,18 +6066,23 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Brambor v sýrovém kabátku",
-        "d": "",
+        "n": "Těstovina v sýrovém kabátku",
+        "d": "Nápoj ochucený, voda",
         "a": [
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Brambor v sýrovém kabátku",
+            "n": "Těstovina v sýrovém kabátku",
             "a": [
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Nápoj ochucený, voda",
+            "a": []
           }
         ]
       },

@@ -3408,26 +3408,22 @@
       },
       {
         "c": "polevka",
-        "n": "Hovězí vývar s těstovinou",
+        "n": "Kuřecí vývar s nudlemi",
         "d": "",
-        "a": [
-          1,
-          3,
-          9
-        ]
+        "a": []
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Hovězí tokáň",
-        "d": "Dušená rýže · Ovoce · Čaj/voda",
+        "n": "Kuřecí tokáň",
+        "d": "Dušená rýže · Čaj/voda",
         "a": [
           1
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Hovězí tokáň",
+            "n": "Kuřecí tokáň",
             "a": [
               1
             ]
@@ -3435,11 +3431,6 @@
           {
             "l": "Příloha",
             "n": "Dušená rýže",
-            "a": []
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovoce",
             "a": []
           },
           {
@@ -3518,38 +3509,40 @@
         "n": "Zeleninová",
         "d": "",
         "a": [
-          3,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Fazolové lusky na smetaně",
-        "d": "Vařený brambor, vejce · Ovoce · Šťáva/voda",
+        "n": "Kuřecí řízek smažený",
+        "d": "Vařený brambor · Ovocný jogurt · Šťáva/voda",
         "a": [
+          1,
           3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Fazolové lusky na smetaně",
+            "n": "Kuřecí řízek smažený",
             "a": [
+              1,
+              3,
               7
             ]
           },
           {
             "l": "Příloha",
-            "n": "Vařený brambor, vejce",
-            "a": [
-              3
-            ]
+            "n": "Vařený brambor",
+            "a": []
           },
           {
             "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
+            "n": "Ovocný jogurt",
+            "a": [
+              7
+            ]
           },
           {
             "l": "Nápoj",
@@ -3631,7 +3624,7 @@
       },
       {
         "c": "polevka",
-        "n": "Rajská polévka s rýží",
+        "n": "Hrachová",
         "d": "",
         "a": [
           1
@@ -3640,26 +3633,17 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Cizrnový salát",
-        "d": "Celozrný chléb · Ovoce · Džus/voda",
+        "n": "Nudle s perníkem",
+        "d": "Ovoce · Ochucené mléko/voda",
         "a": [
           1,
           3,
-          4,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Cizrnový salát",
-            "a": [
-              4,
-              7
-            ]
-          },
-          {
-            "l": "Příloha",
-            "n": "Celozrný chléb",
+            "n": "Nudle s perníkem",
             "a": [
               1,
               3
@@ -3672,8 +3656,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Džus/voda",
-            "a": []
+            "n": "Ochucené mléko/voda",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -3747,15 +3733,18 @@
       },
       {
         "c": "polevka",
-        "n": "Hrachová",
+        "n": "Drožďová",
         "d": "",
-        "a": []
+        "a": [
+          1,
+          9
+        ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Kuřecí řízek smažený",
-        "d": "Vařený brambor · Kompot · Minerálka/voda",
+        "n": "Špenát s vepřovým",
+        "d": "Bramborový knedlík · Minerálka/voda",
         "a": [
           1,
           3,
@@ -3764,22 +3753,19 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí řízek smažený",
+            "n": "Špenát s vepřovým",
             "a": [
               1,
-              3,
-              7
+              3
             ]
           },
           {
             "l": "Příloha",
-            "n": "Vařený brambor",
-            "a": []
-          },
-          {
-            "l": "Doplněk",
-            "n": "Kompot",
-            "a": []
+            "n": "Bramborový knedlík",
+            "a": [
+              1,
+              3
+            ]
           },
           {
             "l": "Nápoj",
@@ -3863,12 +3849,11 @@
       },
       {
         "c": "polevka",
-        "n": "Z rybího filé s houskou",
+        "n": "Masový krém",
         "d": "",
         "a": [
           1,
-          3,
-          4,
+          7,
           9
         ]
       },
@@ -3979,12 +3964,11 @@
       },
       {
         "c": "polevka",
-        "n": "Kuřecí vývar s nudlemi",
+        "n": "Mrkvová",
         "d": "",
         "a": [
           1,
-          3,
-          9
+          3
         ]
       },
       {
@@ -4083,28 +4067,28 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninová",
+        "n": "Celérová s houskou",
         "d": "",
         "a": [
+          1,
+          3,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Nudle s perníkem",
+        "n": "Bramborový guláš",
         "d": "Ovoce · Šťáva/voda",
         "a": [
-          1,
-          3
+          1
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Nudle s perníkem",
+            "n": "Bramborový guláš",
             "a": [
-              1,
-              3
+              1
             ]
           },
           {
