@@ -4552,38 +4552,36 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Kuřecí vývar s krupicovými noky a zeleninou",
+        "n": "Kuřecí vývar s tarhoňou a zeleninou",
         "d": "",
         "a": [
           1,
-          3,
-          7,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "ITALIE. Špagety POMODORO",
-        "d": "Puding · Mléko, čaj",
+        "n": "Halušky se zelím a anglickou slaninou",
+        "d": "Ovoce · Mléko, čaj",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "ITALIE. Špagety POMODORO",
+            "n": "Halušky se zelím a anglickou slaninou",
             "a": [
-              1
+              1,
+              3
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Puding",
-            "a": [
-              7
-            ]
+            "n": "Ovoce",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -4601,18 +4599,15 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Pórková polévka",
+        "n": "Cibulová polévka s bramborem",
         "d": "",
-        "a": [
-          1,
-          3
-        ]
+        "a": []
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Sekaná pečeně",
-        "d": "Bramborová kaše · Ledový čaj, voda",
+        "n": "Cizrnové ragů",
+        "d": "Chléb · Pudink · Ledový čaj, voda",
         "a": [
           1,
           3,
@@ -4621,7 +4616,14 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Sekaná pečeně",
+            "n": "Cizrnové ragů",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb",
             "a": [
               1,
               3,
@@ -4629,8 +4631,8 @@
             ]
           },
           {
-            "l": "Příloha",
-            "n": "Bramborová kaše",
+            "l": "Doplněk",
+            "n": "Pudink",
             "a": []
           },
           {
@@ -4647,37 +4649,37 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Zeleninový vývar s drožďovými knedlíčky",
+        "n": "Sicilská rybí",
         "d": "",
         "a": [
           1,
-          3
+          4,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Čínské nudle s kuřecím masem a zeleninou",
-        "d": "Ovoce · Voda s mátou, Mléko",
+        "n": "Kuřecí nudličky na kari",
+        "d": "Těstoviny · Voda s mátou, Mléko",
         "a": [
+          1,
           3,
-          7,
-          9
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Čínské nudle s kuřecím masem a zeleninou",
-            "a": [
-              3,
-              7,
-              9
-            ]
+            "n": "Kuřecí nudličky na kari",
+            "a": []
           },
           {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1,
+              3
+            ]
           },
           {
             "l": "Nápoj",
@@ -4695,37 +4697,47 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Kmínová polévka s opečeným chlebem",
+        "n": "Zeleninový krém",
         "d": "",
         "a": [
-          1,
-          3
+          1
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Párek luxus (90%masa), čočka",
-        "d": "Okurka steril. · Černý čaj, ovocný nápoj",
+        "n": "Kapustové karbanátky",
+        "d": "Bramborové kaše · Okurkový salát · Mléko, čaj, voda",
         "a": [
-          1
+          1,
+          3,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Párek luxus (90%masa), čočka",
+            "n": "Kapustové karbanátky",
             "a": [
-              1
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborové kaše",
+            "a": [
+              7
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Okurka steril.",
+            "n": "Okurkový salát",
             "a": []
           },
           {
             "l": "Nápoj",
-            "n": "Černý čaj, ovocný nápoj",
+            "n": "Mléko, čaj, voda",
             "a": []
           }
         ]
@@ -4737,11 +4749,11 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Hovězí vývar s celestýnskými nudlemi a zeleninou",
+        "n": "Hovězí vývar s krupicovámi knedlíčky",
         "d": "",
         "a": [
           1,
-          3,
+          4,
           7,
           9
         ]
@@ -4752,14 +4764,16 @@
         "n": "Hovězí znojemská pečeně",
         "d": "Dušená rýže · Oovocný čaj, voda",
         "a": [
-          1
+          1,
+          12
         ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Hovězí znojemská pečeně",
             "a": [
-              1
+              1,
+              12
             ]
           },
           {
@@ -4781,12 +4795,10 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Rychlá masová",
+        "n": "Frankfurtská",
         "d": "",
         "a": [
-          1,
-          3,
-          9
+          1
         ]
       },
       {
@@ -4888,7 +4900,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Hovězí maso, rajská omáčka",
+        "n": "Hovězí maso, koprová omáčka",
         "d": "Houskový knedlík · Voda, čaj s citronem",
         "a": [
           1,
@@ -4898,7 +4910,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Hovězí maso, rajská omáčka",
+            "n": "Hovězí maso, koprová omáčka",
             "a": [
               1,
               7
@@ -4940,7 +4952,7 @@
         "c": "obed",
         "m": 1,
         "n": "Zeleninové rizoto se sýrem",
-        "d": "Moučník · Čaj, Bílá káva",
+        "d": "Moučník · Mléko, čaj, voda",
         "a": [
           1,
           3,
@@ -4965,10 +4977,8 @@
           },
           {
             "l": "Nápoj",
-            "n": "Čaj, Bílá káva",
-            "a": [
-              7
-            ]
+            "n": "Mléko, čaj, voda",
+            "a": []
           }
         ]
       }
@@ -5033,17 +5043,15 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Dýňová polévka s koprem",
+        "n": "Dýňový krém",
         "d": "",
-        "a": [
-          7
-        ]
+        "a": []
       },
       {
         "c": "obed",
         "m": 1,
         "n": "Špagety s pórkem, slaninou a sýrem",
-        "d": "0 · Mléčný dezert · Ovocný čaj, voda",
+        "d": "Mléčný dezert · Ovocný čaj, voda",
         "a": [
           1,
           3,
@@ -5056,13 +5064,6 @@
             "a": [
               1,
               3,
-              7
-            ]
-          },
-          {
-            "l": "Příloha",
-            "n": "0",
-            "a": [
               7
             ]
           },
@@ -5099,15 +5100,15 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Krůtí maso na kari",
-        "d": "Dušená rýže · Čaj, mléko",
+        "n": "Krůtí maso na pórku",
+        "d": "Dušená rýže · Míchaný zeleninový salát · Čaj, mléko",
         "a": [
           1
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Krůtí maso na kari",
+            "n": "Krůtí maso na pórku",
             "a": [
               1
             ]
@@ -5115,6 +5116,11 @@
           {
             "l": "Příloha",
             "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Míchaný zeleninový salát",
             "a": []
           },
           {

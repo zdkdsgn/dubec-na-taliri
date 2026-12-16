@@ -6135,7 +6135,7 @@
         "c": "presnidavka",
         "m": 1,
         "n": "Chléb s křenovou pomazánkou",
-        "d": "Ovocný čaj, mandarinka",
+        "d": "Mléko, mandarinka",
         "a": [
           1,
           7
@@ -6151,7 +6151,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Ovocný čaj, mandarinka",
+            "n": "Mléko, mandarinka",
             "a": [
               7
             ]
@@ -6219,8 +6219,8 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Chléb s luštětinovou pomazánkou",
-        "d": "Bylinkový čaj, mrkev",
+        "n": "Jemná pomazánka s mozzarellou, chléb",
+        "d": "Kakao, mrkev",
         "a": [
           1,
           7
@@ -6228,7 +6228,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Chléb s luštětinovou pomazánkou",
+            "n": "Jemná pomazánka s mozzarellou, chléb",
             "a": [
               1,
               7
@@ -6236,7 +6236,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Bylinkový čaj, mrkev",
+            "n": "Kakao, mrkev",
             "a": [
               7
             ]
@@ -6282,7 +6282,7 @@
         "c": "svacina",
         "m": 1,
         "n": "Chléb s máslem a strouhanou goudou",
-        "d": "Ovocný čaj",
+        "d": "Bylinkový čaj",
         "a": [
           1,
           7
@@ -6298,7 +6298,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Ovocný čaj",
+            "n": "Bylinkový čaj",
             "a": []
           }
         ]
@@ -6372,7 +6372,7 @@
         "c": "svacina",
         "m": 1,
         "n": "Rohlík s medovým máslem",
-        "d": "Mléko",
+        "d": "Ovocný čaj",
         "a": [
           1,
           7
@@ -6388,7 +6388,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko",
+            "n": "Ovocný čaj",
             "a": []
           }
         ]
@@ -6435,7 +6435,7 @@
         "c": "obed",
         "m": 1,
         "n": "Špagety carbonara se smetanou",
-        "d": "Ovocný čaj",
+        "d": "Mléko, čaj",
         "a": [
           1,
           3,
@@ -6453,8 +6453,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Ovocný čaj",
-            "a": []
+            "n": "Mléko, čaj",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -6462,7 +6464,7 @@
         "c": "svacina",
         "m": 1,
         "n": "Obložený chléb",
-        "d": "Mléko",
+        "d": "Ochucené mléko",
         "a": [
           1,
           7
@@ -6478,7 +6480,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko",
+            "n": "Ochucené mléko",
             "a": [
               7
             ]
@@ -6724,6 +6726,449 @@
           {
             "l": "Jídlo",
             "n": "STÁTNÍ SVÁTEK",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb se sleďovou pomazánkou",
+        "d": "Ovocný čaj, jablko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb se sleďovou pomazánkou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, jablko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka z ovesných vloček",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Halušky se zelím a slaninou",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Halušky se zelím a slaninou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Vanilkový puding s piškoty",
+        "d": "Mléko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vanilkový puding s piškoty",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb s tvarohovou pomazánkou",
+        "d": "Mléko, pomeranč",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s tvarohovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, pomeranč",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka ze zeleného hrášku",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová pečeně na cibulce a hořčici, šťouchané brambory",
+        "d": "Zeleninová obloha · Ovocný čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová pečeně na cibulce a hořčici, šťouchané brambory",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Zeleninová obloha",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Královský chléb s brokolicovou pomazánkou",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Královský chléb s brokolicovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Celozrnný chléb s pomazánkou z černé čočky",
+        "d": "Ovocný čaj, cherry rajčátka",
+        "a": [
+          1,
+          7,
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnný chléb s pomazánkou z černé čočky",
+            "a": [
+              1,
+              7,
+              8
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj, cherry rajčátka",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka květáková s bramborem",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Koprová omáčka, vejce, kynutý knedlík",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Koprová omáčka, vejce, kynutý knedlík",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Koblížek s marmeládou",
+        "d": "Mléko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Koblížek s marmeládou",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb s masovou pomazánkou",
+        "d": "Mléko, okurek",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s masovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, okurek",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Hovězí vývar s nudlemi",
+        "d": "",
+        "a": [
+          1,
+          3
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí plátek na bylinkách, bramborová kaše, grilovaná zelenina",
+        "d": "Ovocný čaj",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí plátek na bylinkách, bramborová kaše, grilovaná zelenina",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Zapečený toustový chléb se šunkou a smetanou",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečený toustový chléb se šunkou a smetanou",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb se sýrovou pomazánkou",
+        "d": "Mléko, kedlubna",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb se sýrovou pomazánkou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, kedlubna",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Drožďová polévka",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Krůtí nudličky na paprice s rýží",
+        "d": "Ovocný čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krůtí nudličky na paprice s rýží",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Obložený rohlík",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Obložený rohlík",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
             "a": []
           }
         ]

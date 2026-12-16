@@ -8507,6 +8507,7 @@
         "a": [
           1,
           3,
+          4,
           7
         ],
         "p": [
@@ -8516,6 +8517,7 @@
             "a": [
               1,
               3,
+              4,
               7
             ]
           },
@@ -8894,6 +8896,547 @@
           {
             "l": "Nápoj",
             "n": "OVOCNÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-11": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "CHLÉB, MÁSLO, MARMELÁDA",
+        "d": "OVOCE · MLÉKO, JAHODOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, MÁSLO, MARMELÁDA",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MLÉKO, JAHODOVÝ ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "ZELENINOVÁ SE STROUHÁNÍM",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VEPŘOVÉ MASO S PÓRKEM",
+        "d": "RÝŽE · BANÁN · JAHODOVÝ ČAJ, VODA S MÁTOU",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VEPŘOVÉ MASO S PÓRKEM",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "RÝŽE",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "BANÁN",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "JAHODOVÝ ČAJ, VODA S MÁTOU",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB, POMAZÁNKA CELEROVÁ",
+        "d": "ZELENINA · JAHODOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, POMAZÁNKA CELEROVÁ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "JAHODOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-12": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "CHLÉB KAMENICKÝ, POMAZÁNKA MASOVÁ",
+        "d": "ZELENINA · BROSKVOVÝ ČAJ, KAKAO",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB KAMENICKÝ, POMAZÁNKA MASOVÁ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "BROSKVOVÝ ČAJ, KAKAO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "VEPŘOVÝ VÝVAR S KRUTONY",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "FAZOLE NA KYSELO",
+        "d": "CHLÉB · KEDLUBNA · POMERANČOVÝ NÁPOJ, MLÉKO",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "FAZOLE NA KYSELO",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "CHLÉB",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "KEDLUBNA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "POMERANČOVÝ NÁPOJ, MLÉKO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "VEKA, POMAZÁNKA TVAROHOVÁ S KAPIÍ",
+        "d": "OVOCE · BROSKVOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VEKA, POMAZÁNKA TVAROHOVÁ S KAPIÍ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "BROSKVOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "HOUSKA, MÁSLO",
+        "d": "ZELENINA · MEDUŇKOVÝ ČAJ, BÍLÁ KÁVA",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "HOUSKA, MÁSLO",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MEDUŇKOVÝ ČAJ, BÍLÁ KÁVA",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "CUKETOVÁ",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "JÁHLOVO- RÝŽOVÝ NÁKYP S JABLKY A ROZINKAMI",
+        "d": "JOGURT · MEDUŇKOVÝ ČAJ, VODA S CITRÓNEM",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "JÁHLOVO- RÝŽOVÝ NÁKYP S JABLKY A ROZINKAMI",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "JOGURT",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "MEDUŇKOVÝ ČAJ, VODA S CITRÓNEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "TOUSTOVÝ CHLÉB, LUČINA",
+        "d": "OVOCE · MEDUŇKOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "TOUSTOVÝ CHLÉB, LUČINA",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MEDUŇKOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-14": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "ŠLEHANÝ TVAROH, 1/2 ROHLÍKU",
+        "d": "OVOCE · ČAJ LESNÍ SMĚS",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "ŠLEHANÝ TVAROH, 1/2 ROHLÍKU",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ LESNÍ SMĚS",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "KUŘECÍ VÝVAR S DROŽĎOVÝMI KNEDLÍČKY",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "CHALUPNICKÁ HOVĚZÍ PEČENĚ",
+        "d": "BRAMBOR · ČAJ LESNÍ SMĚS, VODA S POMERANČEM",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHALUPNICKÁ HOVĚZÍ PEČENĚ",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "BRAMBOR",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ LESNÍ SMĚS, VODA S POMERANČEM",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB, POMAZÁNKA JARNÍ",
+        "d": "ZELENINA · ČAJ LESNÍ SMĚS, MLÉKO",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, POMAZÁNKA JARNÍ",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ČAJ LESNÍ SMĚS, MLÉKO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-15": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "CHLÉB SLEZSKÝ, POMAZÁNKA Z RYBÍHO FILÉ",
+        "d": "ZELENINA · HORKÁ ČOKOLÁDA, BYLINKOVÝ ČAJ",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB SLEZSKÝ, POMAZÁNKA Z RYBÍHO FILÉ",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "HORKÁ ČOKOLÁDA, BYLINKOVÝ ČAJ",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "BORŠČ",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "NOKY S KUŘECÍM MASEM V SÝROVO- SMETANOVÉ OMÁČCE",
+        "d": "BYLINKOVÝ ČAJ, VODA S MÁTOU",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "NOKY S KUŘECÍM MASEM V SÝROVO- SMETANOVÉ OMÁČCE",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "BYLINKOVÝ ČAJ, VODA S MÁTOU",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "CHLÉB, MÁSLO, VEJCE",
+        "d": "OVOCE · BYLINKOVÝ ČAJ",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, MÁSLO, VEJCE",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "BYLINKOVÝ ČAJ",
             "a": []
           }
         ]

@@ -6720,7 +6720,7 @@
         "c": "obed",
         "m": 1,
         "n": "Krupičná kaše s kakaem",
-        "d": "Mléko",
+        "d": "Horký nápoj",
         "a": [
           1,
           7
@@ -6736,10 +6736,8 @@
           },
           {
             "l": "Nápoj",
-            "n": "Mléko",
-            "a": [
-              7
-            ]
+            "n": "Horký nápoj",
+            "a": []
           }
         ]
       },
@@ -6866,7 +6864,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Sedlácký chléb, tunáková pěna, zelenina, čaj",
+        "n": "Dezert se zakysané smetany s jogurtem, cereálie, ovoce, čaj",
         "d": "",
         "a": [
           1,
@@ -6876,7 +6874,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Sedlácký chléb, tunáková pěna, zelenina, čaj",
+            "n": "Dezert se zakysané smetany s jogurtem, cereálie, ovoce, čaj",
             "a": [
               1,
               4,
@@ -6897,29 +6895,25 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Bramborový guláš",
-        "d": "Chléb · Nápoj",
+        "n": "Baby karotka na másle",
+        "d": "Brambor · Nápoj",
         "a": [
           1,
-          3,
-          11
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bramborový guláš",
+            "n": "Baby karotka na másle",
             "a": [
               1,
-              3,
-              11
+              7
             ]
           },
           {
             "l": "Příloha",
-            "n": "Chléb",
-            "a": [
-              1
-            ]
+            "n": "Brambor",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -6931,18 +6925,20 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Rohlík s máslem a ovocem, mléko",
+        "n": "Okurkové sendviče, ovoce, mléko",
         "d": "",
         "a": [
           1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Rohlík s máslem a ovocem, mléko",
+            "n": "Okurkové sendviče, ovoce, mléko",
             "a": [
               1,
+              3,
               7
             ]
           }

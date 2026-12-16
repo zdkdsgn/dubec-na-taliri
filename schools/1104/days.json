@@ -5744,7 +5744,7 @@
     ]
   },
   "2026-12-09": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -5821,7 +5821,7 @@
     ]
   },
   "2026-12-10": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -5908,7 +5908,7 @@
     ]
   },
   "2026-12-11": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -5998,7 +5998,7 @@
     ]
   },
   "2026-12-14": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6084,7 +6084,7 @@
     ]
   },
   "2026-12-15": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6178,7 +6178,7 @@
     ]
   },
   "2026-12-16": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6263,7 +6263,7 @@
     ]
   },
   "2026-12-17": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6350,7 +6350,7 @@
     ]
   },
   "2026-12-18": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6431,7 +6431,7 @@
     ]
   },
   "2026-12-21": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6455,6 +6455,91 @@
               6,
               7,
               11
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Vepřový vývar s krupkami",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Trhané vepřové maso, hrášek na másle, brambory",
+        "d": "Džus, voda",
+        "a": [
+          3,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Trhané vepřové maso, hrášek na másle, brambory",
+            "a": [
+              3,
+              7,
+              9
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Ovocný jogurt, hrozen, čaj",
+        "d": "",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ovocný jogurt, hrozen, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pomazánka z míchaných vajíček, chléb, zelenina, malcao",
+        "d": "",
+        "a": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pomazánka z míchaných vajíček, chléb, zelenina, malcao",
+            "a": [
+              1,
+              3,
+              6,
+              7
             ]
           }
         ]
@@ -6511,94 +6596,74 @@
       }
     ]
   },
-  "2026-12-22": {
-    "vydej": "11:30–12:15",
+  "2026-12-23": {
+    "vydej": "10:45–11:15",
     "chody": [
-      {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Pomazánka z míchaných vajíček, chléb, zelenina, malcao",
-        "d": "",
-        "a": [
-          1,
-          3,
-          6,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Pomazánka z míchaných vajíček, chléb, zelenina, malcao",
-            "a": [
-              1,
-              3,
-              6,
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "c": "polevka",
-        "n": "Vepřový vývar s krupkami",
-        "d": "",
-        "a": [
-          1,
-          9
-        ]
-      },
       {
         "c": "obed",
         "m": 1,
-        "n": "Vepřové trhané maso, hrášek na másle, brambory",
-        "d": "Džus, voda",
-        "a": [
-          7,
-          10
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Vepřové trhané maso, hrášek na másle, brambory",
-            "a": [
-              7,
-              10
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Džus, voda",
-            "a": []
-          }
-        ]
-      },
-      {
-        "c": "svacina",
-        "m": 1,
-        "n": "Ovocný jogurt, hrozen, čaj",
+        "n": "Krásné Vánoce a šťastný nový rok!",
         "d": "",
         "a": [
-          7
+          14
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Ovocný jogurt, hrozen, čaj",
+            "n": "Krásné Vánoce a šťastný nový rok!",
             "a": [
-              7
+              14
             ]
           }
         ]
       }
     ]
   },
+  "2026-12-24": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Ať máte pohodu, zdraví a radost doma i v srdci.",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Ať máte pohodu, zdraví a radost doma i v srdci.",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-25": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Přejeme VŠEM!",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Přejeme VŠEM!",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
   "2027-01-04": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Tuňáková pomazánka, chléb, zelenina, čaj",
+        "n": "Tuňáková pomazánka, veka, zelenina, čaj",
         "d": "",
         "a": [
           1,
@@ -6609,7 +6674,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Tuňáková pomazánka, chléb, zelenina, čaj",
+            "n": "Tuňáková pomazánka, veka, zelenina, čaj",
             "a": [
               1,
               4,
@@ -6621,30 +6686,31 @@
       },
       {
         "c": "polevka",
-        "n": "Drůbeží vývar s bulgurem",
+        "n": "Rajská s těstovinovou rýží",
         "d": "",
         "a": [
           1,
-          6,
           9
         ]
       },
       {
         "c": "obed",
         "m": 1,
-        "n": "Čínské nudle s kuřecím masem a zeleninou",
+        "n": "Špagety carbonara se slaninou, smetanou a vejci",
         "d": "Džus, voda",
         "a": [
           1,
-          3
+          3,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Čínské nudle s kuřecím masem a zeleninou",
+            "n": "Špagety carbonara se slaninou, smetanou a vejci",
             "a": [
               1,
-              3
+              3,
+              7
             ]
           },
           {
@@ -6677,7 +6743,7 @@
     ]
   },
   "2027-01-05": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6701,9 +6767,11 @@
       },
       {
         "c": "polevka",
-        "n": "Zeleninová s kroupami",
+        "n": "Zeleninová s těst.zvířátky",
         "d": "",
         "a": [
+          1,
+          3,
           9
         ]
       },
@@ -6761,7 +6829,7 @@
     ]
   },
   "2027-01-06": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -6799,8 +6867,8 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Honzovy buchty s marmeládou",
-        "d": "Vanilkové mléko, voda",
+        "n": "Honzovy buchty s povidly",
+        "d": "Mléko, voda",
         "a": [
           1,
           3,
@@ -6809,15 +6877,16 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Honzovy buchty s marmeládou",
+            "n": "Honzovy buchty s povidly",
             "a": [
               1,
-              3
+              3,
+              7
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Vanilkové mléko, voda",
+            "n": "Mléko, voda",
             "a": [
               7
             ]
@@ -6851,66 +6920,10 @@
     ]
   },
   "2027-01-07": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
-        "m": 1,
-        "n": "Pomazánka z Lučiny s ořechy, žitný chléb, malcao",
-        "d": "",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Pomazánka z Lučiny s ořechy, žitný chléb, malcao",
-            "a": [
-              1,
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "c": "polevka",
-        "n": "Rajská s těstovinovou rýží",
-        "d": "",
-        "a": [
-          1,
-          9
-        ]
-      },
-      {
-        "c": "obed",
-        "m": 1,
-        "n": "Špagety carbonara se slaninou, smetanou a vejci",
-        "d": "Džus, voda",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Špagety carbonara se slaninou, smetanou a vejci",
-            "a": [
-              1,
-              3,
-              7
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Džus, voda",
-            "a": []
-          }
-        ]
-      },
-      {
-        "c": "svacina",
         "m": 1,
         "n": "Listoví šneci, zelenina, čaj",
         "d": "",
@@ -6928,29 +6941,82 @@
             ]
           }
         ]
-      }
-    ]
-  },
-  "2027-01-08": {
-    "vydej": "11:30–12:15",
-    "chody": [
+      },
       {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Luštěninová pomazánka, cereální veka, zelenina, čaj",
+        "c": "polevka",
+        "n": "Drůbeží vývar s bulgurem",
         "d": "",
         "a": [
           1,
           6,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čínské nudle s kuřecím masem a zeleninou",
+        "d": "Džus, voda",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čínské nudle s kuřecím masem a zeleninou",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Džus, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Pomazánka z Lučiny s ořechy, chléb slovanské semínko, malcao",
+        "d": "",
+        "a": [
+          1,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Luštěninová pomazánka, cereální veka, zelenina, čaj",
+            "n": "Pomazánka z Lučiny s ořechy, chléb slovanské semínko, malcao",
             "a": [
               1,
-              6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "10:45–11:15",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Luštěninová pomazánka, chléb, zelenina, čaj",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Luštěninová pomazánka, chléb, zelenina, čaj",
+            "a": [
+              1,
               7
             ]
           }
@@ -6971,7 +7037,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Holandský řízek, bramborá kaše",
+        "n": "Holandský řízek, bramborová kaše",
         "d": "Džus, voda",
         "a": [
           1,
@@ -6982,7 +7048,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Holandský řízek, bramborá kaše",
+            "n": "Holandský řízek, bramborová kaše",
             "a": [
               1,
               3,
@@ -7000,7 +7066,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Medové máslo, rohlik, ovoce, mléko",
+        "n": "Medové máslo, rohlík, ovoce, mléko",
         "d": "",
         "a": [
           1,
@@ -7009,7 +7075,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Medové máslo, rohlik, ovoce, mléko",
+            "n": "Medové máslo, rohlík, ovoce, mléko",
             "a": [
               1,
               7
@@ -7020,7 +7086,7 @@
     ]
   },
   "2027-01-11": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7100,7 +7166,7 @@
     ]
   },
   "2027-01-12": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7185,7 +7251,7 @@
     ]
   },
   "2027-01-13": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7273,7 +7339,7 @@
     ]
   },
   "2027-01-14": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7355,7 +7421,7 @@
     ]
   },
   "2027-01-15": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7434,7 +7500,7 @@
     ]
   },
   "2027-01-18": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
@@ -7513,7 +7579,7 @@
     ]
   },
   "2027-01-19": {
-    "vydej": "11:30–12:15",
+    "vydej": "10:45–11:15",
     "chody": [
       {
         "c": "presnidavka",
