@@ -4779,7 +4779,7 @@
         "c": "obed",
         "m": 1,
         "n": "Pečené kuře na másle",
-        "d": "Vařený brambor · Mléko, ovocná voda (cold brew), voda",
+        "d": "Vařený brambor · Ovocná kapsička · Mléko, ovocná voda (cold brew), voda",
         "a": [
           7
         ],
@@ -4797,6 +4797,11 @@
             "a": []
           },
           {
+            "l": "Doplněk",
+            "n": "Ovocná kapsička",
+            "a": []
+          },
+          {
             "l": "Nápoj",
             "n": "Mléko, ovocná voda (cold brew), voda",
             "a": [
@@ -4809,7 +4814,7 @@
         "c": "obed2",
         "m": 2,
         "n": "Sójové kostky na čínský způsob",
-        "d": "Dušená rýže · Mléko, ovocná voda (cold brew), voda",
+        "d": "Dušená rýže · Okurkový salát · Mléko, ovocná voda (cold brew), voda",
         "a": [
           6,
           7
@@ -4828,6 +4833,11 @@
             "a": []
           },
           {
+            "l": "Doplněk",
+            "n": "Okurkový salát",
+            "a": []
+          },
+          {
             "l": "Nápoj",
             "n": "Mléko, ovocná voda (cold brew), voda",
             "a": [
@@ -4840,7 +4850,7 @@
         "c": "obed2",
         "m": 3,
         "n": "Zeleninový talíř s bylinkovou Lučinou",
-        "d": "Chléb, pečivo · Mléko, ovocná voda (cold brew), voda",
+        "d": "Chléb, pečivo · Okurkový salát · Mléko, ovocná voda (cold brew), voda",
         "a": [
           1,
           3,
@@ -4865,6 +4875,11 @@
             ]
           },
           {
+            "l": "Doplněk",
+            "n": "Okurkový salát",
+            "a": []
+          },
+          {
             "l": "Nápoj",
             "n": "Mléko, ovocná voda (cold brew), voda",
             "a": [
@@ -4877,7 +4892,7 @@
         "c": "obed2",
         "m": 4,
         "n": "Pečené kuře",
-        "d": "Vařený brambor · Mléko, ovocná voda (cold brew), voda",
+        "d": "Vařený brambor · Okurkový salát · Mléko, ovocná voda (cold brew), voda",
         "a": [
           7
         ],
@@ -4890,6 +4905,11 @@
           {
             "l": "Příloha",
             "n": "Vařený brambor",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Okurkový salát",
             "a": []
           },
           {
@@ -5192,6 +5212,179 @@
           {
             "l": "Nápoj",
             "n": "Mléko, sirup (bez cukru a sladidel), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s drožďovou rýží",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Bramborové noky, , Sicillia, , s česnekem, lilkem a rajčatovou omáčkou s bylinkami",
+        "d": "Strouhaný sýr · Mléčný výrobek · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bramborové noky, , Sicillia, , s česnekem, lilkem a rajčatovou omáčkou s bylinkami",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Strouhaný sýr",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mléčný výrobek",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Vinná klobása",
+        "d": "Vařený brambor m.m., kyselá okurka · Mléčný výrobek · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vinná klobása",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor m.m., kyselá okurka",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mléčný výrobek",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Zeleninový talíř s cizrnovou pomazánkou",
+        "d": "Chléb, pečivo · Mléčný výrobek · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          1,
+          3,
+          7,
+          9,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový talíř s cizrnovou pomazánkou",
+            "a": [
+              7,
+              10
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Mléčný výrobek",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 4,
+        "n": "BZL bramborové noky/ bramborové noky, , Sicillia, , s česnekem, lilkem a rajčatovou omáčkou s by",
+        "d": "Lepek: strouhaný sýr · Ovocná kapsička · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "BZL bramborové noky/ bramborové noky, , Sicillia, , s česnekem, lilkem a rajčatovou omáčkou s by",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Lepek: strouhaný sýr",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovocná kapsička",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
             "a": [
               7
             ]

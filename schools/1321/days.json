@@ -7534,39 +7534,6 @@
     "vydej": "11:00–13:00",
     "chody": [
       {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Loupáček",
-        "d": "Jablko · Mléko",
-        "a": [
-          1,
-          3,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Loupáček",
-            "a": [
-              1,
-              3
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Jablko",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Mléko",
-            "a": [
-              7
-            ]
-          }
-        ]
-      },
-      {
         "c": "polevka",
         "n": "Krůtí vývar se zeleninou",
         "d": "",
@@ -7603,6 +7570,39 @@
             "l": "Nápoj",
             "n": "Sirup",
             "a": []
+          }
+        ]
+      },
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Loupáček",
+        "d": "Jablko · Mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Loupáček",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Jablko",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko",
+            "a": [
+              7
+            ]
           }
         ]
       },
@@ -7644,39 +7644,6 @@
     "vydej": "11:00–13:00",
     "chody": [
       {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Chléb špaldový",
-        "d": "Pomazánka z tuňáka, rajče · Čaj brusinkový",
-        "a": [
-          1,
-          4,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Chléb špaldový",
-            "a": [
-              1
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Pomazánka z tuňáka, rajče",
-            "a": [
-              4,
-              7
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Čaj brusinkový",
-            "a": []
-          }
-        ]
-      },
-      {
         "c": "polevka",
         "n": "Špenátová",
         "d": "",
@@ -7715,6 +7682,39 @@
         ]
       },
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb špaldový",
+        "d": "Pomazánka z tuňáka, rajče · Čaj brusinkový",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb špaldový",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pomazánka z tuňáka, rajče",
+            "a": [
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj brusinkový",
+            "a": []
+          }
+        ]
+      },
+      {
         "c": "svacina",
         "m": 1,
         "n": "Jogurt",
@@ -7742,41 +7742,6 @@
   "2026-12-17": {
     "vydej": "11:00–13:00",
     "chody": [
-      {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Podmáslový chléb",
-        "d": "Pomazánka z lučiny, ředkvička · Bikava",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Podmáslový chléb",
-            "a": [
-              1,
-              7
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Pomazánka z lučiny, ředkvička",
-            "a": [
-              7
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Bikava",
-            "a": [
-              1,
-              7
-            ]
-          }
-        ]
-      },
       {
         "c": "polevka",
         "n": "Vločková",
@@ -7815,6 +7780,41 @@
             "l": "Nápoj",
             "n": "Voda",
             "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Podmáslový chléb",
+        "d": "Pomazánka z lučiny, ředkvička · Bikava",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Podmáslový chléb",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pomazánka z lučiny, ředkvička",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bikava",
+            "a": [
+              1,
               7
             ]
           }
@@ -7860,37 +7860,6 @@
     "vydej": "11:00–13:00",
     "chody": [
       {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Toustový chléb",
-        "d": "Pomazánka tvarohová, kedlubna · Granko",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Toustový chléb",
-            "a": [
-              1
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Pomazánka tvarohová, kedlubna",
-            "a": [
-              7
-            ]
-          },
-          {
-            "l": "Nápoj",
-            "n": "Granko",
-            "a": []
-          }
-        ]
-      },
-      {
         "c": "polevka",
         "n": "Česneková",
         "d": "",
@@ -7925,6 +7894,37 @@
           {
             "l": "Nápoj",
             "n": "Džus",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Toustový chléb",
+        "d": "Pomazánka tvarohová, kedlubna · Granko",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Toustový chléb",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Pomazánka tvarohová, kedlubna",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Granko",
             "a": []
           }
         ]

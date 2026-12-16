@@ -6956,6 +6956,28 @@
     "vydej": "11:00–14:00",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Pudink, piškoty, ovoce, čaj",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pudink, piškoty, ovoce, čaj",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Rajčatová s vločkami",
         "d": "",
@@ -6998,12 +7020,60 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, máslo, šunka, zelenina, mléko",
+        "d": "",
+        "a": [
+          1,
+          6,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, máslo, šunka, zelenina, mléko",
+            "a": [
+              1,
+              6,
+              7
+            ]
+          }
+        ]
       }
     ]
   },
   "2026-12-22": {
     "vydej": "11:00–14:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Vánočka s máslem, ovoce, kakao",
+        "d": "",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vánočka s máslem, ovoce, kakao",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Čočková",
@@ -7053,6 +7123,26 @@
             "l": "Nápoj",
             "n": "Čaj",
             "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, Lučina, mléko",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, Lučina, mléko",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }

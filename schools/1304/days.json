@@ -8638,12 +8638,16 @@
         "m": 1,
         "n": "Loupáček, ovoce",
         "d": "",
-        "a": [],
+        "a": [
+          1
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Loupáček, ovoce",
-            "a": []
+            "a": [
+              1
+            ]
           }
         ]
       },
@@ -8700,12 +8704,16 @@
         "m": 1,
         "n": "Loupáček, ovoce",
         "d": "",
-        "a": [],
+        "a": [
+          1
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Loupáček, ovoce",
-            "a": []
+            "a": [
+              1
+            ]
           }
         ]
       },
@@ -8758,7 +8766,10 @@
         "c": "polevka",
         "n": "Polévka selská",
         "d": "",
-        "a": []
+        "a": [
+          1,
+          9
+        ]
       },
       {
         "c": "obed",
@@ -8767,9 +8778,7 @@
         "d": "",
         "a": [
           1,
-          5,
-          7,
-          9
+          7
         ],
         "p": [
           {
@@ -8777,9 +8786,7 @@
             "n": "Fazole na kyselo, dietní párek, chléb, ovoce",
             "a": [
               1,
-              5,
-              7,
-              9
+              7
             ]
           }
         ]
@@ -9109,12 +9116,16 @@
         "m": 1,
         "n": "Pečený okoun nilský na másle, bramborová kaše, čínský salát s kukuřicí",
         "d": "",
-        "a": [],
+        "a": [
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
             "n": "Pečený okoun nilský na másle, bramborová kaše, čínský salát s kukuřicí",
-            "a": []
+            "a": [
+              7
+            ]
           }
         ]
       },

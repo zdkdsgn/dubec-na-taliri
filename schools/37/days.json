@@ -4763,7 +4763,7 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Zelná",
+        "n": "Pórková",
         "d": "",
         "a": [
           1,
@@ -4774,16 +4774,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Pečená sekaná ( vepřové a hovězí maso)",
+        "n": "Holandský řízek (vepřové maso)",
         "d": "Brambory · Okurkový salát · Čaj, mléko, voda",
         "a": [
+          1,
+          3,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Pečená sekaná ( vepřové a hovězí maso)",
-            "a": []
+            "n": "Holandský řízek (vepřové maso)",
+            "a": [
+              1,
+              3,
+              7
+            ]
           },
           {
             "l": "Příloha",
@@ -4809,7 +4815,7 @@
       {
         "c": "obed2",
         "m": 2,
-        "n": "Srdce na smetaně",
+        "n": "Srdce na smetaně-malý zájem, nevaří e",
         "d": "Salát coleslaw · Čaj, mléko, voda",
         "a": [
           1,
@@ -4818,7 +4824,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Srdce na smetaně",
+            "n": "Srdce na smetaně-malý zájem, nevaří e",
             "a": [
               1,
               7
@@ -4837,6 +4843,101 @@
             "a": [
               7
             ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-28": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vánoční prázdniny",
+        "d": "",
+        "a": []
+      }
+    ]
+  },
+  "2026-12-29": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vánoční prázdniny",
+        "d": "",
+        "a": []
+      }
+    ]
+  },
+  "2026-12-30": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vánoční prázdniny",
+        "d": "",
+        "a": []
+      }
+    ]
+  },
+  "2026-12-31": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vánoční prázdniny",
+        "d": "",
+        "a": []
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:30–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Celerová",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová roláda",
+        "d": "Bramborová kaše · Kompot · Čaj, mléko, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová roláda",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Kompot",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, mléko, voda",
+            "a": []
           }
         ]
       }

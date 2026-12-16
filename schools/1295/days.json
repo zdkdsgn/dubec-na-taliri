@@ -6239,15 +6239,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Houbová bílá",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Kuřecí nudličky v kari omáčce, rýže",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Kuřecí nudličky v kari omáčce, rýže",
             "a": []
           }
         ]
@@ -6373,15 +6379,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Havířská fazolačka",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Holandský řízek, brambor, okurka(mleté maso, sýr, eidam)",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Holandský řízek, brambor, okurka(mleté maso, sýr, eidam)",
             "a": []
           }
         ]
@@ -6440,15 +6452,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Slepičí s nudlemi",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Vařená vejce, koprová omáčka, brambor",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Vařená vejce, koprová omáčka, brambor",
             "a": []
           }
         ]
@@ -6507,15 +6525,21 @@
         ]
       },
       {
+        "c": "polevka",
+        "n": "Hrachová",
+        "d": "",
+        "a": []
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Oběd Rubena",
+        "n": "Těstovinový salát s kuřecím a zeleninou, medový dresink",
         "d": "",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Oběd Rubena",
+            "n": "Těstovinový salát s kuřecím a zeleninou, medový dresink",
             "a": []
           }
         ]
@@ -6791,6 +6815,140 @@
     ]
   },
   "2027-01-15": {
+    "vydej": "12:00–13:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Dopolední svačina",
+        "d": "Mléko, voda · Zelenina",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dopolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Odpolední svačina",
+        "d": "Mléko, voda · Ovoce",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Odpolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd Rubena",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd Rubena",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-18": {
+    "vydej": "12:00–13:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Dopolední svačina",
+        "d": "Voda, Mléko · Zelenina",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dopolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda, Mléko",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Odpolední svačina",
+        "d": "Mléko, voda · Ovoce",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Odpolední svačina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, voda",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd Rubena",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd Rubena",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-19": {
     "vydej": "12:00–13:00",
     "chody": [
       {
