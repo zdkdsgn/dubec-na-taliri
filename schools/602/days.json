@@ -4371,6 +4371,7 @@
         "a": [
           1,
           3,
+          4,
           7
         ],
         "p": [
@@ -4380,6 +4381,7 @@
             "a": [
               1,
               3,
+              4,
               7
             ]
           },
@@ -6039,6 +6041,101 @@
               3,
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-20": {
+    "vydej": "9:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Kulajda",
+        "d": "",
+        "a": [
+          3,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Smažený kuřecí řízek",
+        "d": "Bramborová kaše · Ovocný čaj",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Smažený kuřecí řízek",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Špagety s rajčatovou omáčkou a parmazánem",
+        "d": "Ovocný čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Špagety s rajčatovou omáčkou a parmazánem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Smažený kuřecí řízek ( bezlepková strouhanka )",
+        "d": "Bramborová kaše · Ovocný čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Smažený kuřecí řízek ( bezlepková strouhanka )",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše",
+            "a": []
           },
           {
             "l": "Nápoj",

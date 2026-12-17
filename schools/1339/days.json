@@ -6268,7 +6268,7 @@
         "c": "obed",
         "m": 1,
         "n": "Rýžová kaše se skořicí",
-        "d": "Švestkový kompot, banán · Borůvkový čaj",
+        "d": "Švestkový kompot · Borůvkový čaj",
         "a": [
           7
         ],
@@ -6282,7 +6282,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Švestkový kompot, banán",
+            "n": "Švestkový kompot",
             "a": []
           },
           {
@@ -6322,7 +6322,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Vločková kaše se skořicí, banán, čaj citronový",
+        "n": "Vločková kaše se skořicí, nashi, citronový čaj",
         "d": "",
         "a": [
           1,
@@ -6331,7 +6331,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vločková kaše se skořicí, banán, čaj citronový",
+            "n": "Vločková kaše se skořicí, nashi, citronový čaj",
             "a": [
               1,
               7
@@ -6514,8 +6514,8 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Losos na másle s bylinkami",
-        "d": "Bramorová kaše · Míchaný salát s bazalkou · Borůvkový čaj, mošt",
+        "n": "Treska v obale",
+        "d": "Bramborová kaše · Míchaný salát s bazalkou · Borůvkový čaj",
         "a": [
           4,
           7
@@ -6523,7 +6523,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Losos na másle s bylinkami",
+            "n": "Treska v obale",
             "a": [
               4,
               7
@@ -6531,7 +6531,7 @@
           },
           {
             "l": "Příloha",
-            "n": "Bramorová kaše",
+            "n": "Bramborová kaše",
             "a": []
           },
           {
@@ -6541,7 +6541,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Borůvkový čaj, mošt",
+            "n": "Borůvkový čaj",
             "a": []
           }
         ]
@@ -6568,7 +6568,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Koláč, jablko, horká čokoláda",
+        "n": "Rohlík s medovým máslem, jablko, horká čokoláda",
         "d": "",
         "a": [
           1,
@@ -6578,7 +6578,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Koláč, jablko, horká čokoláda",
+            "n": "Rohlík s medovým máslem, jablko, horká čokoláda",
             "a": [
               1,
               3,
@@ -7252,21 +7252,17 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Treska v obalu",
+        "n": "Losos na másle s bylinkami",
         "d": "Bramborová kaše · Okůrkový salát · Černý čaj se sirupem",
         "a": [
-          1,
-          3,
           4,
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Treska v obalu",
+            "n": "Losos na másle s bylinkami",
             "a": [
-              1,
-              3,
               4,
               7
             ]

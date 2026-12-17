@@ -6219,24 +6219,26 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Jemná pomazánka s mozzarellou, chléb",
-        "d": "Kakao, mrkev",
+        "n": "Chléb s luštěninovou pomazánkou",
+        "d": "Ovocný čaj, mrkev",
         "a": [
           1,
-          7
+          7,
+          8
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Jemná pomazánka s mozzarellou, chléb",
+            "n": "Chléb s luštěninovou pomazánkou",
             "a": [
               1,
-              7
+              7,
+              8
             ]
           },
           {
             "l": "Nápoj",
-            "n": "Kakao, mrkev",
+            "n": "Ovocný čaj, mrkev",
             "a": [
               7
             ]
@@ -6281,8 +6283,8 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Chléb s máslem a strouhanou goudou",
-        "d": "Bylinkový čaj",
+        "n": "Rohlík s mozzarelou",
+        "d": "Mléko",
         "a": [
           1,
           7
@@ -6290,7 +6292,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Chléb s máslem a strouhanou goudou",
+            "n": "Rohlík s mozzarelou",
             "a": [
               1,
               7
@@ -6298,8 +6300,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Bylinkový čaj",
-            "a": []
+            "n": "Mléko",
+            "a": [
+              7
+            ]
           }
         ]
       }

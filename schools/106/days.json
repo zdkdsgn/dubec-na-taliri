@@ -5545,10 +5545,79 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Zimní s červenou čočkou",
+        "n": "Bramboračka",
         "d": "",
         "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Jogurtové noky s borůvkovým přelivem",
+        "d": "Čaj, sirup, mléko, voda",
+        "a": [
+          1,
           7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jogurtové noky s borůvkovým přelivem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, sirup, mléko, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Kapr filet na másle s kmínem a česnekem",
+        "d": "Vařený brambor · Zeleninová obloha · Čaj, sirup, mléko, voda",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kapr filet na másle s kmínem a česnekem",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninová obloha",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, sirup, mléko, voda",
+            "a": [
+              7
+            ]
+          }
         ]
       }
     ]
@@ -5558,12 +5627,79 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Hovězí s játrovými knedlíčky",
+        "n": "Bramboračka",
         "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Krůtí se švestkovou omáčkou",
+        "d": "Dušená rýže · Čaj, sirup, mléko, voda",
+        "a": [
+          1,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krůtí se švestkovou omáčkou",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, sirup, mléko, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Přírodní krůtí plátek",
+        "d": "Bramborové rösti · Zeleninová obloha · Čaj, sirup, mléko, voda",
         "a": [
           1,
           3,
           9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Přírodní krůtí plátek",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborové rösti",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zeleninová obloha",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, sirup, mléko, voda",
+            "a": []
+          }
         ]
       }
     ]
