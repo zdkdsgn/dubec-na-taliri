@@ -8917,16 +8917,41 @@
     "vydej": "11:00–14:00",
     "chody": [
       {
+        "c": "polevka",
+        "n": "Polévka ze zeleného hrášku",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
-        "d": "",
-        "a": [],
+        "n": "Kuřecí nudličky se zeleninou",
+        "d": "Čínské nudle",
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
-            "a": []
+            "n": "Kuřecí nudličky se zeleninou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Čínské nudle",
+            "a": [
+              1,
+              3,
+              7
+            ]
           }
         ]
       }
@@ -8936,16 +8961,34 @@
     "vydej": "11:00–14:00",
     "chody": [
       {
+        "c": "polevka",
+        "n": "Pórková s vejci",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
-        "n": "Bude doplněno",
+        "n": "Lasagne s mletým masem",
         "d": "",
-        "a": [],
+        "a": [
+          1,
+          3,
+          7
+        ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Bude doplněno",
-            "a": []
+            "n": "Lasagne s mletým masem",
+            "a": [
+              1,
+              3,
+              7
+            ]
           }
         ]
       }

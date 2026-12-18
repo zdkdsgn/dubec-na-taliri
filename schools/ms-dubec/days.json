@@ -2797,5 +2797,163 @@
         7
       ]
     }
+  ],
+  "2026-12-21": [
+    {
+      "c": "presnidavka",
+      "n": "Houska",
+      "d": "rybičková pomazánka, okurka, ovocný čaj",
+      "a": [
+        1,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "c": "polevka",
+      "n": "Špenátová s vejcem",
+      "d": "",
+      "a": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "c": "obed",
+      "n": "Krupicová kaše s kakaem a cukrem",
+      "d": "jablko, voda s borůvkami",
+      "a": [
+        1,
+        7
+      ]
+    },
+    {
+      "c": "svacina",
+      "n": "Dubečský chléb",
+      "d": "pomazánka ze sušených rajčat, mléko",
+      "a": [
+        1,
+        7
+      ]
+    }
+  ],
+  "2026-12-22": [
+    {
+      "c": "presnidavka",
+      "n": "Vánočka",
+      "d": "jahodový džem, banán, ochucené mléko",
+      "a": [
+        1,
+        7
+      ]
+    },
+    {
+      "c": "polevka",
+      "n": "Drožďová se zeleninou",
+      "d": "",
+      "a": [
+        1,
+        3,
+        9
+      ]
+    },
+    {
+      "c": "obed",
+      "n": "Obalovaná ryba s bramborem",
+      "d": "mrkev, mošt",
+      "a": [
+        1,
+        3
+      ]
+    },
+    {
+      "c": "svacina",
+      "n": "Sýrový rohlík",
+      "d": "mandarinka, mléko",
+      "a": [
+        1,
+        7
+      ]
+    }
+  ],
+  "2026-12-23": [
+    {
+      "c": "presnidavka",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "polevka",
+      "n": "VÁNOČNÍ PRÁZDINY",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "obed",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "svacina",
+      "n": "",
+      "d": "",
+      "a": []
+    }
+  ],
+  "2026-12-24": [
+    {
+      "c": "presnidavka",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "polevka",
+      "n": "ŠTĚDRÝ DEN",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "obed",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "svacina",
+      "n": "",
+      "d": "",
+      "a": []
+    }
+  ],
+  "2026-12-25": [
+    {
+      "c": "presnidavka",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "polevka",
+      "n": "1. SVÁTEK VÁNOČNÍ",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "obed",
+      "n": "",
+      "d": "",
+      "a": []
+    },
+    {
+      "c": "svacina",
+      "n": "Adresa: Starodubečská 506 Praha 10 – Dubeč",
+      "d": "107 00 Telefon: +420 603 756 078 Ředitelka MŠ E-mail: reditelka@msdubec.cz Created by © 2012 - 2026 ALS Euro s.r.o. tvorba www stránek Tento web používá pouze technická cookies document.addEventListener(\"DOMContentLoaded\", function () { const burgerBtn = document.querySelector('.burgermenu_button'); const burgerMenu = document.querySelector('.burgermenu_main'); const submenuBox = document.querySelector('.burgermenu_submenu'); const sourceMenu = document.querySelector('.topmenu_main ul'); if (!burgerBtn || !burgerMenu || !submenuBox || !sourceMenu) return; burgerMenu.querySelector('ul').innerHTML = sourceMenu.innerHTML; burgerBtn.addEventListener('click', function () { burgerMenu.classList.toggle('open'); submenuBox.classList.remove('open'); submenuBox.innerHTML = ''; }); burgerMenu.querySelectorAll('li.vw-topmenu-has-children').forEach(function (li) { const link = li.querySelector('a'); const dropdown = li.querySelector('.vw-topmenu-dropdown'); const multimenu = li.querySelector('.vw-multimenu'); if (!link) return; link.addEventListener('click', function (e) { if (window.innerWidth > 768) return; e.preventDefault(); if (multimenu) { submenuBox.innerHTML = multimenu.innerHTML; } else if (dropdown) { submenuBox.innerHTML = dropdown.innerHTML; } else { return; } submenuBox.classList.add('open'); }); }); }); document.addEventListener(\"DOMContentLoaded\", function () { function setMultimenuTop(){ const menu = document.querySelector('.topmenu_main ul.topmenu'); if(!menu) return; // když je menu skryté (např. mobilní režim), nepočítat const cs = getComputedStyle(menu); if (cs.display === 'none' || cs.visibility === 'hidden') return; if (menu.offsetParent === null) return; // je mimo layout const r = menu.getBoundingClientRect(); // základ: spodní hrana menu + mezera let topPx = r.bottom + 8; // když je to nějak mimo (např. r.bottom je mimo okno), dej fallback if (!isFinite(topPx) || topPx { setMultimenuTop(); requestAnimationFrame(setMultimenuTop); }); window.addEventListener('scroll', () => { setMultimenuTop(); }, {passive:true}); // přepočet i při změně výšky menu bez resize (wrap mezi ~1026–768) const menuEl = document.querySelector('.topmenu_main ul.topmenu'); if (menuEl && 'ResizeObserver' in window) { const ro = new ResizeObserver(() => { setMultimenuTop(); requestAnimationFrame(setMultimenuTop); }); ro.observe(menuEl); } }); document.addEventListener(\"DOMContentLoaded\", function(){ var contentRoot = document.querySelector('.right') || document.body; if(!contentRoot) return; function makeAbsoluteUrl(url){ if(!url) return ''; try{ return new URL(url, window.location.href).href; }catch(e){ return url; } } function getFullImageUrl(el){ var href = ''; var src = ''; var img = null; if(el.tagName && el.tagName.toLowerCase() === 'a'){ href = el.getAttribute('href') || ''; img = el.querySelector('img'); if(img){ src = img.getAttribute('src') || img.currentSrc || ''; } } else if(el.tagName && el.tagName.toLowerCase() === 'img'){ src = el.getAttribute('src') || el.currentSrc || ''; var parentLink = el.closest('a'); if(parentLink){ href = parentLink.getAttribute('href') || ''; } } var raw = src || href || ''; if(!raw) return ''; var m = raw.match(/(\\d+)(?:\\.[a-zA-Z]+)?(?:[?#].*)?$/); if(!m){ return makeAbsoluteUrl(raw); } if(/(^|\\/)obr-/i.test(src) || /\\/obrcl-/i.test(href)){ return window.location.origin + '/cz/imgclanky/' + m[1] + '.jpg'; } return window.location.origin + '/cz/imggalerie/' + m[1] + '.jpg'; } function looksLikeLightboxImage(holder, img){ var href = ''; var src = ''; if(holder && holder.tagName && holder.tagName.toLowerCase() === 'a'){ href = holder.getAttribute('href') || ''; } if(img){ src = img.getAttribute('src') || img.currentSrc || ''; } return ( /thumb-/i.test(src) || /\\/imggalerie\\//i.test(src) || /\\/imgclanky\\//i.test(src) || /\\/obrcl-/i.test(href) || /(^|\\/)obr-/i.test(src) || /-\\d+(?:\\.[a-zA-Z]+)?(?:[?#].*)?$/i.test(src) ); } var candidates = Array.from( contentRoot.querySelectorAll('a img, img') ); var unique = []; var seen = new Set(); candidates.forEach(function(img){ var holder = img.closest('a') || img; if(!looksLikeLightboxImage(holder, img)) return; var fullUrl = getFullImageUrl(holder); if(!fullUrl) return; var key = fullUrl + '|' + (img.getAttribute('alt') || ''); if(seen.has(key)) return; seen.add(key); unique.push({ el: holder, thumb: img, full: fullUrl, alt: img.getAttribute('alt') || '' }); }); if(!unique.length) return; var box = document.createElement('div'); box.className = 'custom-lightbox'; box.innerHTML = ' ' + ' × ' + ' ‹ ' + ' ' + ' ' + ' ' + ' ' + ' › ' + ' ' + ' '; document.body.appendChild(box); var stage = box.querySelector('.custom-lightbox-stage'); var boxImg = box.querySelector('.custom-lightbox-img-current'); var adjImg = box.querySelector('.custom-lightbox-img-adjacent'); var btnClose = box.querySelector('.custom-lightbox-close'); var btnPrev = box.querySelector('.custom-lightbox-prev'); var btnNext = box.querySelector('.custom-lightbox-next'); var counter = box.querySelector('.custom-lightbox-counter'); var currentIndex = 0; var isAnimating = false; /* * Zvětšení a posun */ var scale = 1; var minScale = 1; var maxScale = 5; var panX = 0; var panY = 0; var panStartX = 0; var panStartY = 0; var touchStartX = 0; var touchStartY = 0; var lastTouchX = 0; var lastTouchY = 0; var isSwiping = false; var isPanning = false; var isPinching = false; var pinchStartDistance = 0; var pinchStartScale = 1; var pinchStartPanX = 0; var pinchStartPanY = 0; var pinchStartCenterX = 0; var pinchStartCenterY = 0; var activeDirection = 0; var dragDX = 0; var lastTapTime = 0; var lastTapX = 0; var lastTapY = 0; function getPrevIndex(index){ return (index - 1 + unique.length) % unique.length; } function getNextIndex(index){ return (index + 1) % unique.length; } function getDistance(touch1, touch2){ var dx = touch2.clientX - touch1.clientX; var dy = touch2.clientY - touch1.clientY; return Math.sqrt(dx * dx + dy * dy); } function getTouchCenter(touch1, touch2){ return { x: (touch1.clientX + touch2.clientX) / 2, y: (touch1.clientY + touch2.clientY) / 2 }; } function clamp(value, min, max){ return Math.min(max, Math.max(min, value)); } function setTransition(enabled){ var transitionValue = enabled ? 'transform .24s ease, opacity .24s ease' : 'none'; boxImg.style.transition = transitionValue; adjImg.style.transition = transitionValue; } function getPanLimits(){ var imageWidth = boxImg.offsetWidth || 0; var imageHeight = boxImg.offsetHeight || 0; var stageWidth = stage.clientWidth || window.innerWidth; var stageHeight = stage.clientHeight || window.innerHeight; var scaledWidth = imageWidth * scale; var scaledHeight = imageHeight * scale; return { x: Math.max(0, (scaledWidth - stageWidth) / 2), y: Math.max(0, (scaledHeight - stageHeight) / 2) }; } function limitPan(){ if(scale 1){ applyZoomTransform(false); return; } boxImg.style.transform = 'translate(-50%, -50%) scale(1)'; boxImg.style.opacity = '1'; } function setAdjacentOffscreen(direction){ if(direction 1) return; updateBox(getPrevIndex(currentIndex)); } function nextImage(){ if(isAnimating || scale > 1) return; updateBox(getNextIndex(currentIndex)); } function setDragVisual(dx){ if(scale > 1) return; dragDX = dx; var direction = dx 1) return; isAnimating = true; var viewportW = Math.max( window.innerWidth || 0, box.clientWidth || 0, 320 ); setTransition(true); if(direction 1){ resetZoom(true); }else{ zoomAtPoint(2.5, clientX, clientY); applyZoomTransform(true); } } unique.forEach(function(item, index){ item.el.style.cursor = 'zoom-in'; item.el.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openBox(index); }); }); btnClose.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); closeBox(); }); btnPrev.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); prevImage(); }); btnNext.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); nextImage(); }); box.addEventListener('click', function(e){ if(e.target === box){ closeBox(); } }); document.addEventListener('keydown', function(e){ if(!box.classList.contains('open') || isAnimating){ return; } if(e.key === 'Escape'){ closeBox(); } if(e.key === 'ArrowLeft'){ prevImage(); } if(e.key === 'ArrowRight'){ nextImage(); } if(e.key === '+' || e.key === '='){ scale = clamp(scale + 0.5, minScale, maxScale); applyZoomTransform(true); } if(e.key === '-'){ scale = clamp(scale - 0.5, minScale, maxScale); if(scale 1){ e.preventDefault(); isPanning = true; isSwiping = false; panStartX = panX; panStartY = panY; boxImg.classList.add('is-dragging'); setTransition(false); }else{ isSwiping = true; isPanning = false; dragDX = 0; activeDirection = 0; boxImg.classList.add('is-dragging'); setTransition(false); } }, {passive:false}); stage.addEventListener('touchmove', function(e){ if(!box.classList.contains('open') || isAnimating){ return; } if(isPinching && e.touches.length >= 2){ e.preventDefault(); var distance = getDistance(e.touches[0], e.touches[1]); if(!pinchStartDistance){ return; } var center = getTouchCenter(e.touches[0], e.touches[1]); var newScale = pinchStartScale * (distance / pinchStartDistance); newScale = clamp(newScale, minScale, maxScale); var rect = stage.getBoundingClientRect(); var originalPointX = pinchStartCenterX - rect.left - rect.width / 2; var originalPointY = pinchStartCenterY - rect.top - rect.height / 2; var currentPointX = center.x - rect.left - rect.width / 2; var currentPointY = center.y - rect.top - rect.height / 2; var ratio = newScale / pinchStartScale; panX = currentPointX - (originalPointX - pinchStartPanX) * ratio; panY = currentPointY - (originalPointY - pinchStartPanY) * ratio; scale = newScale; applyZoomTransform(false); return; } if(e.touches.length !== 1){ return; } var touch = e.touches[0]; lastTouchX = touch.clientX; lastTouchY = touch.clientY; var diffX = touch.clientX - touchStartX; var diffY = touch.clientY - touchStartY; if(isPanning && scale > 1){ e.preventDefault(); panX = panStartX + diffX; panY = panStartY + diffY; applyZoomTransform(false); return; } if(isSwiping && scale Math.abs(diffX) && Math.abs(diffY) > 10 ){ return; } if(Math.abs(diffX) > Math.abs(diffY)){ e.preventDefault(); setDragVisual(diffX); } } }, {passive:false}); stage.addEventListener('touchend', function(e){ if(!box.classList.contains('open') || isAnimating){ return; } if(isPinching){ if(e.touches.length >= 2){ return; } isPinching = false; if(scale Math.abs(diffX)){ resetDragVisual(true); return; } if(Math.abs(diffX) 0){ commitSwipe(1); }else{ commitSwipe(-1); } }, {passive:false}); stage.addEventListener('touchcancel', function(){ isSwiping = false; isPanning = false; isPinching = false; boxImg.classList.remove('is-dragging'); adjImg.classList.remove('is-dragging'); if(scale > 1){ applyZoomTransform(true); }else{ resetDragVisual(true); } }); /* * Kolečko myši – užitečné i na notebooku */ stage.addEventListener('wheel', function(e){ if(!box.classList.contains('open')){ return; } e.preventDefault(); var change = e.deltaY 1){ limitPan(); applyZoomTransform(false); } }); });",
+      "a": []
+    }
   ]
 }

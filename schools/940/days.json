@@ -6439,7 +6439,7 @@
         "c": "obed",
         "m": 1,
         "n": "Špagety carbonara se smetanou",
-        "d": "Mléko, čaj",
+        "d": "Smetanový dezert · Mléko, čaj",
         "a": [
           1,
           3,
@@ -6452,6 +6452,13 @@
             "a": [
               1,
               3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Smetanový dezert",
+            "a": [
               7
             ]
           },
@@ -6560,8 +6567,8 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Cereálie s mlékem",
-        "d": "Pramenitá voda",
+        "n": "Loupáček s máslem",
+        "d": "Mléko",
         "a": [
           1,
           7
@@ -6569,7 +6576,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Cereálie s mlékem",
+            "n": "Loupáček s máslem",
             "a": [
               1,
               7
@@ -6577,8 +6584,10 @@
           },
           {
             "l": "Nápoj",
-            "n": "Pramenitá voda",
-            "a": []
+            "n": "Mléko",
+            "a": [
+              7
+            ]
           }
         ]
       }

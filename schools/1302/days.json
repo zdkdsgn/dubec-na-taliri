@@ -4402,11 +4402,9 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Hnědá s praženou krupicí",
+        "n": "Pohanková se zeleninou",
         "d": "",
         "a": [
-          1,
-          7,
           9
         ]
       },
@@ -4414,7 +4412,7 @@
         "c": "obed",
         "m": 1,
         "n": "Králík ńa bylinkách",
-        "d": "Rýže · Mrkvový salát · Čaj, voda",
+        "d": "Rýže · Mrkvový salát · Šťáva, voda",
         "a": [
           1
         ],
@@ -4438,7 +4436,7 @@
           },
           {
             "l": "Nápoj",
-            "n": "Čaj, voda",
+            "n": "Šťáva, voda",
             "a": []
           }
         ]
@@ -4460,7 +4458,7 @@
         "c": "obed",
         "m": 1,
         "n": "Těstoviny s kuřecím masem a špenátem",
-        "d": "",
+        "d": "Čaj, voda",
         "a": [
           1,
           7
@@ -4473,6 +4471,252 @@
               1,
               7
             ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Čočková kari – červená čočka",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Nudle s mákem",
+        "d": "Míchaný kompot · ZŠ Mléko, voda, MŠ čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Nudle s mákem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Míchaný kompot",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "ZŠ Mléko, voda, MŠ čaj, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Petrželová s krutony",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí prsa na zázvoru",
+        "d": "Šťouchané brambory s cibulkou · Salát z čínského zelí · Čaj, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí prsa na zázvoru",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Šťouchané brambory s cibulkou",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Salát z čínského zelí",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s quinoou",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí štěpánská pečeně",
+        "d": "Rýže · Ovoce · Šťáva, voda",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí štěpánská pečeně",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vločková s bramborem a zeleninou",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Luštěninová směs",
+        "d": "Rytířův chléb · Vejce, sterilovaný okurek · Čaj, voda",
+        "a": [
+          1,
+          3,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Luštěninová směs",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Rytířův chléb",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Vejce, sterilovaný okurek",
+            "a": [
+              3,
+              10
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Kuřecí vývar s nudlemi a játrovým kapáním",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová kýta na zelenině Djuvech (rajčata, papriky, mrkev)",
+        "d": "Brambory · Ovoce · Šťáva, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová kýta na zelenině Djuvech (rajčata, papriky, mrkev)",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Šťáva, voda",
+            "a": []
           }
         ]
       }
