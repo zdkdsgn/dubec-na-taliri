@@ -6000,38 +6000,6 @@
     "vydej": "11:00–12:10",
     "chody": [
       {
-        "c": "presnidavka",
-        "m": 1,
-        "n": "Pletýnka s máslem",
-        "d": "Zelenina · Ovocný čaj, mléko",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Pletýnka s máslem",
-            "a": [
-              1,
-              7
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Zelenina",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Ovocný čaj, mléko",
-            "a": [
-              7
-            ]
-          }
-        ]
-      },
-      {
         "c": "polevka",
         "n": "Vývar s kuskusem a hráškem",
         "d": "",
@@ -6070,36 +6038,6 @@
           {
             "l": "Nápoj",
             "n": "Bylinkový čaj, voda",
-            "a": []
-          }
-        ]
-      },
-      {
-        "c": "svacina",
-        "m": 1,
-        "n": "Špaldový chléb s cizrnovou pomazánkou",
-        "d": "Ovoce · Jahodový čaj, voda",
-        "a": [
-          1,
-          7
-        ],
-        "p": [
-          {
-            "l": "Jídlo",
-            "n": "Špaldový chléb s cizrnovou pomazánkou",
-            "a": [
-              1,
-              7
-            ]
-          },
-          {
-            "l": "Doplněk",
-            "n": "Ovoce",
-            "a": []
-          },
-          {
-            "l": "Nápoj",
-            "n": "Jahodový čaj, voda",
             "a": []
           }
         ]
@@ -6453,6 +6391,16 @@
     "vydej": "11:00–12:10",
     "chody": [
       {
+        "c": "polevka",
+        "n": "Zeleninová s kapáním",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
         "c": "obed",
         "m": 1,
         "n": "Čočka na kyselo, vařené vejce, okurka, chléb",
@@ -6463,6 +6411,154 @@
             "l": "Jídlo",
             "n": "Čočka na kyselo, vařené vejce, okurka, chléb",
             "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Rajská s ovesnými vločkami",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Plněná kuřecí roláda",
+        "d": "Bramborová kaše s pohankou",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Plněná kuřecí roláda",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše s pohankou",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s mušličkami",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Přírodní vepřový plátek",
+        "d": "Dušená rýže · Školní salát",
+        "a": [
+          1,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Přírodní vepřový plátek",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Školní salát",
+            "a": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s bulgurem",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Bramborové šišky s mákem",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bramborové šišky s mákem",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:00–12:10",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Selská s kroupami",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí nudličky Stroganov, těstoviny s pórkem",
+        "d": "",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí nudličky Stroganov, těstoviny s pórkem",
+            "a": [
+              1,
+              7
+            ]
           }
         ]
       }

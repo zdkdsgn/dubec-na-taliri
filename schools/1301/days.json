@@ -15208,7 +15208,7 @@
           {
             "c": "presnidavka",
             "m": 1,
-            "n": "Pribináček",
+            "n": "Ovocný jogurt",
             "d": "Rohlík · Jablko · Ovocný čaj – lesní směs a rakytník, voda",
             "a": [
               7
@@ -15216,7 +15216,7 @@
             "p": [
               {
                 "l": "Jídlo",
-                "n": "Pribináček",
+                "n": "Ovocný jogurt",
                 "a": [
                   7
                 ]
@@ -15733,8 +15733,9 @@
             "c": "svacina",
             "m": 1,
             "n": "Lučina",
-            "d": "Rohlík · Banán · Ovocný čaj -jahoda a šípek, voda",
+            "d": "Chléb · Banán · Ovocný čaj -jahoda a šípek, voda",
             "a": [
+              1,
               7
             ],
             "p": [
@@ -15747,8 +15748,10 @@
               },
               {
                 "l": "pečivo",
-                "n": "Rohlík",
-                "a": []
+                "n": "Chléb",
+                "a": [
+                  1
+                ]
               },
               {
                 "l": "Doplněk",
@@ -15928,7 +15931,7 @@
             "c": "svacina",
             "m": 1,
             "n": "Máslo",
-            "d": "Loupáček · Ovocný čaj – zahradní směs",
+            "d": "Loupáček · Kiwi · Ovocný čaj – zahradní směs",
             "a": [
               1
             ],
@@ -15944,6 +15947,11 @@
                 "a": [
                   1
                 ]
+              },
+              {
+                "l": "Doplněk",
+                "n": "Kiwi",
+                "a": []
               },
               {
                 "l": "Nápoj",
@@ -17073,6 +17081,111 @@
                 "a": [
                   3,
                   7
+                ]
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2027-01-22": {
+    "skupiny": {
+      "ms": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Bramborová s pórkem",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Pečené kuřecí paličky",
+            "d": "Dušená rýže · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pečené kuřecí paličky",
+                "a": []
+              },
+              {
+                "l": "Příloha",
+                "n": "Dušená rýže",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          }
+        ]
+      },
+      "zs": {
+        "vydej": "10:30–14:30",
+        "chody": [
+          {
+            "c": "polevka",
+            "n": "Bramborová s pórkem",
+            "d": "",
+            "a": [
+              1,
+              9
+            ]
+          },
+          {
+            "c": "obed",
+            "m": 1,
+            "n": "Pečené kuřecí paličky",
+            "d": "Dušená rýže · Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Pečené kuřecí paličky",
+                "a": []
+              },
+              {
+                "l": "Příloha",
+                "n": "Dušená rýže",
+                "a": []
+              },
+              {
+                "l": "Nápoj",
+                "n": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+                "a": []
+              }
+            ]
+          },
+          {
+            "c": "obed2",
+            "m": 2,
+            "n": "Zeleninové rizoto, sypané parmazánem (BEZMASÉ)",
+            "d": "Ovocný čaj, voda s citrónem, pomerančem a mátou, voda",
+            "a": [
+              7,
+              9
+            ],
+            "p": [
+              {
+                "l": "Jídlo",
+                "n": "Zeleninové rizoto, sypané parmazánem (BEZMASÉ)",
+                "a": [
+                  7,
+                  9
                 ]
               },
               {

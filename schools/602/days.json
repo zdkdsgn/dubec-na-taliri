@@ -4731,11 +4731,9 @@
     "chody": [
       {
         "c": "polevka",
-        "n": "Fazolová",
+        "n": "Z míchaných luštěnin",
         "d": "",
-        "a": [
-          1
-        ]
+        "a": []
       },
       {
         "c": "obed",
@@ -4776,7 +4774,7 @@
       {
         "c": "obed2",
         "m": 2,
-        "n": "Kuřecí maso se sýrovou omáčkou a špenátem",
+        "n": "Kuřecí maso se smetanovou omáčkou a sýrem",
         "d": "Těstoviny · Salátový bar · Džus, mléko, ovocný čaj",
         "a": [
           1,
@@ -4788,7 +4786,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Kuřecí maso se sýrovou omáčkou a špenátem",
+            "n": "Kuřecí maso se smetanovou omáčkou a sýrem",
             "a": [
               1,
               4,
@@ -6234,6 +6232,93 @@
             "l": "Příloha",
             "n": "Bezlepkový houskový knedlík",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-22": {
+    "vydej": "9:00–14:30",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Frankfurtská s bramborem",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Dukátové buchtičky s pudingovým krémem",
+        "d": "Ovocný čaj",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dukátové buchtičky s pudingovým krémem",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Vepřové maso v mrkvi",
+        "d": "Brambor · Ovocný čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové maso v mrkvi",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambor",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Dukátové bezlepkové buchtičky s pudingovým krémem",
+        "d": "Ovocný čaj",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Dukátové bezlepkové buchtičky s pudingovým krémem",
+            "a": [
+              3,
+              7
+            ]
           },
           {
             "l": "Nápoj",

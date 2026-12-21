@@ -3592,22 +3592,22 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Zapečené brambory s kuřecím masem, dip",
-        "d": "Mandarinka · Čaj lesní plody, voda",
+        "n": "Zapečené brambory s kuřecím masem, smetanový dip",
+        "d": "Zeleninová přízdoba · Čaj lesní plody, voda",
         "a": [
           7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Zapečené brambory s kuřecím masem, dip",
+            "n": "Zapečené brambory s kuřecím masem, smetanový dip",
             "a": [
               7
             ]
           },
           {
             "l": "Doplněk",
-            "n": "Mandarinka",
+            "n": "Zeleninová přízdoba",
             "a": []
           },
           {
@@ -3627,14 +3627,16 @@
         "n": "Bramborovo-dýňové pyré",
         "d": "",
         "a": [
-          7
+          1,
+          7,
+          9
         ]
       },
       {
         "c": "obed",
         "m": 1,
         "n": "Vepřové rizoto sypané str.eidamem",
-        "d": "Okurek, ovoce · Čaj višeň s banánem, voda",
+        "d": "Okurek, mandarinka · Čaj višeň s banánem, voda",
         "a": [
           7
         ],
@@ -3648,7 +3650,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Okurek, ovoce",
+            "n": "Okurek, mandarinka",
             "a": []
           },
           {
@@ -3908,6 +3910,25 @@
     ]
   },
   "2027-01-21": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Oběd",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Oběd",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-22": {
     "vydej": "11:00–14:00",
     "chody": [
       {

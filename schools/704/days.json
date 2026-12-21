@@ -7987,7 +7987,7 @@
         "c": "presnidavka",
         "m": 1,
         "n": "HOUSKA, POMAZÁNKA PÓRKOVÁ",
-        "d": "ČAJ LESNÍ SMĚS, MLÉKO",
+        "d": "OVOCE · ČAJ LESNÍ SMĚS, MLÉKO",
         "a": [
           1,
           7
@@ -8000,6 +8000,11 @@
               1,
               7
             ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
           },
           {
             "l": "Nápoj",
@@ -9049,7 +9054,7 @@
       },
       {
         "c": "polevka",
-        "n": "VEPŘOVÝ VÝVAR S KRUTONY",
+        "n": "VEPŘOVÝ VÝVAR S CELESTÝNSKÝMI NUDLEMI",
         "d": "",
         "a": [
           1,
@@ -9060,7 +9065,7 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "FAZOLE NA KYSELO",
+        "n": "FAZOLE NA KYSELO, VEJCE",
         "d": "CHLÉB · KEDLUBNA · POMERANČOVÝ NÁPOJ, MLÉKO",
         "a": [
           1,
@@ -9069,7 +9074,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "FAZOLE NA KYSELO",
+            "n": "FAZOLE NA KYSELO, VEJCE",
             "a": [
               1
             ]
@@ -9889,6 +9894,120 @@
           {
             "l": "Nápoj",
             "n": "MÁTOVÝ ČAJ",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-22": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "CHLÉB, MÁSLO, VEJCE",
+        "d": "ZELENINA · MALINOVÝ ČAJ, KAKAO",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "CHLÉB, MÁSLO, VEJCE",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "ZELENINA",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MALINOVÝ ČAJ, KAKAO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "VEPŘOVÝ VÝVAR S RÝŽÍ A ZELENINOU",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "VEPŘOVÉ MASO V CUKETOVÉ OMÁČČE",
+        "d": "HOUSKOVÝ KNEDLÍK · MALINOVÝ ČAJ, MLÉKO",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VEPŘOVÉ MASO V CUKETOVÉ OMÁČČE",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "HOUSKOVÝ KNEDLÍK",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "MALINOVÝ ČAJ, MLÉKO",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "SÝROVÁ HOUSKA",
+        "d": "OVOCE · MALINOVÝ ČAJ",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "SÝROVÁ HOUSKA",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "OVOCE",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "MALINOVÝ ČAJ",
             "a": []
           }
         ]

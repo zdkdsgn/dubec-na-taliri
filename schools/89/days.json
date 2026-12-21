@@ -7558,5 +7558,98 @@
         ]
       }
     ]
+  },
+  "2027-01-22": {
+    "vydej": "8:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Boršč",
+        "d": "",
+        "a": [
+          1,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové na kmíně",
+        "d": "Těstoviny · Ovoce · Mléko, Ovocný čaj",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové na kmíně",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, Ovocný čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Paella s mořskými plody",
+        "d": "Ovoce · Mléko, Ovocný čaj",
+        "a": [
+          4,
+          7,
+          9,
+          12,
+          14
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Paella s mořskými plody",
+            "a": [
+              4,
+              9,
+              12,
+              14
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, Ovocný čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
