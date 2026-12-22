@@ -7452,7 +7452,7 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Křehký kukuřičný plátek, pomazánkové máslo",
+        "n": "Křehký kukuřičný plátek, česneková pomazánka",
         "d": "Zelenina · Čaj",
         "a": [
           7
@@ -7460,7 +7460,7 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Křehký kukuřičný plátek, pomazánkové máslo",
+            "n": "Křehký kukuřičný plátek, česneková pomazánka",
             "a": [
               7
             ]
@@ -7544,12 +7544,74 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb s máslem a rajčaty",
+        "d": "Zelenina · Čaj lesní směs",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb s máslem a rajčaty",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj lesní směs",
+            "a": []
+          }
+        ]
       }
     ]
   },
   "2027-01-12": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, hermelínová pomazánka",
+        "d": "Ovoce · Černý čaj",
+        "a": [
+          1,
+          7,
+          11
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, hermelínová pomazánka",
+            "a": [
+              1,
+              7,
+              11
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Černý čaj",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Vývar s bulgurem",
@@ -7588,12 +7650,72 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Rohlík, červená pomazánka",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík, červená pomazánka",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
       }
     ]
   },
   "2027-01-13": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Houska, budapešťská s kápií",
+        "d": "Ovoce · Mléko, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houska, budapešťská s kápií",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Bramborová",
@@ -7627,12 +7749,74 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, pažitkové máslo",
+        "d": "Zelenina · Černý čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, pažitkové máslo",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Černý čaj",
+            "a": []
+          }
+        ]
       }
     ]
   },
   "2027-01-14": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb kmínový, pomazánka ze sardinek a tvarohu",
+        "d": "Ovoce · Ovocný čaj",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb kmínový, pomazánka ze sardinek a tvarohu",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Ovocný čaj",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Zeleninový vývar s pohankou",
@@ -7667,12 +7851,76 @@
             "a": []
           }
         ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb ve vajíčku",
+        "d": "Zelenina · Bylinkový čaj",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb ve vajíčku",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj",
+            "a": []
+          }
+        ]
       }
     ]
   },
   "2027-01-15": {
     "vydej": "11:30–12:00",
     "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Celozrnný toustový chléb, pražská pomazánka",
+        "d": "Ovoce · Zelený čaj",
+        "a": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnný toustový chléb, pražská pomazánka",
+            "a": [
+              1,
+              2,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Zelený čaj",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Žampiónový krém",
@@ -7701,6 +7949,36 @@
           {
             "l": "Nápoj",
             "n": "Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Křehký plátek, zeleninová pomazánka",
+        "d": "Zelenina · Čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Křehký plátek, zeleninová pomazánka",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
             "a": []
           }
         ]
@@ -7885,6 +8163,34 @@
     "vydej": "11:30–12:00",
     "chody": [
       {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Jogurt vanilkový",
+        "d": "Ovoce · Čaj",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jogurt vanilkový",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      },
+      {
         "c": "polevka",
         "n": "Rybí polévka s krutony",
         "d": "",
@@ -7910,6 +8216,19 @@
               1
             ]
           }
+        ]
+      }
+    ]
+  },
+  "2027-01-25": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Falešná dršťková z hlívy ustřičné",
+        "d": "",
+        "a": [
+          1
         ]
       }
     ]

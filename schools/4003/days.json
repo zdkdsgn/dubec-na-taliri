@@ -4764,5 +4764,97 @@
         ]
       }
     ]
+  },
+  "2027-01-25": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Polévka z červené čočky",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kanadské kuře",
+        "d": "Vařené brambory · Zelenina · Voda, sirup, mléko",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kanadské kuře",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Zelenina",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda, sirup, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Lahodný těstovinový salát",
+        "d": "Luštěninový chleb · Voda, sirup, mléko",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Lahodný těstovinový salát",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Luštěninový chleb",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda, sirup, mléko",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

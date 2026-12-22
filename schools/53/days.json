@@ -4779,7 +4779,7 @@
         "c": "obed",
         "m": 1,
         "n": "Pečené kuře na másle",
-        "d": "Vařený brambor · Ovocná kapsička · Mléko, ovocná voda (cold brew), voda",
+        "d": "Vařený brambor · Okurkový salát · Mléko, ovocná voda (cold brew), voda",
         "a": [
           7
         ],
@@ -4798,7 +4798,7 @@
           },
           {
             "l": "Doplněk",
-            "n": "Ovocná kapsička",
+            "n": "Okurkový salát",
             "a": []
           },
           {
@@ -5380,6 +5380,716 @@
           {
             "l": "Doplněk",
             "n": "Ovocná kapsička",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-11": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Cuketový krém s krutony",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Džuveč – srbské rizoto",
+        "d": "Strouhaný sýr, kyselá okurka · Ovoce dle sezony · Bílá káva, voda, voda s okurkou",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Džuveč – srbské rizoto",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Strouhaný sýr, kyselá okurka",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bílá káva, voda, voda s okurkou",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Alpský knedlík (švestková povidla) s van. krémem sypané mákem",
+        "d": "Ovoce dle sezony · Bílá káva, voda, voda s okurkou",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Alpský knedlík (švestková povidla) s van. krémem sypané mákem",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bílá káva, voda, voda s okurkou",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Zeleninový salát s pom. z uzeného tofu",
+        "d": "Chléb, pečivo · Ovoce dle sezony · Bílá káva, voda, voda s okurkou",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový salát s pom. z uzeného tofu",
+            "a": [
+              6,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bílá káva, voda, voda s okurkou",
+            "a": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-12": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Rajská s těstovinou",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Pečený losos na másle, citron",
+        "d": "Vařený brambor, zel. salát · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečený losos na másle, citron",
+            "a": [
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor, zel. salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Asijská pánev s tofu",
+        "d": "Rýžové nudle · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Asijská pánev s tofu",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Rýžové nudle",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Zeleninový talíř s drožďovou pomazánkou",
+        "d": "Chléb, pečivo · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový talíř s drožďovou pomazánkou",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 4,
+        "n": "Pečený losos, citron",
+        "d": "Vařený brambor, zel. salát · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečený losos, citron",
+            "a": [
+              4
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor, zel. salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-13": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Pohanková se zeleninou",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Selská vepřová pečeně",
+        "d": "Houskový knedlík, bílé zelí · Ovoce dle sezony · Mléko, sirup (bez cukru a sladidel), voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Selská vepřová pečeně",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Houskový knedlík, bílé zelí",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, sirup (bez cukru a sladidel), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Kari z červené čočky",
+        "d": "Dušená rýže · Ovoce dle sezony · Mléko, sirup (bez cukru a sladidel), voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kari z červené čočky",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, sirup (bez cukru a sladidel), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Zeleninový talíř se šunkovou pěnou",
+        "d": "Chléb, pečivo · Ovoce dle sezony · Mléko, sirup (bez cukru a sladidel), voda",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový talíř se šunkovou pěnou",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce dle sezony",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, sirup (bez cukru a sladidel), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-14": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Zeleninová s bramborovými krucánky",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Chilli con carne",
+        "d": "Dušená rýže · Oplatka · Mléko, ovocný čaj, voda s citronem",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chilli con carne",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Oplatka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocný čaj, voda s citronem",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Zapečená brokolice se sýrem a smetanou",
+        "d": "Vařený brambor · Oplatka · Mléko, ovocný čaj, voda s citronem",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečená brokolice se sýrem a smetanou",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Oplatka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocný čaj, voda s citronem",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Míchaný zeleninový salát s fettou a olivami",
+        "d": "Chléb, pečivo · Oplatka · Mléko, ovocný čaj, voda s citronem",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Míchaný zeleninový salát s fettou a olivami",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Oplatka",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocný čaj, voda s citronem",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 4,
+        "n": "Zapečená brokolice s vejci",
+        "d": "Vařený brambor · Ovocná kapsička · Mléko, ovocný čaj, voda s citronem",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zapečená brokolice s vejci",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor",
+            "a": []
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovocná kapsička",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocný čaj, voda s citronem",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-15": {
+    "vydej": "11:45–14:45",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Kuřecí vývar s nudlemi",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Trhané kuře na paprice",
+        "d": "Těstoviny · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Trhané kuře na paprice",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Těstoviny",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Květákový mozeček",
+        "d": "Vařený brambor · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Květákový mozeček",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařený brambor",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 3,
+        "n": "Zeleninový talíř s pom. z makrely",
+        "d": "Chléb, pečivo · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          1,
+          3,
+          4,
+          7,
+          9,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Zeleninový talíř s pom. z makrely",
+            "a": [
+              4,
+              7,
+              10
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Chléb, pečivo",
+            "a": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Mléko, ovocná voda (cold brew), voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 4,
+        "n": "Trhané kuře na paprice ( BZL mouka, bez mléka)",
+        "d": "Kukuřičné těstoviny · Mléko, ovocná voda (cold brew), voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Trhané kuře na paprice ( BZL mouka, bez mléka)",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Kukuřičné těstoviny",
             "a": []
           },
           {

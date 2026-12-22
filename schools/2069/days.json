@@ -3123,6 +3123,53 @@
     "chody": [
       {
         "c": "polevka",
+        "n": "Kuřecí s knedlíčky",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Těstoviny s tuňákem a rajčaty, sypané sýrem(trubičky)",
+        "d": "Čaj, Voda, Kompot ovocný",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Těstoviny s tuňákem a rajčaty, sypané sýrem(trubičky)",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, Voda, Kompot ovocný",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
         "n": "Česnekový krém s kroupami a uzeným masem [1, 1c, 3, 7, 9, 10]",
         "d": "",
         "a": []
@@ -3146,6 +3193,57 @@
   "2027-01-05": {
     "vydej": "12:30–13:00",
     "chody": [
+      {
+        "c": "polevka",
+        "n": "Rybí s quinoou",
+        "d": "",
+        "a": [
+          1,
+          4,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové ala bažant, brambory vařené",
+        "d": "Čaj ovocný, Mléko, Voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové ala bažant, brambory vařené",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Mléko, Voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Bílá kuřecí polévka s bramborami [1, 1a, 7, 9]",
@@ -3173,6 +3271,57 @@
     "chody": [
       {
         "c": "polevka",
+        "n": "Rajská s kapáním",
+        "d": "",
+        "a": [
+          1,
+          3
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuskus s drůbežím masem, kukuřicí a hráškem",
+        "d": "Čaj ovocný, Voda, Beskydský zeleninový salát",
+        "a": [
+          1,
+          9,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuskus s drůbežím masem, kukuřicí a hráškem",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Voda, Beskydský zeleninový salát",
+            "a": [
+              9,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
         "n": "Ruský boršč [1, 1a, 3, 7, 9, 10]",
         "d": "",
         "a": []
@@ -3196,6 +3345,56 @@
   "2027-01-07": {
     "vydej": "12:30–13:00",
     "chody": [
+      {
+        "c": "polevka",
+        "n": "Z fazolových lusků",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Jogurtové šišky s jahodovým přelivem",
+        "d": "Čaj s citrónem, Voda",
+        "a": [
+          1,
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Jogurtové šišky s jahodovým přelivem",
+            "a": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s citrónem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Hovězí vývar se zeleninou a kapáním [1, 1a, 3, 7, 9, 10]",
@@ -3222,6 +3421,58 @@
     "vydej": "12:30–13:00",
     "chody": [
       {
+        "c": "polevka",
+        "n": "Kuřecí s nudlemi",
+        "d": "",
+        "a": [
+          1,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřový guláš, těstoviny",
+        "d": "Voda s ovocným sirupem, Voda",
+        "a": [
+          1,
+          6,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřový guláš, těstoviny",
+            "a": [
+              1,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s ovocným sirupem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
+      {
         "c": "obed",
         "m": 2,
         "n": "VÝJEZDNÍ DEN – OBĚDY HROMADNĚ ODHLÁŠENY",
@@ -3240,6 +3491,65 @@
   "2027-01-11": {
     "vydej": "12:30–13:00",
     "chody": [
+      {
+        "c": "polevka",
+        "n": "Frankfurtská",
+        "d": "",
+        "a": [
+          1,
+          6,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Čočka na kyselo, vařené vejce, okurka sterilovaná",
+        "d": "Čaj ovocný, Voda, Ovoce",
+        "a": [
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočka na kyselo, vařené vejce, okurka sterilovaná",
+            "a": [
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Voda, Ovoce",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Krupicová kaše s kakaem",
+        "d": "Čaj ovocný, Voda, Ovoce",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Krupicová kaše s kakaem",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Voda, Ovoce",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Mrkvová polévka [1, 1a, 3, 7, 9, 10]",
@@ -3267,6 +3577,65 @@
     "chody": [
       {
         "c": "polevka",
+        "n": "Kapustová",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí plátek po srbsku, rýže",
+        "d": "Voda s ovocným sirupem, Voda",
+        "a": [
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí plátek po srbsku, rýže",
+            "a": [
+              10
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s ovocným sirupem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Těstovinový salát s olivami",
+        "d": "Voda s ovocným sirupem, Voda",
+        "a": [
+          1,
+          3
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Těstovinový salát s olivami",
+            "a": [
+              1,
+              3
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s ovocným sirupem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
         "n": "Kuřecí vývar s masem a nudlemi [1, 1a, 3, 7, 9, 10]",
         "d": "",
         "a": []
@@ -3290,6 +3659,72 @@
   "2027-01-13": {
     "vydej": "12:30–13:00",
     "chody": [
+      {
+        "c": "polevka",
+        "n": "Hovězí s játrovou rýží",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Květákový mozeček, Brambory vařené",
+        "d": "Čaj ovocný, Voda",
+        "a": [
+          3,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Květákový mozeček, Brambory vařené",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Koložvárské zelí",
+        "d": "Čaj ovocný, Voda",
+        "a": [
+          1,
+          3,
+          6,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Koložvárské zelí",
+            "a": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj ovocný, Voda",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "polevka",
         "n": "Krkonošská cibulačka s opečenou houskou [1, 1a, 1b, 1c, 3, 7, 9, 10]",
@@ -3317,6 +3752,68 @@
     "chody": [
       {
         "c": "polevka",
+        "n": "Pórková s vejci",
+        "d": "",
+        "a": [
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Špagety po italsku",
+        "d": "Čaj s citrónem, Voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Špagety po italsku",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s citrónem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Bulgur s krabím masem a zeleninou",
+        "d": "Čaj s citrónem, Voda",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Bulgur s krabím masem a zeleninou",
+            "a": [
+              1,
+              4,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj s citrónem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
         "n": "Hovězí polévka s kapustou a rýží [3, 7, 9, 10]",
         "d": "",
         "a": []
@@ -3340,6 +3837,57 @@
   "2027-01-15": {
     "vydej": "12:30–13:00",
     "chody": [
+      {
+        "c": "polevka",
+        "n": "Cizrnový krém s krutony",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřová plec na česneku, bramborové knedlíky, špenát",
+        "d": "Voda s ovocným sirupem, Voda",
+        "a": [
+          1,
+          3,
+          7,
+          12
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřová plec na česneku, bramborové knedlíky, špenát",
+            "a": [
+              1,
+              3,
+              7,
+              12
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda s ovocným sirupem, Voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "DRUHÁ VARIANTA SE DNES NEVAŘÍ",
+            "a": []
+          }
+        ]
+      },
       {
         "c": "obed",
         "m": 2,
@@ -3469,6 +4017,31 @@
           {
             "l": "Jídlo",
             "n": "VÝJEZDNÍ DEN – OBĚDY HROMADNĚ ODHLÁŠENY",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-25": {
+    "vydej": "12:30–13:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Květáková polévka s vejci [1, 1a, 3, 7, 9, 10]",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 2,
+        "n": "Marinovaná vepřová pečínka [10], máslové šťouchané brambory [7], ovoce, nápoj, mléko [",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Marinovaná vepřová pečínka [10], máslové šťouchané brambory [7], ovoce, nápoj, mléko [",
             "a": []
           }
         ]
