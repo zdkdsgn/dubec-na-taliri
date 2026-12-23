@@ -3650,17 +3650,19 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Chléb, pomazánka z tvrdého sýra, ledový salát",
+        "n": "Slovikorn, pomazánka z lahůdkového tofu, paprika",
         "d": "Bylinkový čaj, voda",
         "a": [
-          1
+          1,
+          7
         ],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Chléb, pomazánka z tvrdého sýra, ledový salát",
+            "n": "Slovikorn, pomazánka z lahůdkového tofu, paprika",
             "a": [
-              1
+              1,
+              7
             ]
           },
           {
@@ -3709,6 +3711,41 @@
         ]
       },
       {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí cikánská pečeně",
+        "d": "Dušená rýže · Dušená rýže · Voda, mléko, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí cikánská pečeně",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Voda, mléko, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
         "c": "svacina",
         "m": 1,
         "n": "Houska, vitamínová pomazánka, mrkev",
@@ -3735,7 +3772,7 @@
       {
         "c": "presnidavka",
         "m": 1,
-        "n": "Vánočka, jablko",
+        "n": "Chléb, pomazánka z tvrdého sýra, okurek",
         "d": "Mléko, voda, čaj",
         "a": [
           1,
@@ -3744,10 +3781,9 @@
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vánočka, jablko",
+            "n": "Chléb, pomazánka z tvrdého sýra, okurek",
             "a": [
-              1,
-              7
+              1
             ]
           },
           {
@@ -3771,18 +3807,85 @@
       {
         "c": "obed",
         "m": 1,
-        "n": "Vepřové na paprice",
-        "d": "Vařené těstoviny · Bylinkový čaj, voda",
+        "n": "Čočka na kyselo, vajíčko, kyselá okurka",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Čočka na kyselo, vajíčko, kyselá okurka",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Houska šunková pěna, pomeranč",
+        "d": "Bylinkový čaj, voda",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Vepřové na paprice",
+            "n": "Houska šunková pěna, pomeranč",
             "a": []
           },
           {
-            "l": "Příloha",
-            "n": "Vařené těstoviny",
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-21": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, pamazánkové máslo, jablko",
+        "d": "Bylinkový čaj, voda, mléko",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, pamazánkové máslo, jablko",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Květáková polévka",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Srbské rizoto, sýr, červená řepa",
+        "d": "Bylinkový čaj, voda",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Srbské rizoto, sýr, červená řepa",
             "a": []
           },
           {
@@ -3795,14 +3898,558 @@
       {
         "c": "svacina",
         "m": 1,
-        "n": "Houska šunková pěna, POMERANČ",
+        "n": "Houska, švédská pomazánka, paprika",
+        "d": "Bylinkový čaj, voda, mléko, čaj",
+        "a": [
+          1,
+          4,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houska, švédská pomazánka, paprika",
+            "a": [
+              1,
+              4
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-22": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Obložená chlebíčková veka, okurek",
+        "d": "Bylinkový čaj, voda, mléko, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Obložená chlebíčková veka, okurek",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka rybí",
+        "d": "",
+        "a": [
+          1,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Smažený kapr",
+        "d": "Bramborová kaše, zeleninová obloha · Bylinkový čaj, voda",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Smažený kapr",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborová kaše, zeleninová obloha",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Celozrnný chléb, pomazánka z tofu sýra, mrkev",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Celozrnný chléb, pomazánka z tofu sýra, mrkev",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2026-12-23": {
+    "chody": [
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "VESELÉ VÁNOCE A ZDRAVÍ V NOVÉM ROCE",
+        "d": "",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "VESELÉ VÁNOCE A ZDRAVÍ V NOVÉM ROCE",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-04": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík, pomazánkové máslo, jablka",
+        "d": "Bylinkový čaj, voda, mléko",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík, pomazánkové máslo, jablka",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka bramborová s bylinkami a červenou čočkou",
+        "d": "",
+        "a": [
+          13
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Kuřecí soté s pórkem",
+        "d": "Kuskus · Bylinkový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Kuřecí soté s pórkem",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Kuskus",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, pomazánka z červené řepy, mandarinka",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, pomazánka z červené řepy, mandarinka",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-05": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, pomazánkové máslo, vajíčko, jablko",
         "d": "Bylinkový čaj, voda",
         "a": [],
         "p": [
           {
             "l": "Jídlo",
-            "n": "Houska šunková pěna, POMERANČ",
+            "n": "Chléb, pomazánkové máslo, vajíčko, jablko",
             "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka rychlá s vejci",
+        "d": "",
+        "a": [
+          3,
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Mleté masové koule, rajská omáčka s bazalkou",
+        "d": "Vařené těstoviny · Bylinkový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Mleté masové koule, rajská omáčka s bazalkou",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené těstoviny",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Houstička, vitamínová pomazánka, mrkev",
+        "d": "Bylinkový čaj, voda, mléko, čaj",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houstička, vitamínová pomazánka, mrkev",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko, čaj",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-06": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Chléb, pomazánkové máslo s bylinkami, jablko",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, pomazánkové máslo s bylinkami, jablko",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka vývar s rýží",
+        "d": "",
+        "a": []
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Pečené vepřové maso, špenát",
+        "d": "Bramborové knedlíky · Bylinkový čaj, voda",
+        "a": [
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Pečené vepřové maso, špenát",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Bramborové knedlíky",
+            "a": [
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Slovikorn, luštěninová pomazánka, okurek",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Slovikorn, luštěninová pomazánka, okurek",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-07": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Rohlík marmeládová pěna, jablko",
+        "d": "Bylinkový čaj, voda, mléko, čaj",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Rohlík marmeládová pěna, jablko",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko, čaj",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka dýńová se zázvorem",
+        "d": "",
+        "a": [
+          7
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Maso na čínsky způsob",
+        "d": "Dušená rýže · Bylinkový čaj, voda",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Maso na čínsky způsob",
+            "a": []
+          },
+          {
+            "l": "Příloha",
+            "n": "Dušená rýže",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Houska, pomazánkové máslo, plátkový sýr, ledový salát",
+        "d": "Bylinkový čaj, voda, mléko",
+        "a": [],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Houska, pomazánkové máslo, plátkový sýr, ledový salát",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko",
+            "a": []
+          }
+        ]
+      }
+    ]
+  },
+  "2027-01-08": {
+    "vydej": "11:30–12:00",
+    "chody": [
+      {
+        "c": "presnidavka",
+        "m": 1,
+        "n": "Opečený toust, pomazánka z žervé, ledový salát",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          1,
+          7
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Opečený toust, pomazánka z žervé, ledový salát",
+            "a": [
+              1,
+              7
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "polevka",
+        "n": "Polévka porková",
+        "d": "",
+        "a": [
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Vepřové maso v mrkvi",
+        "d": "Vařené brambory · Bylinkový čaj, voda, mléko, čaj",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Vepřové maso v mrkvi",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Vařené brambory",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Bylinkový čaj, voda, mléko, čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "svacina",
+        "m": 1,
+        "n": "Chléb, tvarohová pomazánka s rajčaty, mrkev",
+        "d": "Bylinkový čaj, voda",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Chléb, tvarohová pomazánka s rajčaty, mrkev",
+            "a": [
+              1
+            ]
           },
           {
             "l": "Nápoj",

@@ -7249,5 +7249,81 @@
         ]
       }
     ]
+  },
+  "2027-01-26": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Vývar s tarhoňou",
+        "d": "",
+        "a": [
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Hovězí na žampionech, dušená rýže",
+        "d": "Čaj",
+        "a": [
+          1
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Hovězí na žampionech, dušená rýže",
+            "a": [
+              1
+            ]
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj",
+            "a": []
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Lívanečky z jogurtu s nutelovým krémem",
+        "d": "Ovoce · Čaj, koktejl",
+        "a": [
+          1,
+          3,
+          5,
+          7,
+          8
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Lívanečky z jogurtu s nutelovým krémem",
+            "a": [
+              1,
+              3,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Ovoce",
+            "a": []
+          },
+          {
+            "l": "Nápoj",
+            "n": "Čaj, koktejl",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
