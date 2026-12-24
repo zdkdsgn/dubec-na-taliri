@@ -15273,5 +15273,84 @@
         ]
       }
     ]
+  },
+  "2027-01-27": {
+    "vydej": "11:00–14:00",
+    "chody": [
+      {
+        "c": "polevka",
+        "n": "Gulášová",
+        "d": "",
+        "a": [
+          1
+        ]
+      },
+      {
+        "c": "obed",
+        "m": 1,
+        "n": "Květákový nákyp",
+        "d": "Brambory přílohové · Šlehaný tvaroh",
+        "a": [
+          3,
+          7,
+          10
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Květákový nákyp",
+            "a": [
+              3,
+              7
+            ]
+          },
+          {
+            "l": "Příloha",
+            "n": "Brambory přílohové",
+            "a": [
+              7,
+              10
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Šlehaný tvaroh",
+            "a": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "c": "obed2",
+        "m": 2,
+        "n": "Těstovinový salát s tuňákem a zeleninou",
+        "d": "Šlehaný tvaroh",
+        "a": [
+          1,
+          4,
+          7,
+          9
+        ],
+        "p": [
+          {
+            "l": "Jídlo",
+            "n": "Těstovinový salát s tuňákem a zeleninou",
+            "a": [
+              1,
+              4,
+              9
+            ]
+          },
+          {
+            "l": "Doplněk",
+            "n": "Šlehaný tvaroh",
+            "a": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
